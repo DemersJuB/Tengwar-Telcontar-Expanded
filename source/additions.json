@@ -1,0 +1,751 @@
+{
+ "imports": [
+  {
+   "source": "../../additional/tengwar-annatar-glaemscrafu.ttf",
+   "styles": [
+    "regular"
+   ],
+   "scale": 1.0,
+   "comment": "Tengwar digits 0-11 and the ring under digits (Annatar style) from Tengwar Annatar Glaemscrafu 1.20",
+   "glyphs": {
+    "uniE070": "U+00F0",
+    "uniE071": "U+00F1",
+    "uniE072": "U+00F2",
+    "uniE073": "U+00F3",
+    "uniE074": "U+00F4",
+    "uniE075": "U+00F5",
+    "uniE076": "U+00F6",
+    "uniE077": "U+00F7",
+    "uniE078": "U+00F8",
+    "uniE079": "U+00F9",
+    "uniE07A": "U+00FA",
+    "uniE07B": "U+00FB",
+    "uniE07D": "U+00A8"
+   }
+  },
+  {
+   "source": "../../additional/tengtelcOTL.ttf",
+   "styles": [
+    "regular"
+   ],
+   "scale": 1.0,
+   "comment": "Decorated roomen, arda, silme, silme nuquerna, aare, aare nuquerna and their open/flat forms, from Tengwar Telcontar OTL 0.09",
+   "glyphs": {
+    "uniE020.dec": "ROOMEN",
+    "uniE021.dec": "ARDA",
+    "uniE024.dec": "SILME",
+    "uniE025.dec": "SILMENUQ",
+    "uniE026.dec": "AARE",
+    "uniE027.dec": "AARENUQ",
+    "uniE020.dec_open": "ROOMEN.open",
+    "uniE021.dec_open": "ARDA.open",
+    "uniE024.dec_flat": "SILME.flat",
+    "uniE024.dec_open": "SILME.open",
+    "uniE026.dec_flat": "AARE.flat",
+    "uniE026.dec_open": "AARE.open"
+   }
+  },
+  {
+   "source": "../../additional/tengtelcOTL.ttf",
+   "styles": [
+    "regular"
+   ],
+   "scale": 1.0,
+   "comment": "Narrow tehtar (y, y below, acute, acute below, u, uu), sarince after roomen/arda and the crossed sarince from Tengwar Telcontar OTL 0.09. The OTL y-tehtar sit 25 units further from the letter than Telcontar's own; offsets keep them aligned with the .norm forms they replace.",
+   "glyphs": {
+    "uniE042.narrow": {
+     "glyph": "ytehta.narrow",
+     "offset": [
+      0,
+      -25
+     ]
+    },
+    "uniE043.narrow": {
+     "glyph": "downytehta.narrow",
+     "offset": [
+      0,
+      25
+     ]
+    },
+    "uniE046.narrow": "etehta.narrow",
+    "uniE047.narrow": "downetehta.narrow",
+    "uniE04C.narrow": "utehta.narrow",
+    "uniE04C.double_narrow": "uutehta.narrow",
+    "uniE058.roomen": "sarince.roomen",
+    "uniE058.cross": "sarince.cross",
+    "uniE058.cross_high": "sarince.cross_high"
+   }
+  }
+ ],
+ "features": [
+  "numerals.fea"
+ ],
+ "marks": [
+  "uniE07D"
+ ],
+ "decorated": {
+  "uniE020.dec": {
+   "alias": "uniE020",
+   "otl": "ROOMEN",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE021.dec": {
+   "alias": "uniE021",
+   "otl": "ARDA",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE024.dec": {
+   "alias": "uniE024",
+   "otl": "SILME",
+   "points": {
+    "3": [
+     987,
+     1016
+    ],
+    "8": [
+     615,
+     -128
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE025.dec": {
+   "alias": "uniE025",
+   "otl": "SILMENUQ",
+   "points": {
+    "3": [
+     663,
+     1144
+    ],
+    "8": [
+     711,
+     0
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE026.dec": {
+   "alias": "uniE026",
+   "otl": "AARE",
+   "points": {
+    "3": [
+     993,
+     1016
+    ],
+    "8": [
+     615,
+     -631
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE027.dec": {
+   "alias": "uniE027",
+   "otl": "AARENUQ",
+   "points": {
+    "3": [
+     711,
+     1148
+    ],
+    "8": [
+     369,
+     -498
+    ],
+    "13": [
+     676,
+     508
+    ]
+   }
+  },
+  "uniE020.dec_open": {
+   "alias": "uniE020.open",
+   "otl": "ROOMEN.open",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE021.dec_open": {
+   "alias": "uniE021.open",
+   "otl": "ARDA.open",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE024.dec_flat": {
+   "alias": "uniE024.flat",
+   "otl": "SILME.flat",
+   "points": {
+    "3": [
+     731,
+     1220
+    ],
+    "8": [
+     615,
+     -128
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE024.dec_open": {
+   "alias": "uniE024.open",
+   "otl": "SILME.open",
+   "points": {
+    "3": [
+     694,
+     1016
+    ],
+    "8": [
+     615,
+     -128
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE026.dec_flat": {
+   "alias": "uniE026.flat",
+   "otl": "AARE.flat",
+   "points": {
+    "3": [
+     705,
+     1246
+    ],
+    "8": [
+     615,
+     -631
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE026.dec_open": {
+   "alias": "uniE026.open",
+   "otl": "AARE.open",
+   "points": {
+    "3": [
+     715,
+     1016
+    ],
+    "8": [
+     615,
+     -631
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  }
+ },
+ "decorate": {
+  "uniE020": "uniE020.dec",
+  "uniE021": "uniE021.dec",
+  "uniE024": "uniE024.dec",
+  "uniE025": "uniE025.dec",
+  "uniE026": "uniE026.dec",
+  "uniE027": "uniE027.dec"
+ },
+ "decorated_notes": "Each decorated glyph behaves like its plain counterpart in the substitution passes (0-1) and in kerning (pass 5); it leaves rules that would give the plain letter a form without a decorated version (joins, ligatures) and the rules listed in decorated_exclude. Tehtar attach to it like to an ordinary tengwa (decorated_attach_like) at its own anchors: points 3, 8, 13 = OTL GPOS lookups 1, 21, 0. Not underlined.",
+ "decorated_exclude": [
+  {
+   "pass": 1,
+   "rules": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148
+   ],
+   "glyphs": "all",
+   "why": "E04A narrowing before/after tall letters: OTL does not apply it to decorated letters"
+  },
+  {
+   "pass": 1,
+   "rules": [
+    125,
+    126,
+    127,
+    128
+   ],
+   "glyphs": [
+    "uniE024.dec_flat",
+    "uniE024.dec_open",
+    "uniE026.dec_flat",
+    "uniE026.dec_open"
+   ],
+   "why": "E052 narrow after flat/open silme and aare: OTL keeps the normal form after the decorated ones"
+  }
+ ],
+ "decorated_attach_like": "uniE000",
+ "decorated_mark_offsets": [
+  {
+   "base": "uniE020.dec_open",
+   "mark": "uniE051.roomen",
+   "offset": [
+    546,
+    -13
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE021.dec_open",
+   "mark": "uniE051.norm",
+   "offset": [
+    495,
+    -13
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE024.dec",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    38
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE024.dec_flat",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    38
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE025.dec",
+   "mark": "uniE051.silme",
+   "offset": [
+    711,
+    166
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE026.dec",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    -465
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE026.dec_flat",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    -465
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE027.dec",
+   "mark": "uniE051.silme",
+   "offset": [
+    369,
+    -332
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  }
+ ],
+ "new_glyphs": [
+  "uniE042.narrow",
+  "uniE043.narrow",
+  "uniE046.narrow",
+  "uniE047.narrow",
+  "uniE04C.narrow",
+  "uniE04C.double_narrow",
+  "uniE058.roomen",
+  "uniE058.cross",
+  "uniE058.cross_high",
+  "uline_sarince_roomen",
+  "uline_sarince_cross",
+  "uline_sarince_cross_high",
+  "uline_e037_var",
+  "uniE058.roomen_e03c",
+  "uniE058.roomen_dec",
+  "uline_sarince_roomen_e03c",
+  "uline_sarince_roomen_dec"
+ ],
+ "narrow_tehtar": [
+  {
+   "comment": "upper tehtar: narrow wherever the o-tehta (U+E04A) is narrow",
+   "like": [
+    "uniE04A.norm",
+    "uniE04A.double_norm"
+   ],
+   "map": {
+    "uniE042.norm": "uniE042.narrow",
+    "uniE046.norm": "uniE046.narrow",
+    "uniE04C.norm": "uniE04C.narrow",
+    "uniE04C.double_norm": "uniE04C.double_narrow"
+   }
+  },
+  {
+   "comment": "lower tehtar: narrow wherever the u-tehta below (U+E04D) is narrow",
+   "like": [
+    "uniE04D.norm"
+   ],
+   "map": {
+    "uniE043.norm": "uniE043.narrow",
+    "uniE047.norm": "uniE047.narrow"
+   }
+  }
+ ],
+ "conr_like": {
+  "uniE018": "uniE008",
+  "uniE019": "uniE009",
+  "uniE01C": "uniE00C",
+  "uniE01D": "uniE00D"
+ },
+ "contextual": [
+  {
+   "comment": "sarince after roomen or arda (Tengwar Telcontar OTL, lookup 21), also their left-joined forms",
+   "glyph": "uniE058",
+   "variant": "uniE058.roomen",
+   "after": [
+    "uniE020",
+    "uniE021",
+    "uniE020.conl",
+    "uniE021.conl"
+   ]
+  },
+  {
+   "comment": "the same join after U+E03C (tall roomen), whose tail ends further left",
+   "glyph": "uniE058",
+   "variant": "uniE058.roomen_e03c",
+   "after": [
+    "uniE03C"
+   ]
+  },
+  {
+   "comment": "the same join after decorated roomen/arda",
+   "glyph": "uniE058",
+   "variant": "uniE058.roomen_dec",
+   "after": [
+    "uniE020.dec",
+    "uniE021.dec"
+   ]
+  }
+ ],
+ "stylistic_sets": {
+  "ss14": {
+   "name": "Crossed sarince (S-hook)",
+   "map": {
+    "uniE058": "uniE058.cross",
+    "uniE058.high": "uniE058.cross_high",
+    "uniE058.roomen": "uniE058.cross",
+    "uniE058.roomen_e03c": "uniE058.cross",
+    "uniE058.roomen_dec": "uniE058.cross"
+   },
+   "tehtar_after": {
+    "comment": "upper tehtar on the crossed sarince take their narrow forms, clear of the loop",
+    "after": [
+     "uniE058.cross",
+     "uniE058.cross_high"
+    ],
+    "map": {
+     "uniE04A.norm": "uniE04A.narrow",
+     "uniE04A.wide": "uniE04A.narrow",
+     "uniE04A.double_norm": "uniE04A.double_narrow",
+     "uniE04A.double_wide": "uniE04A.double_narrow",
+     "uniE052.norm": "uniE052.narrow",
+     "uniE052.wide": "uniE052.narrow",
+     "uniE042.norm": "uniE042.narrow",
+     "uniE046.norm": "uniE046.narrow",
+     "uniE04C.norm": "uniE04C.narrow",
+     "uniE04C.double_norm": "uniE04C.double_narrow"
+    }
+   }
+  }
+ },
+ "underline_like": {
+  "uniE058.roomen": "uniE058",
+  "uniE058.cross": "uniE058",
+  "uniE058.cross_high": "uniE058.high",
+  "uniE037.var": "uniE037",
+  "uniE058.roomen_e03c": "uniE058",
+  "uniE058.roomen_dec": "uniE058"
+ },
+ "pos_alias": {
+  "uniE042.narrow": {
+   "alias": "uniE042.norm"
+  },
+  "uniE043.narrow": {
+   "alias": "uniE043.norm"
+  },
+  "uniE046.narrow": {
+   "alias": "uniE046.norm"
+  },
+  "uniE047.narrow": {
+   "alias": "uniE047.norm"
+  },
+  "uniE04C.narrow": {
+   "alias": "uniE04C.norm"
+  },
+  "uniE04C.double_narrow": {
+   "alias": "uniE04C.double_norm"
+  },
+  "uniE058.roomen": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     404,
+     271
+    ],
+    "8": [
+     404,
+     -773
+    ],
+    "13": [
+     422,
+     442
+    ]
+   }
+  },
+  "uniE058.cross": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     120,
+     271
+    ],
+    "8": [
+     437,
+     -773
+    ],
+    "13": [
+     120,
+     442
+    ]
+   }
+  },
+  "uniE058.cross_high": {
+   "alias": "uniE058.high",
+   "points": {
+    "3": [
+     300,
+     1011
+    ],
+    "13": [
+     300,
+     442
+    ]
+   }
+  },
+  "uniE058.roomen_e03c": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     404,
+     271
+    ],
+    "8": [
+     146,
+     -780
+    ],
+    "13": [
+     422,
+     442
+    ]
+   },
+   "comment": "upper tehtar stay where they sit on a plain sarince after U+E03C, clear of its bowl; lower ones follow the hook"
+  },
+  "uniE058.roomen_dec": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     404,
+     271
+    ],
+    "8": [
+     279,
+     -807
+    ],
+    "13": [
+     422,
+     442
+    ]
+   }
+  }
+ },
+ "underline_own": {
+  "uniE058.roomen": "uline_sarince_roomen",
+  "uniE058.cross": "uline_sarince_cross",
+  "uniE058.cross_high": "uline_sarince_cross_high",
+  "uniE037.var": "uline_e037_var",
+  "uniE058.roomen_e03c": "uline_sarince_roomen_e03c",
+  "uniE058.roomen_dec": "uline_sarince_roomen_dec"
+ },
+ "underline_segments": {
+  "uline_sarince_roomen": [
+   [
+    46,
+    602
+   ]
+  ],
+  "uline_sarince_cross": [
+   [
+    586,
+    1741
+   ]
+  ],
+  "uline_sarince_cross_high": [
+   [
+    -85,
+    1902
+   ]
+  ],
+  "uline_e037_var": [
+   [
+    -85,
+    758
+   ]
+  ],
+  "uline_sarince_roomen_e03c": [
+   [
+    -212,
+    344
+   ]
+  ],
+  "uline_sarince_roomen_dec": [
+   [
+    -79,
+    477
+   ]
+  ]
+ },
+ "zwj_ligatures": [
+  {
+   "comment": "silme + harma ligature (silme.lig_harma) without typing a ZWJ, under Discretionary Ligatures",
+   "feature": "dlig",
+   "first": [
+    "uniE024"
+   ],
+   "second": [
+    "uniE00A"
+   ]
+  }
+ ],
+ "character_variants": {
+  "cv01": {
+   "name": "U+E037 variant",
+   "alternates": {
+    "uniE037": [
+     "uniE037.var"
+    ]
+   }
+  },
+  "cv02": {
+   "name": "U+E039 variants (1: reversed roomen, 2: mirrored hyarmen)",
+   "alternates": {
+    "uniE039": [
+     "uniE039.var1",
+     "uniE039.var2"
+    ]
+   }
+  }
+ },
+ "composites": {
+  "uniE058.roomen_e03c": {
+   "comment": "sarince.roomen moved so its tail meets the tail of U+E03C",
+   "base": "uniE058.roomen",
+   "offset": [
+    -258,
+    -7
+   ],
+   "advance": 753
+  },
+  "uniE058.roomen_dec": {
+   "comment": "sarince.roomen moved so its tail meets the tail of decorated roomen/arda",
+   "base": "uniE058.roomen",
+   "offset": [
+    -125,
+    -34
+   ],
+   "advance": 886
+  }
+ }
+}
