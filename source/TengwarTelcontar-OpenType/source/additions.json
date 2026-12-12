@@ -1,0 +1,3793 @@
+{
+ "imports": [
+  {
+   "source": "../../additional/tengwar-annatar-glaemscrafu.ttf",
+   "scale": 1.0,
+   "comment": "Tengwar digits 10 and 11 and the ring under digits (Annatar style) from Tengwar Annatar Glaemscrafu 1.20",
+   "glyphs": {
+    "uniE07A": "U+00FA",
+    "uniE07B": "U+00FB",
+    "uniE07D": "U+00A8"
+   }
+  },
+  {
+   "source": "../../additional/tengtelcOTL.ttf",
+   "scale": 1.0,
+   "comment": "Decorated roomen, arda, silme, silme nuquerna, aare, aare nuquerna and their open/flat forms, from Tengwar Telcontar OTL 0.09; WH-tengwa variant 4 (whtengwa.var4)",
+   "glyphs": {
+    "uniE020.dec": "ROOMEN",
+    "uniE021.dec": "ARDA",
+    "uniE024.dec": "SILME",
+    "uniE025.dec": "SILMENUQ",
+    "uniE026.dec": "AARE",
+    "uniE027.dec": "AARENUQ",
+    "uniE020.dec_open": "ROOMEN.open",
+    "uniE021.dec_open": "ARDA.open",
+    "uniE024.dec_flat": "SILME.flat",
+    "uniE024.dec_open": "SILME.open",
+    "uniE026.dec_flat": "AARE.flat",
+    "uniE026.dec_open": "AARE.open",
+    "uniE039.var4": "whtengwa.var4"
+   }
+  },
+  {
+   "source": "../../additional/tengtelcOTL.ttf",
+   "scale": 1.0,
+   "comment": "Narrow tehtar (y, y below, acute, acute below, u, uu), sarince after roomen/arda and the crossed sarince from Tengwar Telcontar OTL 0.09. The OTL y-tehtar sit 25 units further from the letter than Telcontar's own; offsets keep them aligned with the .norm forms they replace.",
+   "glyphs": {
+    "uniE042.narrow": {
+     "glyph": "ytehta.narrow",
+     "offset": [
+      0,
+      -25
+     ]
+    },
+    "uniE043.narrow": {
+     "glyph": "downytehta.narrow",
+     "offset": [
+      0,
+      25
+     ]
+    },
+    "uniE046.narrow": "etehta.narrow",
+    "uniE047.narrow": "downetehta.narrow",
+    "uniE04C.narrow": "utehta.narrow",
+    "uniE04C.double_narrow": "uutehta.narrow",
+    "uniE058.roomen": "sarince.roomen",
+    "uniE058.cross": "sarince.cross",
+    "uniE058.cross_high": "sarince.cross_high"
+   }
+  }
+ ],
+ "features": [
+  "numerals.fea"
+ ],
+ "marks": [
+  "uniE07D"
+ ],
+ "decorated": {
+  "uniE020.dec": {
+   "alias": "uniE020",
+   "otl": "ROOMEN",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE021.dec": {
+   "alias": "uniE021",
+   "otl": "ARDA",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE024.dec": {
+   "alias": "uniE024",
+   "otl": "SILME",
+   "points": {
+    "3": [
+     987,
+     1016
+    ],
+    "8": [
+     615,
+     -128
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE025.dec": {
+   "alias": "uniE025",
+   "otl": "SILMENUQ",
+   "points": {
+    "3": [
+     663,
+     1144
+    ],
+    "8": [
+     711,
+     0
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE026.dec": {
+   "alias": "uniE026",
+   "otl": "AARE",
+   "points": {
+    "3": [
+     993,
+     1016
+    ],
+    "8": [
+     615,
+     -631
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE027.dec": {
+   "alias": "uniE027",
+   "otl": "AARENUQ",
+   "points": {
+    "3": [
+     711,
+     1148
+    ],
+    "8": [
+     369,
+     -498
+    ],
+    "13": [
+     676,
+     508
+    ]
+   }
+  },
+  "uniE020.dec_open": {
+   "alias": "uniE020.open",
+   "otl": "ROOMEN.open",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE021.dec_open": {
+   "alias": "uniE021.open",
+   "otl": "ARDA.open",
+   "points": {
+    "3": [
+     704,
+     1144
+    ],
+    "8": [
+     546,
+     -179
+    ],
+    "13": [
+     967,
+     559
+    ]
+   }
+  },
+  "uniE024.dec_flat": {
+   "alias": "uniE024.flat",
+   "otl": "SILME.flat",
+   "points": {
+    "3": [
+     731,
+     1220
+    ],
+    "8": [
+     615,
+     -128
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE024.dec_open": {
+   "alias": "uniE024.open",
+   "otl": "SILME.open",
+   "points": {
+    "3": [
+     694,
+     1016
+    ],
+    "8": [
+     615,
+     -128
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE026.dec_flat": {
+   "alias": "uniE026.flat",
+   "otl": "AARE.flat",
+   "points": {
+    "3": [
+     705,
+     1246
+    ],
+    "8": [
+     615,
+     -631
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  },
+  "uniE026.dec_open": {
+   "alias": "uniE026.open",
+   "otl": "AARE.open",
+   "points": {
+    "3": [
+     715,
+     1016
+    ],
+    "8": [
+     615,
+     -631
+    ],
+    "13": [
+     663,
+     508
+    ]
+   }
+  }
+ },
+ "decorate": {
+  "uniE020": "uniE020.dec",
+  "uniE021": "uniE021.dec",
+  "uniE024": "uniE024.dec",
+  "uniE025": "uniE025.dec",
+  "uniE026": "uniE026.dec",
+  "uniE027": "uniE027.dec"
+ },
+ "decorated_notes": "Each decorated glyph behaves like its plain counterpart in the substitution passes (0-1) and in kerning (pass 5); it leaves rules that would give the plain letter a form without a decorated version (joins, ligatures) and the rules listed in decorated_exclude. Tehtar attach to it like to an ordinary tengwa (decorated_attach_like) at its own anchors: points 3, 8, 13 = OTL GPOS lookups 1, 21, 0. Not underlined.",
+ "decorated_exclude": [
+  {
+   "pass": 1,
+   "rules": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148
+   ],
+   "glyphs": "all",
+   "why": "E04A narrowing before/after tall letters: OTL does not apply it to decorated letters"
+  },
+  {
+   "pass": 1,
+   "rules": [
+    125,
+    126,
+    127,
+    128
+   ],
+   "glyphs": [
+    "uniE024.dec_flat",
+    "uniE024.dec_open",
+    "uniE026.dec_flat",
+    "uniE026.dec_open"
+   ],
+   "why": "E052 narrow after flat/open silme and aare: OTL keeps the normal form after the decorated ones"
+  }
+ ],
+ "decorated_attach_like": "uniE000",
+ "decorated_mark_offsets": [
+  {
+   "base": "uniE020.dec_open",
+   "mark": "uniE051.roomen",
+   "offset": [
+    546,
+    -13
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE024.dec",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    38
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE024.dec_flat",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    38
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE025.dec",
+   "mark": "uniE051.silme",
+   "offset": [
+    711,
+    166
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE026.dec",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    -465
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE026.dec_flat",
+   "mark": "uniE051.norm",
+   "offset": [
+    615,
+    -465
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE027.dec",
+   "mark": "uniE051.silme",
+   "offset": [
+    369,
+    -332
+   ],
+   "why": "tilde below as placed by Tengwar Telcontar OTL"
+  },
+  {
+   "base": "uniE021.open",
+   "mark": "uniE051.roomen",
+   "offset": [
+    717,
+    26
+   ],
+   "why": "bar below on arda placed exactly as on roomen"
+  },
+  {
+   "base": "uniE021.conl_open",
+   "mark": "uniE051.roomen",
+   "offset": [
+    717,
+    26
+   ],
+   "why": "bar below on arda placed exactly as on roomen"
+  },
+  {
+   "base": "uniE021.dec_open",
+   "mark": "uniE051.roomen",
+   "offset": [
+    546,
+    -13
+   ],
+   "why": "bar below on arda placed exactly as on roomen"
+  }
+ ],
+ "new_glyphs": [
+  "uniE042.narrow",
+  "uniE043.narrow",
+  "uniE046.narrow",
+  "uniE047.narrow",
+  "uniE04C.narrow",
+  "uniE04C.double_narrow",
+  "uniE058.roomen",
+  "uniE058.cross",
+  "uniE058.cross_high",
+  "uline_sarince_roomen",
+  "uline_sarince_cross",
+  "uline_sarince_cross_high",
+  "uline_e037_var",
+  "uniE058.roomen_e03c",
+  "uniE058.roomen_dec",
+  "uline_sarince_roomen_e03c",
+  "uline_sarince_roomen_dec",
+  "uniE000.lig.conr",
+  "uline_tinco_lig",
+  "uniE029.conr",
+  "uniE039.conr",
+  "uniE039.var1.conr",
+  "uniE039.var2.conr",
+  "uniE031.conr",
+  "uniE03D.conr",
+  "uniE036.conr",
+  "uniE02D.conr",
+  "uniE037.conr",
+  "uniE037.var.conr",
+  "uniE01A.conr",
+  "uniE01E.conr",
+  "uniE01B.conr",
+  "uniE01F.conr",
+  "uniE036.conb",
+  "uniE01B.conb",
+  "uniE01F.conb",
+  "uniE032.conr",
+  "uniE058.e032",
+  "uniE050.e03c",
+  "uniE051.e03c",
+  "uline_sarince_e032",
+  "uline_digit0",
+  "uline_digit0_ring",
+  "uline_digit1",
+  "uline_digit1_ring",
+  "uline_digit2",
+  "uline_digit2_ring",
+  "uline_digit3",
+  "uline_digit3_ring",
+  "uline_digit4",
+  "uline_digit4_ring",
+  "uline_digit5",
+  "uline_digit5_ring",
+  "uline_digit6",
+  "uline_digit6_ring",
+  "uline_digit7",
+  "uline_digit7_ring",
+  "uline_digit8",
+  "uline_digit8_ring",
+  "uline_digit9",
+  "uline_digit9_ring",
+  "uline_digit10",
+  "uline_digit10_ring",
+  "uline_digit11",
+  "uline_digit11_ring",
+  "uniE039.var4",
+  "uniE039.var4.conr",
+  "uline_whvar4"
+ ],
+ "narrow_tehtar": [
+  {
+   "comment": "upper tehtar: narrow wherever the o-tehta (U+E04A) is narrow",
+   "like": [
+    "uniE04A.norm",
+    "uniE04A.double_norm"
+   ],
+   "map": {
+    "uniE042.norm": "uniE042.narrow",
+    "uniE046.norm": "uniE046.narrow",
+    "uniE04C.norm": "uniE04C.narrow",
+    "uniE04C.double_norm": "uniE04C.double_narrow"
+   }
+  },
+  {
+   "comment": "lower tehtar: narrow wherever the u-tehta below (U+E04D) is narrow",
+   "like": [
+    "uniE04D.norm"
+   ],
+   "map": {
+    "uniE043.norm": "uniE043.narrow",
+    "uniE047.norm": "uniE047.narrow"
+   }
+  }
+ ],
+ "conr_like": {
+  "uniE018": "uniE008",
+  "uniE019": "uniE009",
+  "uniE01C": "uniE00C",
+  "uniE01D": "uniE00D",
+  "uniE000.lig": "uniE000"
+ },
+ "contextual": [
+  {
+   "comment": "sarince after roomen or arda (Tengwar Telcontar OTL, lookup 21), also their left-joined forms",
+   "glyph": "uniE058",
+   "variant": "uniE058.roomen",
+   "after": [
+    "uniE020",
+    "uniE021",
+    "uniE020.conl",
+    "uniE021.conl"
+   ]
+  },
+  {
+   "comment": "the same join after U+E03C (tall roomen), whose tail ends further left",
+   "glyph": "uniE058",
+   "variant": "uniE058.roomen_e03c",
+   "after": [
+    "uniE03C"
+   ]
+  },
+  {
+   "comment": "the same join after decorated roomen/arda",
+   "glyph": "uniE058",
+   "variant": "uniE058.roomen_dec",
+   "after": [
+    "uniE020.dec",
+    "uniE021.dec"
+   ]
+  }
+ ],
+ "stylistic_sets": {
+  "ss14": {
+   "name": "Crossed sarince (S-hook)",
+   "map": {
+    "uniE058": "uniE058.cross",
+    "uniE058.high": "uniE058.cross_high",
+    "uniE058.roomen": "uniE058.cross",
+    "uniE058.roomen_e03c": "uniE058.cross",
+    "uniE058.roomen_dec": "uniE058.cross",
+    "uniE058.e032": "uniE058.cross",
+    "uniE032.conr": "uniE032"
+   },
+   "tehtar_after": {
+    "comment": "upper tehtar on the crossed sarince take their narrow forms, clear of the loop",
+    "after": [
+     "uniE058.cross",
+     "uniE058.cross_high"
+    ],
+    "map": {
+     "uniE04A.norm": "uniE04A.narrow",
+     "uniE04A.wide": "uniE04A.narrow",
+     "uniE04A.double_norm": "uniE04A.double_narrow",
+     "uniE04A.double_wide": "uniE04A.double_narrow",
+     "uniE052.norm": "uniE052.narrow",
+     "uniE052.wide": "uniE052.narrow",
+     "uniE042.norm": "uniE042.narrow",
+     "uniE046.norm": "uniE046.narrow",
+     "uniE04C.norm": "uniE04C.narrow",
+     "uniE04C.double_norm": "uniE04C.double_narrow"
+    }
+   }
+  }
+ },
+ "underline_like": {
+  "uniE058.roomen": "uniE058",
+  "uniE058.cross": "uniE058",
+  "uniE058.cross_high": "uniE058.high",
+  "uniE037.var": "uniE037",
+  "uniE058.roomen_e03c": "uniE058",
+  "uniE058.roomen_dec": "uniE058",
+  "uniE000.lig.conr": "uniE000",
+  "uniE000.lig": "uniE000",
+  "uniE029.conr": "uniE029",
+  "uniE039.conr": "uniE039",
+  "uniE039.var1.conr": "uniE039.var1",
+  "uniE039.var2.conr": "uniE039.var2",
+  "uniE031.conr": "uniE031",
+  "uniE03D.conr": "uniE03D",
+  "uniE036.conr": "uniE036",
+  "uniE02D.conr": "uniE02D",
+  "uniE037.conr": "uniE037",
+  "uniE037.var.conr": "uniE037.var",
+  "uniE01A.conr": "uniE01A",
+  "uniE01E.conr": "uniE01E",
+  "uniE01B.conr": "uniE01B",
+  "uniE01F.conr": "uniE01F",
+  "uniE036.conb": "uniE036.conl",
+  "uniE01B.conb": "uniE01B.conl",
+  "uniE01F.conb": "uniE01F.conl",
+  "uniE032.conr": "uniE032",
+  "uniE058.e032": "uniE058",
+  "uniE050.e03c": "uniE050.norm",
+  "uniE051.e03c": "uniE051.norm",
+  "uniE070": "uniE032",
+  "uniE071": "uniE032",
+  "uniE072": "uniE032",
+  "uniE073": "uniE032",
+  "uniE074": "uniE032",
+  "uniE075": "uniE032",
+  "uniE076": "uniE032",
+  "uniE077": "uniE032",
+  "uniE078": "uniE032",
+  "uniE079": "uniE032",
+  "uniE07A": "uniE032",
+  "uniE07B": "uniE032",
+  "uniE07D": "uniE045.norm",
+  "uniE039.var4": "uniE039.var1",
+  "uniE039.var4.conr": "uniE039.var4"
+ },
+ "pos_alias": {
+  "uniE042.narrow": {
+   "alias": "uniE042.norm"
+  },
+  "uniE043.narrow": {
+   "alias": "uniE043.norm"
+  },
+  "uniE046.narrow": {
+   "alias": "uniE046.norm"
+  },
+  "uniE047.narrow": {
+   "alias": "uniE047.norm"
+  },
+  "uniE04C.narrow": {
+   "alias": "uniE04C.norm"
+  },
+  "uniE04C.double_narrow": {
+   "alias": "uniE04C.double_norm"
+  },
+  "uniE058.roomen": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     404,
+     271
+    ],
+    "8": [
+     404,
+     -773
+    ],
+    "13": [
+     422,
+     442
+    ]
+   }
+  },
+  "uniE058.cross": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     120,
+     271
+    ],
+    "8": [
+     437,
+     -773
+    ],
+    "13": [
+     120,
+     442
+    ]
+   }
+  },
+  "uniE058.cross_high": {
+   "alias": "uniE058.high",
+   "points": {
+    "3": [
+     300,
+     1011
+    ],
+    "13": [
+     300,
+     442
+    ]
+   }
+  },
+  "uniE058.roomen_e03c": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     404,
+     271
+    ],
+    "8": [
+     146,
+     -780
+    ],
+    "13": [
+     422,
+     442
+    ]
+   },
+   "comment": "upper tehtar stay where they sit on a plain sarince after U+E03C, clear of its bowl; lower ones follow the hook"
+  },
+  "uniE058.roomen_dec": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     404,
+     271
+    ],
+    "8": [
+     279,
+     -807
+    ],
+    "13": [
+     422,
+     442
+    ]
+   }
+  },
+  "uniE000.lig.conr": {
+   "alias": "uniE000.lig"
+  },
+  "uniE029.conr": {
+   "alias": "uniE029"
+  },
+  "uniE039.conr": {
+   "alias": "uniE039"
+  },
+  "uniE039.var1.conr": {
+   "alias": "uniE039.var1"
+  },
+  "uniE039.var2.conr": {
+   "alias": "uniE039.var2"
+  },
+  "uniE031.conr": {
+   "alias": "uniE031"
+  },
+  "uniE03D.conr": {
+   "alias": "uniE03D"
+  },
+  "uniE036.conr": {
+   "alias": "uniE036"
+  },
+  "uniE02D.conr": {
+   "alias": "uniE02D"
+  },
+  "uniE037.conr": {
+   "alias": "uniE037"
+  },
+  "uniE037.var.conr": {
+   "alias": "uniE037.var"
+  },
+  "uniE01A.conr": {
+   "alias": "uniE01A"
+  },
+  "uniE01E.conr": {
+   "alias": "uniE01E"
+  },
+  "uniE01B.conr": {
+   "alias": "uniE01B"
+  },
+  "uniE01F.conr": {
+   "alias": "uniE01F"
+  },
+  "uniE036.conb": {
+   "alias": "uniE036.conl"
+  },
+  "uniE01B.conb": {
+   "alias": "uniE01B.conl"
+  },
+  "uniE01F.conb": {
+   "alias": "uniE01F.conl"
+  },
+  "uniE032.conr": {
+   "alias": "uniE032"
+  },
+  "uniE058.e032": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     -96,
+     357
+    ],
+    "8": [
+     -96,
+     -687
+    ],
+    "13": [
+     -78,
+     528
+    ]
+   }
+  },
+  "uniE050.e03c": {
+   "alias": "uniE050.norm"
+  },
+  "uniE051.e03c": {
+   "alias": "uniE051.norm"
+  },
+  "uniE039.var4": {
+   "alias": "uniE039.var1",
+   "points": {
+    "3": [
+     650,
+     1844
+    ],
+    "8": [
+     730,
+     -128
+    ],
+    "13": [
+     730,
+     442
+    ]
+   }
+  },
+  "uniE039.var4.conr": {
+   "alias": "uniE039.var1",
+   "points": {
+    "3": [
+     650,
+     1844
+    ],
+    "8": [
+     730,
+     -128
+    ],
+    "13": [
+     730,
+     442
+    ]
+   }
+  }
+ },
+ "underline_own": {
+  "uniE058.roomen": "uline_sarince_roomen",
+  "uniE058.cross": "uline_sarince_cross",
+  "uniE058.cross_high": "uline_sarince_cross_high",
+  "uniE037.var": "uline_e037_var",
+  "uniE058.roomen_e03c": "uline_sarince_roomen_e03c",
+  "uniE058.roomen_dec": "uline_sarince_roomen_dec",
+  "uniE000.lig": "uline_tinco_lig",
+  "uniE000.lig.conr": "uline_tinco_lig",
+  "uniE058.e032": "uline_sarince_e032",
+  "uniE070": "uline_digit0",
+  "uniE071": "uline_digit1",
+  "uniE072": "uline_digit2",
+  "uniE073": "uline_digit3",
+  "uniE074": "uline_digit4",
+  "uniE075": "uline_digit5",
+  "uniE076": "uline_digit6",
+  "uniE077": "uline_digit7",
+  "uniE078": "uline_digit8",
+  "uniE079": "uline_digit9",
+  "uniE07A": "uline_digit10",
+  "uniE07B": "uline_digit11",
+  "uniE039.var4": "uline_whvar4",
+  "uniE039.var4.conr": "uline_whvar4"
+ },
+ "underline_segments": {
+  "uline_sarince_roomen": [
+   [
+    46,
+    602
+   ]
+  ],
+  "uline_sarince_cross": [
+   [
+    586,
+    1741
+   ]
+  ],
+  "uline_sarince_cross_high": [
+   [
+    -85,
+    1902
+   ]
+  ],
+  "uline_e037_var": [
+   [
+    -85,
+    758
+   ]
+  ],
+  "uline_sarince_roomen_e03c": [
+   [
+    -212,
+    344
+   ]
+  ],
+  "uline_sarince_roomen_dec": [
+   [
+    -79,
+    477
+   ]
+  ],
+  "uline_tinco_lig": [
+   [
+    -85,
+    912
+   ]
+  ],
+  "uline_sarince_e032": [
+   [
+    -454,
+    102
+   ]
+  ],
+  "uline_digit0": [
+   [
+    -85,
+    1171
+   ]
+  ],
+  "uline_digit0_ring": [
+   [
+    -85,
+    288
+   ],
+   [
+    808,
+    1171
+   ]
+  ],
+  "uline_digit1": [
+   [
+    -85,
+    1205
+   ]
+  ],
+  "uline_digit1_ring": [
+   [
+    -85,
+    282
+   ],
+   [
+    802,
+    1205
+   ]
+  ],
+  "uline_digit2": [
+   [
+    -85,
+    1865
+   ]
+  ],
+  "uline_digit2_ring": [
+   [
+    -85,
+    612
+   ],
+   [
+    1132,
+    1865
+   ]
+  ],
+  "uline_digit3": [
+   [
+    -85,
+    2525
+   ]
+  ],
+  "uline_digit3_ring": [
+   [
+    -85,
+    942
+   ],
+   [
+    1462,
+    2525
+   ]
+  ],
+  "uline_digit4": [
+   [
+    -85,
+    102
+   ],
+   [
+    450,
+    800
+   ]
+  ],
+  "uline_digit4_ring": [
+   [
+    -85,
+    102
+   ]
+  ],
+  "uline_digit5": [
+   [
+    -85,
+    102
+   ],
+   [
+    450,
+    800
+   ],
+   [
+    1240,
+    1575
+   ]
+  ],
+  "uline_digit5_ring": [
+   [
+    -85,
+    102
+   ],
+   [
+    450,
+    800
+   ]
+  ],
+  "uline_digit6": [
+   [
+    -85,
+    102
+   ],
+   [
+    450,
+    800
+   ],
+   [
+    1240,
+    2235
+   ]
+  ],
+  "uline_digit6_ring": [
+   [
+    -85,
+    102
+   ],
+   [
+    450,
+    800
+   ],
+   [
+    1762,
+    2235
+   ]
+  ],
+  "uline_digit7": [
+   [
+    -85,
+    560
+   ]
+  ],
+  "uline_digit7_ring": [],
+  "uline_digit8": [
+   [
+    -85,
+    560
+   ],
+   [
+    904,
+    1884
+   ]
+  ],
+  "uline_digit8_ring": [
+   [
+    -85,
+    560
+   ],
+   [
+    1472,
+    1884
+   ]
+  ],
+  "uline_digit9": [
+   [
+    -85,
+    560
+   ],
+   [
+    904,
+    2529
+   ]
+  ],
+  "uline_digit9_ring": [
+   [
+    -85,
+    560
+   ],
+   [
+    904,
+    1280
+   ],
+   [
+    1800,
+    2529
+   ]
+  ],
+  "uline_digit10": [
+   [
+    -85,
+    1268
+   ]
+  ],
+  "uline_digit10_ring": [
+   [
+    -85,
+    310
+   ],
+   [
+    828,
+    1268
+   ]
+  ],
+  "uline_digit11": [
+   [
+    350,
+    798
+   ]
+  ],
+  "uline_digit11_ring": [],
+  "uline_whvar4": [
+   [
+    -85,
+    1550
+   ]
+  ]
+ },
+ "zwj_ligatures": [
+  {
+   "comment": "silme + any following letter (silme's joining form, e.g. silme.lig_harma) without typing a ZWJ, under Discretionary Ligatures. (The bowl joins that also need a ZWJ by default are left to ss01, which already makes all of them.)",
+   "feature": "dlig",
+   "first": [
+    "uniE024"
+   ],
+   "second": [
+    "uniE000",
+    "uniE001",
+    "uniE002",
+    "uniE003",
+    "uniE004",
+    "uniE005",
+    "uniE006",
+    "uniE007",
+    "uniE008",
+    "uniE009",
+    "uniE00A",
+    "uniE00B",
+    "uniE00C",
+    "uniE00D",
+    "uniE00E",
+    "uniE00F",
+    "uniE010",
+    "uniE011",
+    "uniE012",
+    "uniE013",
+    "uniE014",
+    "uniE015",
+    "uniE016",
+    "uniE017",
+    "uniE018",
+    "uniE019",
+    "uniE01A",
+    "uniE01B",
+    "uniE01C",
+    "uniE01D",
+    "uniE01E",
+    "uniE01F",
+    "uniE020",
+    "uniE021",
+    "uniE022",
+    "uniE023",
+    "uniE024",
+    "uniE025",
+    "uniE026",
+    "uniE027",
+    "uniE028",
+    "uniE029",
+    "uniE02A",
+    "uniE02B",
+    "uniE02D",
+    "uniE02E",
+    "uniE030",
+    "uniE031",
+    "uniE032",
+    "uniE034",
+    "uniE036",
+    "uniE037",
+    "uniE039",
+    "uniE03A",
+    "uniE03B",
+    "uniE03C",
+    "uniE03D",
+    "uniE058",
+    "uniE037.var",
+    "uniE039.var1",
+    "uniE039.var2",
+    "uniE039.var4"
+   ]
+  },
+  {
+   "comment": "harma or hwesta + tinco sharing one extended stem (the original's ZWJ ligature: extended harma/hwesta + uniE000.lig) without typing a ZWJ",
+   "feature": "dlig",
+   "first": [
+    "uniE00A",
+    "uniE00B"
+   ],
+   "second": [
+    "uniE000"
+   ]
+  },
+  {
+   "comment": "any letter + long carrier: the carrier's ligature form under the letter (uniE02C.lig, as after a typed ZWJ), as stylistic set ss15",
+   "feature": "ss15",
+   "first": [
+    "uniE000",
+    "uniE001",
+    "uniE002",
+    "uniE003",
+    "uniE004",
+    "uniE005",
+    "uniE006",
+    "uniE007",
+    "uniE008",
+    "uniE009",
+    "uniE00A",
+    "uniE00B",
+    "uniE00C",
+    "uniE00D",
+    "uniE00E",
+    "uniE00F",
+    "uniE010",
+    "uniE011",
+    "uniE012",
+    "uniE013",
+    "uniE014",
+    "uniE015",
+    "uniE016",
+    "uniE017",
+    "uniE018",
+    "uniE019",
+    "uniE01A",
+    "uniE01B",
+    "uniE01C",
+    "uniE01D",
+    "uniE01E",
+    "uniE01F",
+    "uniE020",
+    "uniE021",
+    "uniE022",
+    "uniE023",
+    "uniE024",
+    "uniE025",
+    "uniE026",
+    "uniE027",
+    "uniE028",
+    "uniE029",
+    "uniE02A",
+    "uniE02B",
+    "uniE02C",
+    "uniE02D",
+    "uniE02E",
+    "uniE030",
+    "uniE031",
+    "uniE032",
+    "uniE034",
+    "uniE036",
+    "uniE037",
+    "uniE039",
+    "uniE03A",
+    "uniE03B",
+    "uniE03C",
+    "uniE03D",
+    "uniE058",
+    "uniE037.var",
+    "uniE039.var1",
+    "uniE039.var2",
+    "uniE039.var4"
+   ],
+   "second": [
+    "uniE02C"
+   ],
+   "replace": {
+    "uniE02C": "uniE02C.tehta"
+   },
+   "name": "Long carrier under tengwa"
+  }
+ ],
+ "character_variants": {
+  "cv01": {
+   "name": "PFA alternate",
+   "alternates": {
+    "uniE037": [
+     "uniE037.var"
+    ]
+   }
+  },
+  "cv02": {
+   "name": "WH-tengwa variants (1: reversed romen, 2: mirrored hyarmen, 3: looped)",
+   "alternates": {
+    "uniE039": [
+     "uniE039.var1",
+     "uniE039.var2",
+     "uniE039.var4"
+    ]
+   }
+  },
+  "ss16": {
+   "name": "PFA alternate",
+   "alternates": {
+    "uniE037": [
+     "uniE037.var"
+    ]
+   }
+  },
+  "ss17": {
+   "name": "WH-tengwa looped",
+   "alternates": {
+    "uniE039": [
+     "uniE039.var4"
+    ]
+   }
+  }
+ },
+ "composites": {
+  "uniE058.roomen_e03c": {
+   "comment": "sarince.roomen moved so its tail meets the tail of U+E03C",
+   "base": "uniE058.roomen",
+   "offset": [
+    -258,
+    -7
+   ],
+   "advance": 753
+  },
+  "uniE058.roomen_dec": {
+   "comment": "sarince.roomen moved so its tail meets the tail of decorated roomen/arda",
+   "base": "uniE058.roomen",
+   "offset": [
+    -125,
+    -34
+   ],
+   "advance": 886
+  }
+ },
+ "constructed": {
+  "uniE000.lig.conr": {
+   "comment": "tinco's ligature half (after extended harma/hwesta) with the tail of tinco's sarince-joining form: uniE000.lig above y=520, uniE000.conr's tail below (its bowl sits 560 units further right in tinco)",
+   "advance": 827,
+   "pieces": [
+    {
+     "glyph": "uniE000.lig",
+     "outside": [
+      40,
+      -300,
+      3000,
+      520
+     ]
+    },
+    {
+     "glyph": "uniE000.conr",
+     "offset": [
+      -560,
+      0
+     ],
+     "inside": [
+      40,
+      -300,
+      3000,
+      520
+     ]
+    }
+   ]
+  },
+  "uniE029.conr": {
+   "comment": "bottom stroke runs on into sarince's bar (the up-turned flick removed)",
+   "advance": 1440,
+   "pieces": [
+    {
+     "glyph": "uniE029",
+     "outside": [
+      {
+       "poly": [
+        [
+         1300,
+         132
+        ],
+        [
+         1452,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         392
+        ],
+        [
+         1300,
+         392
+        ]
+       ]
+      },
+      [
+       1452,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "rect": [
+      1150,
+      2,
+      1452,
+      144
+     ]
+    }
+   ]
+  },
+  "uniE039.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1152,
+   "pieces": [
+    {
+     "glyph": "uniE039",
+     "outside": [
+      {
+       "poly": [
+        [
+         1012,
+         192
+        ],
+        [
+         1164,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         452
+        ],
+        [
+         1012,
+         452
+        ]
+       ]
+      },
+      [
+       1164,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       880,
+       2
+      ],
+      [
+       1164,
+       2
+      ],
+      [
+       1164,
+       144
+      ],
+      [
+       1012,
+       192
+      ],
+      [
+       880,
+       192
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE039.var1.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1165,
+   "pieces": [
+    {
+     "glyph": "uniE039.var1",
+     "outside": [
+      {
+       "poly": [
+        [
+         1105,
+         166
+        ],
+        [
+         1177,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         426
+        ],
+        [
+         1105,
+         426
+        ]
+       ]
+      },
+      [
+       1177,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       930,
+       2
+      ],
+      [
+       1177,
+       2
+      ],
+      [
+       1177,
+       144
+      ],
+      [
+       1105,
+       166
+      ],
+      [
+       930,
+       166
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE039.var2.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1228,
+   "pieces": [
+    {
+     "glyph": "uniE039.var2",
+     "outside": [
+      {
+       "poly": [
+        [
+         1168,
+         170
+        ],
+        [
+         1240,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         430
+        ],
+        [
+         1168,
+         430
+        ]
+       ]
+      },
+      [
+       1240,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       990,
+       2
+      ],
+      [
+       1240,
+       2
+      ],
+      [
+       1240,
+       144
+      ],
+      [
+       1168,
+       170
+      ],
+      [
+       990,
+       170
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE031.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1077,
+   "pieces": [
+    {
+     "glyph": "uniE031",
+     "outside": [
+      {
+       "poly": [
+        [
+         877,
+         158
+        ],
+        [
+         1089,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         250
+        ],
+        [
+         877,
+         250
+        ]
+       ]
+      },
+      [
+       1089,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       700,
+       2
+      ],
+      [
+       1089,
+       2
+      ],
+      [
+       1089,
+       144
+      ],
+      [
+       877,
+       158
+      ],
+      [
+       700,
+       158
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE03D.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1358,
+   "pieces": [
+    {
+     "glyph": "uniE03D",
+     "outside": [
+      {
+       "poly": [
+        [
+         1258,
+         130
+        ],
+        [
+         1370,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         390
+        ],
+        [
+         1258,
+         390
+        ]
+       ]
+      },
+      [
+       1370,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "rect": [
+      1100,
+      2,
+      1370,
+      144
+     ]
+    }
+   ]
+  },
+  "uniE036.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1211,
+   "pieces": [
+    {
+     "glyph": "uniE036",
+     "outside": [
+      {
+       "poly": [
+        [
+         1151,
+         154
+        ],
+        [
+         1223,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         414
+        ],
+        [
+         1151,
+         414
+        ]
+       ]
+      },
+      [
+       1223,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       1000,
+       2
+      ],
+      [
+       1223,
+       2
+      ],
+      [
+       1223,
+       144
+      ],
+      [
+       1151,
+       154
+      ],
+      [
+       1000,
+       154
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE02D.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 615,
+   "pieces": [
+    {
+     "glyph": "uniE02D"
+    },
+    {
+     "rect": [
+      300,
+      2,
+      627,
+      144
+     ]
+    }
+   ]
+  },
+  "uniE037.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1248,
+   "pieces": [
+    {
+     "glyph": "uniE037"
+    },
+    {
+     "rect": [
+      1050,
+      2,
+      1260,
+      144
+     ]
+    }
+   ]
+  },
+  "uniE037.var.conr": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1222,
+   "pieces": [
+    {
+     "glyph": "uniE037.var"
+    },
+    {
+     "rect": [
+      1000,
+      2,
+      1234,
+      144
+     ]
+    }
+   ]
+  },
+  "uniE01A.conr": {
+   "comment": "extended harma with harma's sarince-joining foot at the baseline",
+   "advance": 1340,
+   "pieces": [
+    {
+     "glyph": "uniE01A"
+    },
+    {
+     "glyph": "uniE00A.conr",
+     "inside": [
+      1120,
+      -60,
+      1400,
+      300
+     ]
+    }
+   ]
+  },
+  "uniE01E.conr": {
+   "comment": "extended anca with anca's sarince-joining foot at the baseline",
+   "advance": 1983,
+   "pieces": [
+    {
+     "glyph": "uniE01E"
+    },
+    {
+     "glyph": "uniE00E.conr",
+     "inside": [
+      1760,
+      -60,
+      2100,
+      300
+     ]
+    }
+   ]
+  },
+  "uniE01B.conr": {
+   "comment": "extended hwesta with quesse's sarince-joining bar at x-height (raised sarince follows)",
+   "advance": 1324,
+   "pieces": [
+    {
+     "glyph": "uniE01B"
+    },
+    {
+     "glyph": "uniE003.conr",
+     "offset": [
+      12,
+      0
+     ],
+     "inside": [
+      1150,
+      600,
+      1500,
+      1000
+     ]
+    }
+   ]
+  },
+  "uniE01F.conr": {
+   "comment": "extended unque with quesse's sarince-joining bar at x-height (raised sarince follows)",
+   "advance": 1970,
+   "pieces": [
+    {
+     "glyph": "uniE01F"
+    },
+    {
+     "glyph": "uniE003.conr",
+     "offset": [
+      658,
+      0
+     ],
+     "inside": [
+      1796,
+      600,
+      2200,
+      1000
+     ]
+    }
+   ]
+  },
+  "uniE036.conb": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1211,
+   "pieces": [
+    {
+     "glyph": "uniE036.conl",
+     "outside": [
+      {
+       "poly": [
+        [
+         1151,
+         154
+        ],
+        [
+         1223,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         414
+        ],
+        [
+         1151,
+         414
+        ]
+       ]
+      },
+      [
+       1223,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       1000,
+       2
+      ],
+      [
+       1223,
+       2
+      ],
+      [
+       1223,
+       144
+      ],
+      [
+       1151,
+       154
+      ],
+      [
+       1000,
+       154
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE01B.conb": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1324,
+   "pieces": [
+    {
+     "glyph": "uniE01B.conl"
+    },
+    {
+     "glyph": "uniE003.conr",
+     "offset": [
+      12,
+      0
+     ],
+     "inside": [
+      1150,
+      600,
+      1500,
+      1000
+     ]
+    }
+   ]
+  },
+  "uniE01F.conb": {
+   "comment": "bottom stroke runs on into sarince's bar at the baseline",
+   "advance": 1970,
+   "pieces": [
+    {
+     "glyph": "uniE01F.conl"
+    },
+    {
+     "glyph": "uniE003.conr",
+     "offset": [
+      658,
+      0
+     ],
+     "inside": [
+      1796,
+      600,
+      2200,
+      1000
+     ]
+    }
+   ]
+  },
+  "uniE032.conr": {
+   "comment": "tail cut where the moved roomen-style sarince (uniE058.e032) takes over",
+   "advance": 1026,
+   "pieces": [
+    {
+     "glyph": "uniE032",
+     "outside": [
+      806,
+      -3000,
+      3000,
+      3000
+     ]
+    }
+   ]
+  },
+  "uniE058.e032": {
+   "comment": "roomen-style sarince without its long tail, moved so its stroke continues U+E032's tail",
+   "advance": 511,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       95,
+       3000
+      ],
+      [
+       -3000,
+       -380,
+       200,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -500,
+      86
+     ]
+    }
+   ]
+  },
+  "uniE050.e03c": {
+   "comment": "bar above, ending at U+E03C's stem instead of crossing it",
+   "advance": 0,
+   "pieces": [
+    {
+     "glyph": "uniE050.norm",
+     "outside": [
+      -3000,
+      -3000,
+      -432,
+      3000
+     ]
+    }
+   ]
+  },
+  "uniE051.e03c": {
+   "comment": "bar below, ending at U+E03C's curved stroke instead of crossing it",
+   "advance": 0,
+   "pieces": [
+    {
+     "glyph": "uniE051.norm",
+     "outside": {
+      "poly": [
+       [
+        -3000,
+        -338
+       ],
+       [
+        -376,
+        -338
+       ],
+       [
+        -362,
+        -318
+       ],
+       [
+        -348,
+        -298
+       ],
+       [
+        -332,
+        -278
+       ],
+       [
+        -314,
+        -258
+       ],
+       [
+        -296,
+        -238
+       ],
+       [
+        -276,
+        -218
+       ],
+       [
+        -254,
+        -198
+       ],
+       [
+        -232,
+        -178
+       ],
+       [
+        -208,
+        -158
+       ],
+       [
+        -184,
+        -138
+       ],
+       [
+        -3000,
+        -138
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "uniE070": {
+   "comment": "tengwar digit 0: U+E030 as it is",
+   "advance": 1086,
+   "pieces": [
+    {
+     "glyph": "uniE030"
+    }
+   ]
+  },
+  "uniE071": {
+   "comment": "tengwar digit 1: U+E003's top bar (curled start, stem taken out, rising end) over U+E032's bowl (its top flick taken off)",
+   "advance": 1120,
+   "pieces": [
+    {
+     "glyph": "uniE032",
+     "outside": [
+      560,
+      560,
+      4000,
+      1000
+     ],
+     "offset": [
+      40,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE003",
+     "inside": {
+      "poly": [
+       [
+        -1060,
+        726.3274336283185
+       ],
+       [
+        460,
+        727.0
+       ],
+       [
+        640,
+        731.0
+       ],
+       [
+        641,
+        731.032
+       ],
+       [
+        641,
+        4000
+       ],
+       [
+        -1060,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      -60,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE003",
+     "inside": [
+      {
+       "poly": [
+        [
+         640,
+         737.816
+        ],
+        [
+         677,
+         739.0
+        ],
+        [
+         677,
+         4000
+        ],
+        [
+         640,
+         4000
+        ]
+       ]
+      },
+      {
+       "poly": [
+        [
+         677,
+         740
+        ],
+        [
+         1110,
+         848.25
+        ],
+        [
+         1110,
+         4000
+        ],
+        [
+         677,
+         4000
+        ]
+       ]
+      }
+     ],
+     "offset": [
+      -273,
+      0
+     ]
+    }
+   ]
+  },
+  "uniE072": {
+   "comment": "tengwar digit 2: U+E007's top bar, shortened in its straight middle, over two U+E032 bowls; the first bowl's tail ends inside the second",
+   "advance": 1780,
+   "pieces": [
+    {
+     "glyph": "uniE032",
+     "outside": [
+      [
+       560,
+       560,
+       4000,
+       1000
+      ],
+      [
+       900,
+       -4000,
+       4000,
+       4000
+      ]
+     ],
+     "offset": [
+      40,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE032",
+     "outside": [
+      1220,
+      560,
+      4000,
+      1000
+     ],
+     "offset": [
+      700,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": {
+      "poly": [
+       [
+        -1060,
+        720.6666666666666
+       ],
+       [
+        440,
+        721.0
+       ],
+       [
+        641,
+        722.005
+       ],
+       [
+        641,
+        4000
+       ],
+       [
+        -1060,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      -60,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": [
+      {
+       "poly": [
+        [
+         640,
+         722.99
+        ],
+        [
+         642,
+         723.0
+        ],
+        [
+         942,
+         727.0
+        ],
+        [
+         1242,
+         735.0
+        ],
+        [
+         1342,
+         741.0
+        ],
+        [
+         1342,
+         4000
+        ],
+        [
+         640,
+         4000
+        ]
+       ]
+      },
+      {
+       "poly": [
+        [
+         1342,
+         742
+        ],
+        [
+         1770,
+         847.6340425531915
+        ],
+        [
+         1770,
+         4000
+        ],
+        [
+         1342,
+         4000
+        ]
+       ]
+      }
+     ],
+     "offset": [
+      -258,
+      0
+     ]
+    }
+   ]
+  },
+  "uniE073": {
+   "comment": "tengwar digit 3: U+E007's top bar, lengthened in its straight middle, over three U+E032 bowls",
+   "advance": 2440,
+   "pieces": [
+    {
+     "glyph": "uniE032",
+     "outside": [
+      [
+       560,
+       560,
+       4000,
+       1000
+      ],
+      [
+       900,
+       -4000,
+       4000,
+       4000
+      ]
+     ],
+     "offset": [
+      40,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE032",
+     "outside": [
+      [
+       1220,
+       560,
+       4000,
+       1000
+      ],
+      [
+       1560,
+       -4000,
+       4000,
+       4000
+      ]
+     ],
+     "offset": [
+      700,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE032",
+     "outside": [
+      1880,
+      560,
+      4000,
+      1000
+     ],
+     "offset": [
+      1360,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": {
+      "poly": [
+       [
+        -1060,
+        720.6666666666666
+       ],
+       [
+        440,
+        721.0
+       ],
+       [
+        641,
+        722.005
+       ],
+       [
+        641,
+        4000
+       ],
+       [
+        -1060,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      -60,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": [
+      {
+       "poly": [
+        [
+         1102,
+         722.0
+        ],
+        [
+         1302,
+         723.0
+        ],
+        [
+         1602,
+         727.0
+        ],
+        [
+         1902,
+         735.0
+        ],
+        [
+         2002,
+         741.0
+        ],
+        [
+         2002,
+         4000
+        ],
+        [
+         1102,
+         4000
+        ]
+       ]
+      },
+      {
+       "poly": [
+        [
+         2002,
+         742
+        ],
+        [
+         2430,
+         847.6340425531915
+        ],
+        [
+         2430,
+         4000
+        ],
+        [
+         2002,
+         4000
+        ]
+       ]
+      }
+     ],
+     "offset": [
+      402,
+      0
+     ]
+    },
+    {
+     "rect": [
+      639,
+      723,
+      1103,
+      872
+     ]
+    }
+   ]
+  },
+  "uniE074": {
+   "comment": "tengwar digit 4: U+E018's extended stem running into U+E024's bowl and curled end, moved down to the descender line",
+   "advance": 1270,
+   "pieces": [
+    {
+     "glyph": "uniE018",
+     "inside": {
+      "poly": [
+       [
+        -4000,
+        -280
+       ],
+       [
+        380,
+        -280
+       ],
+       [
+        380,
+        -200
+       ],
+       [
+        377,
+        450
+       ],
+       [
+        377,
+        4000
+       ],
+       [
+        -4000,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      20,
+      0
+     ]
+    },
+    {
+     "poly": [
+      [
+       172,
+       -280
+      ],
+      [
+       379,
+       -280
+      ],
+      [
+       388,
+       -430
+      ],
+      [
+       170,
+       -430
+      ]
+     ]
+    },
+    {
+     "glyph": "uniE024",
+     "inside": [
+      [
+       -4000,
+       -4000,
+       4000,
+       -430
+      ],
+      [
+       650,
+       -4000,
+       4000,
+       10
+      ]
+     ],
+     "offset": [
+      90,
+      -790
+     ]
+    }
+   ]
+  },
+  "uniE075": {
+   "comment": "tengwar digit 5: 4 + U+E007's top bar (from the stem on, rising end) + one U+E032 bowl",
+   "advance": 1490,
+   "pieces": [
+    {
+     "glyph": "uniE018",
+     "inside": {
+      "poly": [
+       [
+        -4000,
+        -280
+       ],
+       [
+        380,
+        -280
+       ],
+       [
+        380,
+        -200
+       ],
+       [
+        377,
+        450
+       ],
+       [
+        377,
+        4000
+       ],
+       [
+        -4000,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      20,
+      0
+     ]
+    },
+    {
+     "poly": [
+      [
+       172,
+       -280
+      ],
+      [
+       379,
+       -280
+      ],
+      [
+       388,
+       -430
+      ],
+      [
+       170,
+       -430
+      ]
+     ]
+    },
+    {
+     "glyph": "uniE024",
+     "inside": [
+      [
+       -4000,
+       -4000,
+       4000,
+       -430
+      ],
+      [
+       650,
+       -4000,
+       4000,
+       10
+      ]
+     ],
+     "offset": [
+      90,
+      -790
+     ]
+    },
+    {
+     "glyph": "uniE032",
+     "outside": [
+      930,
+      560,
+      4000,
+      1000
+     ],
+     "offset": [
+      410,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": {
+      "poly": [
+       [
+        270,
+        720.9888888888889
+       ],
+       [
+        320,
+        721.0
+       ],
+       [
+        521,
+        722.005
+       ],
+       [
+        521,
+        4000
+       ],
+       [
+        270,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      -180,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": [
+      {
+       "poly": [
+        [
+         520,
+         725.5066666666667
+        ],
+        [
+         632,
+         727.0
+        ],
+        [
+         932,
+         735.0
+        ],
+        [
+         1032,
+         741.0
+        ],
+        [
+         1032,
+         4000
+        ],
+        [
+         520,
+         4000
+        ]
+       ]
+      },
+      {
+       "poly": [
+        [
+         1032,
+         742
+        ],
+        [
+         1460,
+         847.6340425531915
+        ],
+        [
+         1460,
+         4000
+        ],
+        [
+         1032,
+         4000
+        ]
+       ]
+      }
+     ],
+     "offset": [
+      -568,
+      0
+     ]
+    }
+   ]
+  },
+  "uniE076": {
+   "comment": "tengwar digit 6: 4 + U+E007's top bar + two U+E032 bowls",
+   "advance": 2150,
+   "pieces": [
+    {
+     "glyph": "uniE018",
+     "inside": {
+      "poly": [
+       [
+        -4000,
+        -280
+       ],
+       [
+        380,
+        -280
+       ],
+       [
+        380,
+        -200
+       ],
+       [
+        377,
+        450
+       ],
+       [
+        377,
+        4000
+       ],
+       [
+        -4000,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      20,
+      0
+     ]
+    },
+    {
+     "poly": [
+      [
+       172,
+       -280
+      ],
+      [
+       379,
+       -280
+      ],
+      [
+       388,
+       -430
+      ],
+      [
+       170,
+       -430
+      ]
+     ]
+    },
+    {
+     "glyph": "uniE024",
+     "inside": [
+      [
+       -4000,
+       -4000,
+       4000,
+       -430
+      ],
+      [
+       650,
+       -4000,
+       4000,
+       10
+      ]
+     ],
+     "offset": [
+      90,
+      -790
+     ]
+    },
+    {
+     "glyph": "uniE032",
+     "outside": [
+      [
+       930,
+       560,
+       4000,
+       1000
+      ],
+      [
+       1270,
+       -4000,
+       4000,
+       4000
+      ]
+     ],
+     "offset": [
+      410,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE032",
+     "outside": [
+      1590,
+      560,
+      4000,
+      1000
+     ],
+     "offset": [
+      1070,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": {
+      "poly": [
+       [
+        270,
+        720.9888888888889
+       ],
+       [
+        320,
+        721.0
+       ],
+       [
+        521,
+        722.005
+       ],
+       [
+        521,
+        4000
+       ],
+       [
+        270,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      -180,
+      0
+     ]
+    },
+    {
+     "glyph": "uniE007",
+     "inside": [
+      {
+       "poly": [
+        [
+         792,
+         722.0
+        ],
+        [
+         992,
+         723.0
+        ],
+        [
+         1292,
+         727.0
+        ],
+        [
+         1592,
+         735.0
+        ],
+        [
+         1692,
+         741.0
+        ],
+        [
+         1692,
+         4000
+        ],
+        [
+         792,
+         4000
+        ]
+       ]
+      },
+      {
+       "poly": [
+        [
+         1692,
+         742
+        ],
+        [
+         2120,
+         847.6340425531915
+        ],
+        [
+         2120,
+         4000
+        ],
+        [
+         1692,
+         4000
+        ]
+       ]
+      }
+     ],
+     "offset": [
+      92,
+      0
+     ]
+    },
+    {
+     "rect": [
+      519,
+      723,
+      793,
+      872
+     ]
+    }
+   ]
+  },
+  "uniE077": {
+   "comment": "tengwar digit 7: U+E018's extended stem running into the right side and lower curve of U+E030, moved down to the descender line",
+   "advance": 930,
+   "pieces": [
+    {
+     "glyph": "uniE018",
+     "inside": {
+      "poly": [
+       [
+        -4000,
+        -173
+       ],
+       [
+        838,
+        -173
+       ],
+       [
+        838,
+        -200
+       ],
+       [
+        835,
+        450
+       ],
+       [
+        835,
+        4000
+       ],
+       [
+        -4000,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      478,
+      0
+     ]
+    },
+    {
+     "poly": [
+      [
+       630,
+       -173
+      ],
+      [
+       837,
+       -173
+      ],
+      [
+       835,
+       -323
+      ],
+      [
+       630,
+       -323
+      ]
+     ]
+    },
+    {
+     "glyph": "uniE030",
+     "inside": [
+      -4000,
+      -4000,
+      4000,
+      -323
+     ],
+     "offset": [
+      -168,
+      -823
+     ]
+    }
+   ]
+  },
+  "uniE078": {
+   "comment": "tengwar digit 8: 7 + U+E009 (its arch on the baseline bar) sharing 7's stem; U+E009's own foot left out",
+   "advance": 1799,
+   "pieces": [
+    {
+     "glyph": "uniE018",
+     "inside": {
+      "poly": [
+       [
+        -4000,
+        -173
+       ],
+       [
+        838,
+        -173
+       ],
+       [
+        838,
+        -200
+       ],
+       [
+        835,
+        450
+       ],
+       [
+        835,
+        4000
+       ],
+       [
+        -4000,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      478,
+      0
+     ]
+    },
+    {
+     "poly": [
+      [
+       630,
+       -173
+      ],
+      [
+       837,
+       -173
+      ],
+      [
+       835,
+       -323
+      ],
+      [
+       630,
+       -323
+      ]
+     ]
+    },
+    {
+     "glyph": "uniE030",
+     "inside": [
+      -4000,
+      -4000,
+      4000,
+      -323
+     ],
+     "offset": [
+      -168,
+      -823
+     ]
+    },
+    {
+     "glyph": "uniE009",
+     "inside": [
+      630,
+      -4000,
+      4000,
+      1000
+     ],
+     "offset": [
+      478,
+      0
+     ]
+    }
+   ]
+  },
+  "uniE079": {
+   "comment": "tengwar digit 9: 7 + U+E00D (two arches on the baseline bar) sharing 7's stem; U+E00D's own foot left out",
+   "advance": 2444,
+   "pieces": [
+    {
+     "glyph": "uniE018",
+     "inside": {
+      "poly": [
+       [
+        -4000,
+        -173
+       ],
+       [
+        838,
+        -173
+       ],
+       [
+        838,
+        -200
+       ],
+       [
+        835,
+        450
+       ],
+       [
+        835,
+        4000
+       ],
+       [
+        -4000,
+        4000
+       ]
+      ]
+     },
+     "offset": [
+      478,
+      0
+     ]
+    },
+    {
+     "poly": [
+      [
+       630,
+       -173
+      ],
+      [
+       837,
+       -173
+      ],
+      [
+       835,
+       -323
+      ],
+      [
+       630,
+       -323
+      ]
+     ]
+    },
+    {
+     "glyph": "uniE030",
+     "inside": [
+      -4000,
+      -4000,
+      4000,
+      -323
+     ],
+     "offset": [
+      -168,
+      -823
+     ]
+    },
+    {
+     "glyph": "uniE00D",
+     "inside": [
+      630,
+      -4000,
+      4000,
+      1000
+     ],
+     "offset": [
+      478,
+      0
+     ]
+    }
+   ]
+  },
+  "uniE039.var4.conr": {
+   "comment": "WH-tengwa variant 4: the foot's flick taken off where its top edge is lowest (y 144) and the stroke run on at the baseline into sarince's bar, as on the other WH forms",
+   "advance": 1465,
+   "pieces": [
+    {
+     "glyph": "uniE039.var4",
+     "outside": [
+      {
+       "poly": [
+        [
+         1275,
+         144
+        ],
+        [
+         3000,
+         144
+        ],
+        [
+         3000,
+         426
+        ],
+        [
+         1275,
+         426
+        ]
+       ]
+      },
+      [
+       1477,
+       -400,
+       3000,
+       3000
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       1100,
+       2
+      ],
+      [
+       1477,
+       2
+      ],
+      [
+       1477,
+       144
+      ],
+      [
+       1275,
+       144
+      ],
+      [
+       1100,
+       144
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "gsub_class_alias": {
+  "uniE000.lig.conr": "uniE000.lig",
+  "uniE039.var4": "uniE039.var1",
+  "uniE039.var4.conr": "uniE039.var1.conr"
+ },
+ "sarince_joins": [
+  {
+   "comment": "sarince joins at the baseline",
+   "letters": {
+    "uniE029": "uniE029.conr",
+    "uniE039": "uniE039.conr",
+    "uniE039.var1": "uniE039.var1.conr",
+    "uniE039.var2": "uniE039.var2.conr",
+    "uniE031": "uniE031.conr",
+    "uniE03D": "uniE03D.conr",
+    "uniE036": "uniE036.conr",
+    "uniE036.conl": "uniE036.conb",
+    "uniE02D": "uniE02D.conr",
+    "uniE037": "uniE037.conr",
+    "uniE037.var": "uniE037.var.conr",
+    "uniE01A": "uniE01A.conr",
+    "uniE01E": "uniE01E.conr",
+    "uniE039.var4": "uniE039.var4.conr"
+   }
+  },
+  {
+   "comment": "sarince joins the x-height bar and is raised, as after quesse",
+   "letters": {
+    "uniE01B": "uniE01B.conr",
+    "uniE01B.conl": "uniE01B.conb",
+    "uniE01F": "uniE01F.conr",
+    "uniE01F.conl": "uniE01F.conb"
+   },
+   "sarince": "uniE058.high"
+  },
+  {
+   "comment": "roomen-style sarince continues the tail of U+E032",
+   "letters": {
+    "uniE032": "uniE032.conr"
+   },
+   "sarince": "uniE058.e032"
+  }
+ ],
+ "tehta_ligatures": [
+  {
+   "comment": "two narrow o-tehtar become the double narrow o, side by side as in Tengwar Telcontar OTL, instead of a stack",
+   "seq": [
+    "uniE04A.narrow",
+    "uniE04A.narrow"
+   ],
+   "to": "uniE04A.double_narrow"
+  }
+ ],
+ "tehta_contextual": [
+  {
+   "comment": "bars above/below U+E03C end at its stem",
+   "bases": [
+    "uniE03C"
+   ],
+   "map": {
+    "uniE050.norm": "uniE050.e03c",
+    "uniE051.norm": "uniE051.e03c"
+   }
+  },
+  {
+   "comment": "dot above (U+E044) and dot below (U+E045) become combining marks on tengwar digits",
+   "bases": [
+    "uniE070",
+    "uniE071",
+    "uniE072",
+    "uniE073",
+    "uniE074",
+    "uniE075",
+    "uniE076",
+    "uniE077",
+    "uniE078",
+    "uniE079",
+    "uniE07A",
+    "uniE07B"
+   ],
+   "map": {
+    "uniE044": "uniE044.norm",
+    "uniE045": "uniE045.norm"
+   },
+   "between": [
+    "uniE07D",
+    "uniE044.norm",
+    "uniE045.norm"
+   ]
+  }
+ ],
+ "rule_like": [
+  {
+   "comment": "the bar below takes roomen's form on arda too",
+   "targets": [
+    "uniE051.roomen"
+   ],
+   "like": {
+    "uniE021": "uniE020",
+    "uniE021.conl": "uniE020.conl",
+    "uniE021.open": "uniE020.open",
+    "uniE021.conl_open": "uniE020.conl_open",
+    "uniE021.dec": "uniE020.dec",
+    "uniE021.dec_open": "uniE020.dec_open"
+   }
+  }
+ ],
+ "narrow_rules_otl": {
+  "comment": "the two narrow o-tehta rules of Tengwar Telcontar OTL 0.09 (GSUB lookup 67), with this font's glyph names plus the other forms of the same letters; other tehtar are skipped as in OTL. Applied after the original font's own rules, to the o-tehta and to the other upper tehtar that follow it.",
+  "map": {
+   "uniE04A.norm": "uniE04A.narrow",
+   "uniE04A.double_norm": "uniE04A.double_narrow",
+   "uniE042.norm": "uniE042.narrow",
+   "uniE046.norm": "uniE046.narrow",
+   "uniE04C.norm": "uniE04C.narrow",
+   "uniE04C.double_norm": "uniE04C.double_narrow"
+  },
+  "rules": [
+   {
+    "comment": "short letter before a tall one",
+    "back": [
+     "uniE02C",
+     "uniE02C.conl",
+     "uniE02C.dec",
+     "uniE02D",
+     "uniE02D.conr",
+     "uniE02D.dec",
+     "uniE02E",
+     "uniE02E.conb",
+     "uniE02E.conl",
+     "uniE02E.conr",
+     "uniE02E.dec",
+     "uniE030",
+     "uniE032",
+     "uniE032.conr",
+     "uniE032.dec",
+     "uniE032.desc",
+     "uniE034",
+     "uniE034.conr",
+     "uniE034.long"
+    ],
+    "look": [
+     "uniE000.lig",
+     "uniE008",
+     "uniE008.conr",
+     "uniE008.dec",
+     "uniE009",
+     "uniE009.conr",
+     "uniE009.dec",
+     "uniE00C",
+     "uniE00C.conr",
+     "uniE00C.dec",
+     "uniE00D",
+     "uniE00D.conr",
+     "uniE00D.dec",
+     "uniE018",
+     "uniE018.conr",
+     "uniE018.dec",
+     "uniE019",
+     "uniE019.conr",
+     "uniE019.dec",
+     "uniE01C",
+     "uniE01C.conr",
+     "uniE01C.dec",
+     "uniE01D",
+     "uniE01D.conr",
+     "uniE01D.dec",
+     "uniE024.lig_open",
+     "uniE024.open",
+     "uniE026.open",
+     "uniE028",
+     "uniE028.conr",
+     "uniE028.dec",
+     "uniE02C",
+     "uniE02C.conl",
+     "uniE02C.dec",
+     "uniE02D",
+     "uniE02D.conr",
+     "uniE02D.dec",
+     "uniE02E",
+     "uniE02E.conb",
+     "uniE02E.conl",
+     "uniE02E.conr",
+     "uniE02E.dec",
+     "uniE03C",
+     "uniE065",
+     "uniE066",
+     "uniE067"
+    ]
+   },
+   {
+    "comment": "letters whose tehta sits towards the right (o-tehta)",
+    "back": [
+     "uniE00A",
+     "uniE00A.conr",
+     "uniE00A.dec",
+     "uniE00B",
+     "uniE00B.conb",
+     "uniE00B.conl",
+     "uniE00B.conr",
+     "uniE00B.dec",
+     "uniE00E",
+     "uniE00E.conr",
+     "uniE00E.dec",
+     "uniE00F",
+     "uniE00F.conb",
+     "uniE00F.conl",
+     "uniE00F.conr",
+     "uniE00F.dec",
+     "uniE01A",
+     "uniE01A.conr",
+     "uniE01A.dec",
+     "uniE01B",
+     "uniE01B.conb",
+     "uniE01B.conl",
+     "uniE01B.conr",
+     "uniE01B.dec",
+     "uniE01E",
+     "uniE01E.conr",
+     "uniE01E.dec",
+     "uniE01F",
+     "uniE01F.conb",
+     "uniE01F.conl",
+     "uniE01F.conr",
+     "uniE01F.dec",
+     "uniE024.flat",
+     "uniE024.lig_flat",
+     "uniE026.flat",
+     "uniE029",
+     "uniE029.conr"
+    ],
+    "look": [],
+    "targets": [
+     "uniE04A.norm",
+     "uniE04A.double_norm"
+    ]
+   },
+   {
+    "comment": "letters whose tehta sits towards the right (other upper tehtar; not on anca/unque and their extended forms, where the o-tehta takes its wide form instead)",
+    "back": [
+     "uniE00A",
+     "uniE00A.conr",
+     "uniE00A.dec",
+     "uniE00B",
+     "uniE00B.conb",
+     "uniE00B.conl",
+     "uniE00B.conr",
+     "uniE00B.dec",
+     "uniE01A",
+     "uniE01A.conr",
+     "uniE01A.dec",
+     "uniE01B",
+     "uniE01B.conb",
+     "uniE01B.conl",
+     "uniE01B.conr",
+     "uniE01B.dec",
+     "uniE024.flat",
+     "uniE024.lig_flat",
+     "uniE026.flat",
+     "uniE029",
+     "uniE029.conr"
+    ],
+    "look": [],
+    "targets": [
+     "uniE042.norm",
+     "uniE046.norm",
+     "uniE04C.norm",
+     "uniE04C.double_norm"
+    ]
+   }
+  ]
+ },
+ "underline_mark_variants": [
+  {
+   "segment": "uline_digit0",
+   "base": "uniE070",
+   "mark": "uniE07D",
+   "variant": "uline_digit0_ring"
+  },
+  {
+   "segment": "uline_digit1",
+   "base": "uniE071",
+   "mark": "uniE07D",
+   "variant": "uline_digit1_ring"
+  },
+  {
+   "segment": "uline_digit2",
+   "base": "uniE072",
+   "mark": "uniE07D",
+   "variant": "uline_digit2_ring"
+  },
+  {
+   "segment": "uline_digit3",
+   "base": "uniE073",
+   "mark": "uniE07D",
+   "variant": "uline_digit3_ring"
+  },
+  {
+   "segment": "uline_digit4",
+   "base": "uniE074",
+   "mark": "uniE07D",
+   "variant": "uline_digit4_ring"
+  },
+  {
+   "segment": "uline_digit5",
+   "base": "uniE075",
+   "mark": "uniE07D",
+   "variant": "uline_digit5_ring"
+  },
+  {
+   "segment": "uline_digit6",
+   "base": "uniE076",
+   "mark": "uniE07D",
+   "variant": "uline_digit6_ring"
+  },
+  {
+   "segment": "uline_digit7",
+   "base": "uniE077",
+   "mark": "uniE07D",
+   "variant": "uline_digit7_ring"
+  },
+  {
+   "segment": "uline_digit8",
+   "base": "uniE078",
+   "mark": "uniE07D",
+   "variant": "uline_digit8_ring"
+  },
+  {
+   "segment": "uline_digit9",
+   "base": "uniE079",
+   "mark": "uniE07D",
+   "variant": "uline_digit9_ring"
+  },
+  {
+   "segment": "uline_digit10",
+   "base": "uniE07A",
+   "mark": "uniE07D",
+   "variant": "uline_digit10_ring"
+  },
+  {
+   "segment": "uline_digit11",
+   "base": "uniE07B",
+   "mark": "uniE07D",
+   "variant": "uline_digit11_ring"
+  }
+ ],
+ "published_stylistic_sets": [
+  {
+   "from": "ss01",
+   "name": "Connect tengwar whenever possible"
+  },
+  {
+   "from": "ss02",
+   "name": "Tehta on silme to the right"
+  },
+  {
+   "from": "ss03",
+   "name": "Decorated tengwar word-initially"
+  },
+  {
+   "from": "ss04",
+   "name": "Decorated tengwar everywhere"
+  },
+  {
+   "from": "ss10",
+   "name": "Underline tengwar"
+  },
+  {
+   "from": "ss14",
+   "name": "Crossed sarince (S-hook)"
+  },
+  {
+   "from": "ss05",
+   "name": "Non-descending W-tengwa"
+  },
+  {
+   "from": "ss06",
+   "name": "WH-tengwa as reversed romen"
+  },
+  {
+   "from": "ss07",
+   "name": "WH-tengwa as mirrored hyarmen"
+  },
+  {
+   "from": "ss17",
+   "name": "WH-tengwa looped"
+  },
+  {
+   "from": "ss08",
+   "name": "Marked osse at word end"
+  },
+  {
+   "from": "ss09",
+   "name": "Marked osse everywhere"
+  },
+  {
+   "from": "ss15",
+   "name": "Ara under tengwar"
+  },
+  {
+   "from": "ss16",
+   "name": "PFA alternate"
+  },
+  {
+   "from": "ss11",
+   "name": "Latin: round r after o"
+  },
+  {
+   "from": "ss12",
+   "name": "Latin: round r after b, o, p"
+  },
+  {
+   "from": "ss13",
+   "name": "Latin: round r everywhere"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+# Ring under tengwar digits (U+E07D), one character for every digit.
+# Tengwar Annatar Glaemscrafu encodes this ring as four zero-width characters
+# drawn at different offsets; here U+E07D is a combining mark and each digit
+# carries an anchor at the centre of the ring.
+# Digits 0-9 were redrawn from Telcontar's own letters (2026-12-11); these positions
+# are first approximations: under the bowl(s) where there is room, otherwise inside
+# or beside the descending hook (inside it for 4 and 7), at least about 25 units
+# clear of the outline. 10 and 11 are Glaemscrafu's digits, at their earlier places.
+
+# anchor on the ring = centre of its outline (Glaemscrafu's U+00A8 ring, imported into U+E07D)
+markClass uniE07D <anchor -626 -374> @NUMBER_RING;
+
+lookup number_ring {
+    pos base uniE070 <anchor 536 -370> mark @NUMBER_RING;   #  0: under the bowl
+    pos base uniE071 <anchor 530 -370> mark @NUMBER_RING;   #  1: under the bowl
+    pos base uniE072 <anchor 860 -370> mark @NUMBER_RING;   #  2: under the middle of the bowls
+    pos base uniE073 <anchor 1190 -370> mark @NUMBER_RING;   #  3: under the middle of the bowls
+    pos base uniE074 <anchor 615 -335> mark @NUMBER_RING;   #  4: inside the hook
+    pos base uniE075 <anchor 1410 -380> mark @NUMBER_RING;   #  5: right of the hook, under the end of the bowl
+    pos base uniE076 <anchor 1490 -370> mark @NUMBER_RING;   #  6: right of the hook, under the bowls
+    pos base uniE077 <anchor 340 -300> mark @NUMBER_RING;   #  7: inside the hook
+    pos base uniE078 <anchor 1200 -370> mark @NUMBER_RING;   #  8: under the arch
+    pos base uniE079 <anchor 1528 -370> mark @NUMBER_RING;   #  9: under the arches
+    pos base uniE07A <anchor 556 -374> mark @NUMBER_RING;   # 10: under the bowl (Glaemscrafu's digit)
+    pos base uniE07B <anchor 556 -374> mark @NUMBER_RING;   # 11: as for 10 (Glaemscrafu's digit)
+} number_ring;
+
+
+# Dot above (U+E044) and dot below (U+E045) on tengwar digits.
+# Above: on one line for most digits, over the ring position; centred over the part after
+# the stem for 5 (6, 8 and 9: 80 units left of centre); beside the stem at x-height for 4 and 7 (as Alcarin);
+# tucked into the curve under the top hook for 10 and 11.
+# Below: under the centre of the ring (U+E07D) for the same digit, with the dot's top
+# where the ring's top is (as Alcarin aligns its dot below with its ring).
+markClass uniE044.norm <anchor 0 1166> @NUMBER_DOT_ABOVE;
+markClass uniE045.norm <anchor 0 -280> @NUMBER_DOT_BELOW;
+
+lookup number_dots {
+    pos base uniE070 <anchor 536 1268> mark @NUMBER_DOT_ABOVE <anchor 536 -324> mark @NUMBER_DOT_BELOW;   #  0: above over the ring position
+    pos base uniE071 <anchor 530 1268> mark @NUMBER_DOT_ABOVE <anchor 530 -324> mark @NUMBER_DOT_BELOW;   #  1: above over the ring position
+    pos base uniE072 <anchor 860 1268> mark @NUMBER_DOT_ABOVE <anchor 860 -324> mark @NUMBER_DOT_BELOW;   #  2: above over the ring position
+    pos base uniE073 <anchor 1190 1268> mark @NUMBER_DOT_ABOVE <anchor 1190 -324> mark @NUMBER_DOT_BELOW;   #  3: above over the ring position
+    pos base uniE074 <anchor 780 1066> mark @NUMBER_DOT_ABOVE <anchor 615 -289> mark @NUMBER_DOT_BELOW;   #  4: above beside the stem, at x-height (as Alcarin)
+    pos base uniE075 <anchor 936 1268> mark @NUMBER_DOT_ABOVE <anchor 1410 -334> mark @NUMBER_DOT_BELOW;   #  5: above centred over the part after the stem
+    pos base uniE076 <anchor 1186 1268> mark @NUMBER_DOT_ABOVE <anchor 1490 -324> mark @NUMBER_DOT_BELOW;   #  6: above over the part after the stem, a little left of centre
+    pos base uniE077 <anchor 230 1066> mark @NUMBER_DOT_ABOVE <anchor 340 -254> mark @NUMBER_DOT_BELOW;   #  7: above beside the stem, at x-height (as Alcarin)
+    pos base uniE078 <anchor 1250 1268> mark @NUMBER_DOT_ABOVE <anchor 1200 -324> mark @NUMBER_DOT_BELOW;   #  8: above over the part after the stem, a little left of centre
+    pos base uniE079 <anchor 1572 1268> mark @NUMBER_DOT_ABOVE <anchor 1528 -324> mark @NUMBER_DOT_BELOW;   #  9: above over the part after the stem, a little left of centre
+    pos base uniE07A <anchor 735 1612> mark @NUMBER_DOT_ABOVE <anchor 556 -328> mark @NUMBER_DOT_BELOW;   # 10: above tucked into the curve under the top hook
+    pos base uniE07B <anchor 735 1612> mark @NUMBER_DOT_ABOVE <anchor 556 -328> mark @NUMBER_DOT_BELOW;   # 11: above tucked into the curve under the top hook
+} number_dots;
+
+feature mark {
+    lookup number_ring;
+    lookup number_dots;
+} mark;
