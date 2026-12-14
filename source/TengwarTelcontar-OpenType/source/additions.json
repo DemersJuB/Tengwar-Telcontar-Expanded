@@ -498,7 +498,71 @@
   "uline_digit11_ring",
   "uniE039.var4",
   "uniE039.var4.conr",
-  "uline_whvar4"
+  "uline_whvar4",
+  "uniE024.conr",
+  "uniE058.silme",
+  "uline_sarince_silme",
+  "uline_uniE024_conr",
+  "uniE024.flat.conr",
+  "uniE058.silme_flat",
+  "uline_sarince_silme_flat",
+  "uline_uniE024_flat_conr",
+  "uniE024.open.conr",
+  "uniE058.silme_open",
+  "uline_sarince_silme_open",
+  "uline_uniE024_open_conr",
+  "uniE024.dec.conr",
+  "uniE058.silme_dec",
+  "uline_sarince_silme_dec",
+  "uline_uniE024_dec_conr",
+  "uniE024.dec_flat.conr",
+  "uniE058.silme_dec_flat",
+  "uline_sarince_silme_dec_flat",
+  "uline_uniE024_dec_flat_conr",
+  "uniE024.dec_open.conr",
+  "uniE058.silme_dec_open",
+  "uline_sarince_silme_dec_open",
+  "uline_uniE024_dec_open_conr",
+  "uniE026.conr",
+  "uniE058.aare",
+  "uline_sarince_aare",
+  "uline_uniE026_conr",
+  "uniE026.flat.conr",
+  "uniE058.aare_flat",
+  "uline_sarince_aare_flat",
+  "uline_uniE026_flat_conr",
+  "uniE026.open.conr",
+  "uniE058.aare_open",
+  "uline_sarince_aare_open",
+  "uline_uniE026_open_conr",
+  "uniE026.dec.conr",
+  "uniE058.aare_dec",
+  "uline_sarince_aare_dec",
+  "uline_uniE026_dec_conr",
+  "uniE026.dec_flat.conr",
+  "uniE058.aare_dec_flat",
+  "uline_sarince_aare_dec_flat",
+  "uline_uniE026_dec_flat_conr",
+  "uniE026.dec_open.conr",
+  "uniE058.aare_dec_open",
+  "uline_sarince_aare_dec_open",
+  "uline_uniE026_dec_open_conr",
+  "uniE058.silmenuq",
+  "uline_sarince_silmenuq",
+  "uniE058.silmenuq_dec",
+  "uline_sarince_silmenuq_dec",
+  "uniE058.aarenuq",
+  "uline_sarince_aarenuq",
+  "uniE058.aarenuq_dec",
+  "uline_sarince_aarenuq_dec",
+  "uniE025.conr",
+  "uline_uniE025_conr",
+  "uniE025.dec.conr",
+  "uline_uniE025_dec_conr",
+  "uniE027.conr",
+  "uline_uniE027_conr",
+  "uniE027.dec.conr",
+  "uline_uniE027_dec_conr"
  ],
  "narrow_tehtar": [
   {
@@ -572,7 +636,39 @@
     "uniE058.roomen_e03c": "uniE058.cross",
     "uniE058.roomen_dec": "uniE058.cross",
     "uniE058.e032": "uniE058.cross",
-    "uniE032.conr": "uniE032"
+    "uniE032.conr": "uniE032",
+    "uniE058.silme": "uniE058.cross",
+    "uniE024.conr": "uniE024",
+    "uniE058.silme_flat": "uniE058.cross",
+    "uniE024.flat.conr": "uniE024.flat",
+    "uniE058.silme_open": "uniE058.cross",
+    "uniE024.open.conr": "uniE024.open",
+    "uniE058.silme_dec": "uniE058.cross",
+    "uniE024.dec.conr": "uniE024.dec",
+    "uniE058.silme_dec_flat": "uniE058.cross",
+    "uniE024.dec_flat.conr": "uniE024.dec_flat",
+    "uniE058.silme_dec_open": "uniE058.cross",
+    "uniE024.dec_open.conr": "uniE024.dec_open",
+    "uniE058.aare": "uniE058.cross",
+    "uniE026.conr": "uniE026",
+    "uniE058.aare_flat": "uniE058.cross",
+    "uniE026.flat.conr": "uniE026.flat",
+    "uniE058.aare_open": "uniE058.cross",
+    "uniE026.open.conr": "uniE026.open",
+    "uniE058.aare_dec": "uniE058.cross",
+    "uniE026.dec.conr": "uniE026.dec",
+    "uniE058.aare_dec_flat": "uniE058.cross",
+    "uniE026.dec_flat.conr": "uniE026.dec_flat",
+    "uniE058.aare_dec_open": "uniE058.cross",
+    "uniE026.dec_open.conr": "uniE026.dec_open",
+    "uniE058.silmenuq": "uniE058.cross",
+    "uniE058.silmenuq_dec": "uniE058.cross",
+    "uniE058.aarenuq": "uniE058.cross",
+    "uniE058.aarenuq_dec": "uniE058.cross",
+    "uniE025.conr": "uniE025",
+    "uniE025.dec.conr": "uniE025.dec",
+    "uniE027.conr": "uniE027",
+    "uniE027.dec.conr": "uniE027.dec"
    },
    "tehtar_after": {
     "comment": "upper tehtar on the crossed sarince take their narrow forms, clear of the loop",
@@ -639,7 +735,39 @@
   "uniE07B": "uniE032",
   "uniE07D": "uniE045.norm",
   "uniE039.var4": "uniE039.var1",
-  "uniE039.var4.conr": "uniE039.var4"
+  "uniE039.var4.conr": "uniE039.var4",
+  "uniE058.silme": "uniE058",
+  "uniE024.conr": "uniE024",
+  "uniE058.silme_flat": "uniE058",
+  "uniE024.flat.conr": "uniE024.flat",
+  "uniE058.silme_open": "uniE058",
+  "uniE024.open.conr": "uniE024.open",
+  "uniE058.silme_dec": "uniE058",
+  "uniE024.dec.conr": "uniE024.dec",
+  "uniE058.silme_dec_flat": "uniE058",
+  "uniE024.dec_flat.conr": "uniE024.dec_flat",
+  "uniE058.silme_dec_open": "uniE058",
+  "uniE024.dec_open.conr": "uniE024.dec_open",
+  "uniE058.aare": "uniE058",
+  "uniE026.conr": "uniE026",
+  "uniE058.aare_flat": "uniE058",
+  "uniE026.flat.conr": "uniE026.flat",
+  "uniE058.aare_open": "uniE058",
+  "uniE026.open.conr": "uniE026.open",
+  "uniE058.aare_dec": "uniE058",
+  "uniE026.dec.conr": "uniE026.dec",
+  "uniE058.aare_dec_flat": "uniE058",
+  "uniE026.dec_flat.conr": "uniE026.dec_flat",
+  "uniE058.aare_dec_open": "uniE058",
+  "uniE026.dec_open.conr": "uniE026.dec_open",
+  "uniE058.silmenuq": "uniE058",
+  "uniE058.silmenuq_dec": "uniE058",
+  "uniE058.aarenuq": "uniE058",
+  "uniE058.aarenuq_dec": "uniE058",
+  "uniE025.conr": "uniE025",
+  "uniE025.dec.conr": "uniE025.dec",
+  "uniE027.conr": "uniE027",
+  "uniE027.dec.conr": "uniE027.dec"
  },
  "pos_alias": {
   "uniE042.narrow": {
@@ -855,6 +983,326 @@
      442
     ]
    }
+  },
+  "uniE024.conr": {
+   "alias": "uniE024"
+  },
+  "uniE058.silme": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     359,
+     860
+    ],
+    "8": [
+     359,
+     -184
+    ],
+    "13": [
+     377,
+     1031
+    ]
+   }
+  },
+  "uniE024.flat.conr": {
+   "alias": "uniE024.flat"
+  },
+  "uniE058.silme_flat": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     359,
+     859
+    ],
+    "8": [
+     359,
+     -185
+    ],
+    "13": [
+     377,
+     1030
+    ]
+   }
+  },
+  "uniE024.open.conr": {
+   "alias": "uniE024.open"
+  },
+  "uniE058.silme_open": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     359,
+     860
+    ],
+    "8": [
+     359,
+     -184
+    ],
+    "13": [
+     377,
+     1031
+    ]
+   }
+  },
+  "uniE024.dec.conr": {
+   "alias": "uniE024.dec"
+  },
+  "uniE058.silme_dec": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     348,
+     894
+    ],
+    "8": [
+     348,
+     -150
+    ],
+    "13": [
+     366,
+     1065
+    ]
+   }
+  },
+  "uniE024.dec_flat.conr": {
+   "alias": "uniE024.dec_flat"
+  },
+  "uniE058.silme_dec_flat": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     348,
+     894
+    ],
+    "8": [
+     348,
+     -150
+    ],
+    "13": [
+     366,
+     1065
+    ]
+   }
+  },
+  "uniE024.dec_open.conr": {
+   "alias": "uniE024.dec_open"
+  },
+  "uniE058.silme_dec_open": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     348,
+     893
+    ],
+    "8": [
+     348,
+     -151
+    ],
+    "13": [
+     366,
+     1064
+    ]
+   }
+  },
+  "uniE026.conr": {
+   "alias": "uniE026"
+  },
+  "uniE058.aare": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     392,
+     417
+    ],
+    "8": [
+     392,
+     -627
+    ],
+    "13": [
+     410,
+     588
+    ]
+   }
+  },
+  "uniE026.flat.conr": {
+   "alias": "uniE026.flat"
+  },
+  "uniE058.aare_flat": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     387,
+     413
+    ],
+    "8": [
+     387,
+     -631
+    ],
+    "13": [
+     405,
+     584
+    ]
+   }
+  },
+  "uniE026.open.conr": {
+   "alias": "uniE026.open"
+  },
+  "uniE058.aare_open": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     387,
+     412
+    ],
+    "8": [
+     387,
+     -632
+    ],
+    "13": [
+     405,
+     583
+    ]
+   }
+  },
+  "uniE026.dec.conr": {
+   "alias": "uniE026.dec"
+  },
+  "uniE058.aare_dec": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     376,
+     372
+    ],
+    "8": [
+     376,
+     -672
+    ],
+    "13": [
+     394,
+     543
+    ]
+   }
+  },
+  "uniE026.dec_flat.conr": {
+   "alias": "uniE026.dec_flat"
+  },
+  "uniE058.aare_dec_flat": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     376,
+     372
+    ],
+    "8": [
+     376,
+     -672
+    ],
+    "13": [
+     394,
+     543
+    ]
+   }
+  },
+  "uniE026.dec_open.conr": {
+   "alias": "uniE026.dec_open"
+  },
+  "uniE058.aare_dec_open": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     376,
+     372
+    ],
+    "8": [
+     376,
+     -672
+    ],
+    "13": [
+     394,
+     543
+    ]
+   }
+  },
+  "uniE058.silmenuq": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     189,
+     248
+    ],
+    "8": [
+     189,
+     -796
+    ],
+    "13": [
+     207,
+     419
+    ]
+   }
+  },
+  "uniE058.silmenuq_dec": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     121,
+     248
+    ],
+    "8": [
+     121,
+     -796
+    ],
+    "13": [
+     139,
+     419
+    ]
+   }
+  },
+  "uniE058.aarenuq": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     307,
+     248
+    ],
+    "8": [
+     307,
+     -796
+    ],
+    "13": [
+     325,
+     419
+    ]
+   }
+  },
+  "uniE058.aarenuq_dec": {
+   "alias": "uniE058",
+   "points": {
+    "3": [
+     300,
+     248
+    ],
+    "8": [
+     300,
+     -796
+    ],
+    "13": [
+     318,
+     419
+    ]
+   }
+  },
+  "uniE025.conr": {
+   "alias": "uniE025"
+  },
+  "uniE025.dec.conr": {
+   "alias": "uniE025.dec"
+  },
+  "uniE027.conr": {
+   "alias": "uniE027"
+  },
+  "uniE027.dec.conr": {
+   "alias": "uniE027.dec"
   }
  },
  "underline_own": {
@@ -880,7 +1328,39 @@
   "uniE07A": "uline_digit10",
   "uniE07B": "uline_digit11",
   "uniE039.var4": "uline_whvar4",
-  "uniE039.var4.conr": "uline_whvar4"
+  "uniE039.var4.conr": "uline_whvar4",
+  "uniE058.silme": "uline_sarince_silme",
+  "uniE024.conr": "uline_uniE024_conr",
+  "uniE058.silme_flat": "uline_sarince_silme_flat",
+  "uniE024.flat.conr": "uline_uniE024_flat_conr",
+  "uniE058.silme_open": "uline_sarince_silme_open",
+  "uniE024.open.conr": "uline_uniE024_open_conr",
+  "uniE058.silme_dec": "uline_sarince_silme_dec",
+  "uniE024.dec.conr": "uline_uniE024_dec_conr",
+  "uniE058.silme_dec_flat": "uline_sarince_silme_dec_flat",
+  "uniE024.dec_flat.conr": "uline_uniE024_dec_flat_conr",
+  "uniE058.silme_dec_open": "uline_sarince_silme_dec_open",
+  "uniE024.dec_open.conr": "uline_uniE024_dec_open_conr",
+  "uniE058.aare": "uline_sarince_aare",
+  "uniE026.conr": "uline_uniE026_conr",
+  "uniE058.aare_flat": "uline_sarince_aare_flat",
+  "uniE026.flat.conr": "uline_uniE026_flat_conr",
+  "uniE058.aare_open": "uline_sarince_aare_open",
+  "uniE026.open.conr": "uline_uniE026_open_conr",
+  "uniE058.aare_dec": "uline_sarince_aare_dec",
+  "uniE026.dec.conr": "uline_uniE026_dec_conr",
+  "uniE058.aare_dec_flat": "uline_sarince_aare_dec_flat",
+  "uniE026.dec_flat.conr": "uline_uniE026_dec_flat_conr",
+  "uniE058.aare_dec_open": "uline_sarince_aare_dec_open",
+  "uniE026.dec_open.conr": "uline_uniE026_dec_open_conr",
+  "uniE058.silmenuq": "uline_sarince_silmenuq",
+  "uniE058.silmenuq_dec": "uline_sarince_silmenuq_dec",
+  "uniE058.aarenuq": "uline_sarince_aarenuq",
+  "uniE058.aarenuq_dec": "uline_sarince_aarenuq_dec",
+  "uniE025.conr": "uline_uniE025_conr",
+  "uniE025.dec.conr": "uline_uniE025_dec_conr",
+  "uniE027.conr": "uline_uniE027_conr",
+  "uniE027.dec.conr": "uline_uniE027_dec_conr"
  },
  "underline_segments": {
   "uline_sarince_roomen": [
@@ -1142,6 +1622,242 @@
     -85,
     1550
    ]
+  ],
+  "uline_sarince_silme": [
+   [
+    -85,
+    1051
+   ]
+  ],
+  "uline_uniE024_conr": [
+   [
+    -85,
+    1250
+   ]
+  ],
+  "uline_sarince_silme_flat": [
+   [
+    -85,
+    1051
+   ]
+  ],
+  "uline_uniE024_flat_conr": [
+   [
+    -85,
+    1250
+   ]
+  ],
+  "uline_sarince_silme_open": [
+   [
+    -85,
+    1051
+   ]
+  ],
+  "uline_uniE024_open_conr": [
+   [
+    -85,
+    1250
+   ]
+  ],
+  "uline_sarince_silme_dec": [
+   [
+    -85,
+    1040
+   ]
+  ],
+  "uline_uniE024_dec_conr": [
+   [
+    -85,
+    1411
+   ]
+  ],
+  "uline_sarince_silme_dec_flat": [
+   [
+    -85,
+    1040
+   ]
+  ],
+  "uline_uniE024_dec_flat_conr": [
+   [
+    -85,
+    1411
+   ]
+  ],
+  "uline_sarince_silme_dec_open": [
+   [
+    -85,
+    1040
+   ]
+  ],
+  "uline_uniE024_dec_open_conr": [
+   [
+    -85,
+    1411
+   ]
+  ],
+  "uline_sarince_aare": [
+   [
+    861,
+    1084
+   ]
+  ],
+  "uline_uniE026_conr": [
+   [
+    1020,
+    1228
+   ]
+  ],
+  "uline_sarince_aare_flat": [
+   [
+    859,
+    1079
+   ]
+  ],
+  "uline_uniE026_flat_conr": [
+   [
+    1018,
+    1226
+   ]
+  ],
+  "uline_sarince_aare_open": [
+   [
+    859,
+    1079
+   ]
+  ],
+  "uline_uniE026_open_conr": [
+   [
+    1018,
+    1228
+   ]
+  ],
+  "uline_sarince_aare_dec": [
+   [
+    -85,
+    96
+   ],
+   [
+    344,
+    570
+   ],
+   [
+    878,
+    1068
+   ]
+  ],
+  "uline_uniE026_dec_conr": [
+   [
+    606,
+    898
+   ],
+   [
+    1208,
+    1423
+   ]
+  ],
+  "uline_sarince_aare_dec_flat": [
+   [
+    -85,
+    96
+   ],
+   [
+    344,
+    570
+   ],
+   [
+    878,
+    1068
+   ]
+  ],
+  "uline_uniE026_dec_flat_conr": [
+   [
+    604,
+    896
+   ],
+   [
+    1208,
+    1423
+   ]
+  ],
+  "uline_sarince_aare_dec_open": [
+   [
+    -85,
+    96
+   ],
+   [
+    344,
+    570
+   ],
+   [
+    878,
+    1068
+   ]
+  ],
+  "uline_uniE026_dec_open_conr": [
+   [
+    604,
+    898
+   ],
+   [
+    1208,
+    1423
+   ]
+  ],
+  "uline_sarince_silmenuq": [
+   [
+    -85,
+    419
+   ]
+  ],
+  "uline_sarince_silmenuq_dec": [
+   [
+    -85,
+    350
+   ]
+  ],
+  "uline_sarince_aarenuq": [
+   [
+    -79,
+    537
+   ]
+  ],
+  "uline_sarince_aarenuq_dec": [
+   [
+    -84,
+    530
+   ]
+  ],
+  "uline_uniE025_conr": [
+   [
+    -85,
+    652
+   ],
+   [
+    970,
+    1250
+   ]
+  ],
+  "uline_uniE025_dec_conr": [
+   [
+    -85,
+    720
+   ],
+   [
+    1100,
+    1411
+   ]
+  ],
+  "uline_uniE027_conr": [
+   [
+    -85,
+    770
+   ]
+  ],
+  "uline_uniE027_dec_conr": [
+   [
+    -85,
+    924
+   ]
   ]
  },
  "zwj_ligatures": [
@@ -1209,7 +1925,6 @@
     "uniE03B",
     "uniE03C",
     "uniE03D",
-    "uniE058",
     "uniE037.var",
     "uniE039.var1",
     "uniE039.var2",
@@ -1358,6 +2073,42 @@
     -34
    ],
    "advance": 886
+  },
+  "uniE025.conr": {
+   "comment": "uniE025 before a joined sarince (same outline; its own underline segment)",
+   "base": "uniE025",
+   "offset": [
+    0,
+    0
+   ],
+   "advance": 1165
+  },
+  "uniE025.dec.conr": {
+   "comment": "uniE025.dec before a joined sarince (same outline; its own underline segment)",
+   "base": "uniE025.dec",
+   "offset": [
+    0,
+    0
+   ],
+   "advance": 1326
+  },
+  "uniE027.conr": {
+   "comment": "uniE027 before a joined sarince (same outline; its own underline segment)",
+   "base": "uniE027",
+   "offset": [
+    0,
+    0
+   ],
+   "advance": 1177
+  },
+  "uniE027.dec.conr": {
+   "comment": "uniE027.dec before a joined sarince (same outline; its own underline segment)",
+   "base": "uniE027.dec",
+   "offset": [
+    0,
+    0
+   ],
+   "advance": 1338
   }
  },
  "constructed": {
@@ -3372,6 +4123,4666 @@
      ]
     }
    ]
+  },
+  "uniE024.conr": {
+   "comment": "uniE024 (silme) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1165,
+   "pieces": [
+    {
+     "glyph": "uniE024",
+     "outside": [
+      [
+       672,
+       -2000,
+       3000,
+       850
+      ],
+      [
+       672,
+       250,
+       3000,
+       850
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.silme": {
+   "comment": "roomen-style sarince continuing the bowl of uniE024 (silme), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 966,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -45,
+      589
+     ]
+    },
+    {
+     "poly": [
+      [
+       -495.0,
+       115.1
+      ],
+      [
+       -485.5,
+       116.3
+      ],
+      [
+       -476.2,
+       118.0
+      ],
+      [
+       -467.0,
+       120.1
+      ],
+      [
+       -457.9,
+       122.7
+      ],
+      [
+       -449.1,
+       125.6
+      ],
+      [
+       -440.3,
+       128.9
+      ],
+      [
+       -431.8,
+       132.6
+      ],
+      [
+       -423.3,
+       136.7
+      ],
+      [
+       -415.0,
+       141.1
+      ],
+      [
+       -406.8,
+       145.8
+      ],
+      [
+       -398.7,
+       150.8
+      ],
+      [
+       -390.8,
+       156.0
+      ],
+      [
+       -382.9,
+       161.6
+      ],
+      [
+       -375.2,
+       167.4
+      ],
+      [
+       -367.5,
+       173.5
+      ],
+      [
+       -360.0,
+       179.8
+      ],
+      [
+       -352.5,
+       186.3
+      ],
+      [
+       -345.2,
+       193.0
+      ],
+      [
+       -337.9,
+       199.9
+      ],
+      [
+       -330.7,
+       206.9
+      ],
+      [
+       -323.6,
+       214.1
+      ],
+      [
+       -316.5,
+       221.4
+      ],
+      [
+       -309.5,
+       228.8
+      ],
+      [
+       -302.5,
+       236.4
+      ],
+      [
+       -295.6,
+       244.0
+      ],
+      [
+       -288.8,
+       251.7
+      ],
+      [
+       -282.0,
+       259.4
+      ],
+      [
+       -275.2,
+       267.2
+      ],
+      [
+       -268.5,
+       275.0
+      ],
+      [
+       -261.7,
+       282.8
+      ],
+      [
+       -255.1,
+       290.6
+      ],
+      [
+       -248.4,
+       298.3
+      ],
+      [
+       -241.7,
+       306.1
+      ],
+      [
+       -235.1,
+       313.7
+      ],
+      [
+       -228.4,
+       321.3
+      ],
+      [
+       -221.8,
+       328.8
+      ],
+      [
+       -215.1,
+       336.2
+      ],
+      [
+       -208.4,
+       343.5
+      ],
+      [
+       -201.7,
+       350.6
+      ],
+      [
+       -195.0,
+       357.6
+      ],
+      [
+       -195.0,
+       266.9
+      ],
+      [
+       -201.6,
+       259.8
+      ],
+      [
+       -208.2,
+       252.7
+      ],
+      [
+       -214.8,
+       245.6
+      ],
+      [
+       -221.5,
+       238.6
+      ],
+      [
+       -228.2,
+       231.5
+      ],
+      [
+       -234.9,
+       224.4
+      ],
+      [
+       -241.7,
+       217.4
+      ],
+      [
+       -248.5,
+       210.3
+      ],
+      [
+       -255.4,
+       203.3
+      ],
+      [
+       -262.3,
+       196.4
+      ],
+      [
+       -269.2,
+       189.4
+      ],
+      [
+       -276.2,
+       182.5
+      ],
+      [
+       -283.2,
+       175.7
+      ],
+      [
+       -290.2,
+       168.9
+      ],
+      [
+       -297.4,
+       162.1
+      ],
+      [
+       -304.5,
+       155.4
+      ],
+      [
+       -311.7,
+       148.8
+      ],
+      [
+       -319.0,
+       142.2
+      ],
+      [
+       -326.3,
+       135.7
+      ],
+      [
+       -333.7,
+       129.3
+      ],
+      [
+       -341.1,
+       123.0
+      ],
+      [
+       -348.6,
+       116.7
+      ],
+      [
+       -356.2,
+       110.5
+      ],
+      [
+       -363.8,
+       104.5
+      ],
+      [
+       -371.4,
+       98.5
+      ],
+      [
+       -379.2,
+       92.6
+      ],
+      [
+       -387.0,
+       86.8
+      ],
+      [
+       -394.8,
+       81.2
+      ],
+      [
+       -402.8,
+       75.6
+      ],
+      [
+       -410.8,
+       70.2
+      ],
+      [
+       -418.9,
+       64.9
+      ],
+      [
+       -427.0,
+       59.7
+      ],
+      [
+       -435.2,
+       54.6
+      ],
+      [
+       -443.5,
+       49.7
+      ],
+      [
+       -451.9,
+       44.9
+      ],
+      [
+       -460.4,
+       40.3
+      ],
+      [
+       -468.9,
+       35.8
+      ],
+      [
+       -477.5,
+       31.5
+      ],
+      [
+       -486.2,
+       27.3
+      ],
+      [
+       -495.0,
+       23.3
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE024.flat.conr": {
+   "comment": "uniE024.flat (silme) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1165,
+   "pieces": [
+    {
+     "glyph": "uniE024.flat",
+     "outside": [
+      [
+       672,
+       -2000,
+       3000,
+       850
+      ],
+      [
+       672,
+       250,
+       3000,
+       850
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.silme_flat": {
+   "comment": "roomen-style sarince continuing the bowl of uniE024.flat (silme), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 966,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -45,
+      588
+     ]
+    },
+    {
+     "poly": [
+      [
+       -495.0,
+       115.1
+      ],
+      [
+       -485.5,
+       116.3
+      ],
+      [
+       -476.2,
+       118.0
+      ],
+      [
+       -467.0,
+       120.1
+      ],
+      [
+       -458.0,
+       122.6
+      ],
+      [
+       -449.1,
+       125.6
+      ],
+      [
+       -440.4,
+       128.9
+      ],
+      [
+       -431.8,
+       132.6
+      ],
+      [
+       -423.4,
+       136.6
+      ],
+      [
+       -415.1,
+       140.9
+      ],
+      [
+       -406.9,
+       145.6
+      ],
+      [
+       -398.8,
+       150.6
+      ],
+      [
+       -390.8,
+       155.9
+      ],
+      [
+       -383.0,
+       161.4
+      ],
+      [
+       -375.2,
+       167.2
+      ],
+      [
+       -367.6,
+       173.2
+      ],
+      [
+       -360.0,
+       179.5
+      ],
+      [
+       -352.6,
+       185.9
+      ],
+      [
+       -345.2,
+       192.6
+      ],
+      [
+       -337.9,
+       199.5
+      ],
+      [
+       -330.7,
+       206.5
+      ],
+      [
+       -323.6,
+       213.6
+      ],
+      [
+       -316.5,
+       220.9
+      ],
+      [
+       -309.5,
+       228.3
+      ],
+      [
+       -302.5,
+       235.8
+      ],
+      [
+       -295.6,
+       243.4
+      ],
+      [
+       -288.8,
+       251.0
+      ],
+      [
+       -282.0,
+       258.7
+      ],
+      [
+       -275.2,
+       266.5
+      ],
+      [
+       -268.4,
+       274.2
+      ],
+      [
+       -261.7,
+       282.0
+      ],
+      [
+       -255.0,
+       289.8
+      ],
+      [
+       -248.3,
+       297.5
+      ],
+      [
+       -241.7,
+       305.2
+      ],
+      [
+       -235.0,
+       312.8
+      ],
+      [
+       -228.4,
+       320.4
+      ],
+      [
+       -221.7,
+       327.9
+      ],
+      [
+       -215.1,
+       335.3
+      ],
+      [
+       -208.4,
+       342.5
+      ],
+      [
+       -201.7,
+       349.7
+      ],
+      [
+       -195.0,
+       356.6
+      ],
+      [
+       -195.0,
+       265.9
+      ],
+      [
+       -201.6,
+       258.8
+      ],
+      [
+       -208.2,
+       251.8
+      ],
+      [
+       -214.8,
+       244.7
+      ],
+      [
+       -221.5,
+       237.6
+      ],
+      [
+       -228.2,
+       230.5
+      ],
+      [
+       -234.9,
+       223.5
+      ],
+      [
+       -241.7,
+       216.4
+      ],
+      [
+       -248.5,
+       209.4
+      ],
+      [
+       -255.3,
+       202.4
+      ],
+      [
+       -262.2,
+       195.5
+      ],
+      [
+       -269.1,
+       188.6
+      ],
+      [
+       -276.1,
+       181.7
+      ],
+      [
+       -283.1,
+       174.9
+      ],
+      [
+       -290.2,
+       168.1
+      ],
+      [
+       -297.3,
+       161.3
+      ],
+      [
+       -304.5,
+       154.7
+      ],
+      [
+       -311.7,
+       148.1
+      ],
+      [
+       -319.0,
+       141.5
+      ],
+      [
+       -326.3,
+       135.0
+      ],
+      [
+       -333.7,
+       128.6
+      ],
+      [
+       -341.1,
+       122.3
+      ],
+      [
+       -348.6,
+       116.1
+      ],
+      [
+       -356.1,
+       109.9
+      ],
+      [
+       -363.8,
+       103.9
+      ],
+      [
+       -371.4,
+       97.9
+      ],
+      [
+       -379.2,
+       92.1
+      ],
+      [
+       -387.0,
+       86.3
+      ],
+      [
+       -394.8,
+       80.7
+      ],
+      [
+       -402.8,
+       75.1
+      ],
+      [
+       -410.8,
+       69.7
+      ],
+      [
+       -418.9,
+       64.4
+      ],
+      [
+       -427.0,
+       59.3
+      ],
+      [
+       -435.2,
+       54.2
+      ],
+      [
+       -443.5,
+       49.3
+      ],
+      [
+       -451.9,
+       44.6
+      ],
+      [
+       -460.4,
+       40.0
+      ],
+      [
+       -468.9,
+       35.5
+      ],
+      [
+       -477.5,
+       31.2
+      ],
+      [
+       -486.2,
+       27.1
+      ],
+      [
+       -495.0,
+       23.1
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE024.open.conr": {
+   "comment": "uniE024.open (silme) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1165,
+   "pieces": [
+    {
+     "glyph": "uniE024.open",
+     "outside": [
+      [
+       672,
+       -2000,
+       3000,
+       850
+      ],
+      [
+       672,
+       250,
+       3000,
+       850
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.silme_open": {
+   "comment": "roomen-style sarince continuing the bowl of uniE024.open (silme), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 966,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -45,
+      589
+     ]
+    },
+    {
+     "poly": [
+      [
+       -495.0,
+       114.9
+      ],
+      [
+       -485.5,
+       116.2
+      ],
+      [
+       -476.1,
+       117.8
+      ],
+      [
+       -467.0,
+       119.9
+      ],
+      [
+       -457.9,
+       122.4
+      ],
+      [
+       -449.1,
+       125.4
+      ],
+      [
+       -440.3,
+       128.7
+      ],
+      [
+       -431.7,
+       132.3
+      ],
+      [
+       -423.3,
+       136.4
+      ],
+      [
+       -415.0,
+       140.8
+      ],
+      [
+       -406.8,
+       145.5
+      ],
+      [
+       -398.7,
+       150.5
+      ],
+      [
+       -390.7,
+       155.7
+      ],
+      [
+       -382.9,
+       161.3
+      ],
+      [
+       -375.2,
+       167.1
+      ],
+      [
+       -367.5,
+       173.2
+      ],
+      [
+       -360.0,
+       179.5
+      ],
+      [
+       -352.5,
+       186.0
+      ],
+      [
+       -345.2,
+       192.7
+      ],
+      [
+       -337.9,
+       199.6
+      ],
+      [
+       -330.7,
+       206.7
+      ],
+      [
+       -323.5,
+       213.9
+      ],
+      [
+       -316.5,
+       221.2
+      ],
+      [
+       -309.5,
+       228.6
+      ],
+      [
+       -302.5,
+       236.2
+      ],
+      [
+       -295.6,
+       243.8
+      ],
+      [
+       -288.8,
+       251.5
+      ],
+      [
+       -282.0,
+       259.3
+      ],
+      [
+       -275.2,
+       267.1
+      ],
+      [
+       -268.5,
+       274.9
+      ],
+      [
+       -261.7,
+       282.7
+      ],
+      [
+       -255.1,
+       290.5
+      ],
+      [
+       -248.4,
+       298.3
+      ],
+      [
+       -241.7,
+       306.0
+      ],
+      [
+       -235.1,
+       313.7
+      ],
+      [
+       -228.4,
+       321.3
+      ],
+      [
+       -221.8,
+       328.8
+      ],
+      [
+       -215.1,
+       336.2
+      ],
+      [
+       -208.4,
+       343.5
+      ],
+      [
+       -201.7,
+       350.6
+      ],
+      [
+       -195.0,
+       357.6
+      ],
+      [
+       -195.0,
+       266.9
+      ],
+      [
+       -201.6,
+       259.8
+      ],
+      [
+       -208.2,
+       252.7
+      ],
+      [
+       -214.8,
+       245.6
+      ],
+      [
+       -221.5,
+       238.5
+      ],
+      [
+       -228.2,
+       231.4
+      ],
+      [
+       -234.9,
+       224.3
+      ],
+      [
+       -241.7,
+       217.2
+      ],
+      [
+       -248.5,
+       210.2
+      ],
+      [
+       -255.3,
+       203.2
+      ],
+      [
+       -262.2,
+       196.2
+      ],
+      [
+       -269.2,
+       189.2
+      ],
+      [
+       -276.1,
+       182.3
+      ],
+      [
+       -283.1,
+       175.4
+      ],
+      [
+       -290.2,
+       168.6
+      ],
+      [
+       -297.3,
+       161.8
+      ],
+      [
+       -304.4,
+       155.1
+      ],
+      [
+       -311.6,
+       148.4
+      ],
+      [
+       -318.9,
+       141.8
+      ],
+      [
+       -326.2,
+       135.3
+      ],
+      [
+       -333.6,
+       128.8
+      ],
+      [
+       -341.0,
+       122.5
+      ],
+      [
+       -348.5,
+       116.2
+      ],
+      [
+       -356.0,
+       110.0
+      ],
+      [
+       -363.6,
+       103.9
+      ],
+      [
+       -371.3,
+       97.9
+      ],
+      [
+       -379.0,
+       92.0
+      ],
+      [
+       -386.8,
+       86.2
+      ],
+      [
+       -394.7,
+       80.5
+      ],
+      [
+       -402.6,
+       75.0
+      ],
+      [
+       -410.6,
+       69.5
+      ],
+      [
+       -418.7,
+       64.2
+      ],
+      [
+       -426.9,
+       59.0
+      ],
+      [
+       -435.1,
+       54.0
+      ],
+      [
+       -443.4,
+       49.1
+      ],
+      [
+       -451.8,
+       44.3
+      ],
+      [
+       -460.3,
+       39.7
+      ],
+      [
+       -468.8,
+       35.3
+      ],
+      [
+       -477.5,
+       31.0
+      ],
+      [
+       -486.2,
+       26.8
+      ],
+      [
+       -495.0,
+       22.9
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE024.dec.conr": {
+   "comment": "uniE024.dec (silme) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1326,
+   "pieces": [
+    {
+     "glyph": "uniE024.dec",
+     "outside": [
+      [
+       822,
+       -2000,
+       3000,
+       850
+      ],
+      [
+       822,
+       250,
+       3000,
+       850
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.silme_dec": {
+   "comment": "roomen-style sarince continuing the bowl of uniE024.dec (silme), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 955,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -56,
+      623
+     ]
+    },
+    {
+     "poly": [
+      [
+       -506.0,
+       128.1
+      ],
+      [
+       -496.4,
+       130.7
+      ],
+      [
+       -487.0,
+       133.7
+      ],
+      [
+       -477.8,
+       137.1
+      ],
+      [
+       -468.7,
+       140.8
+      ],
+      [
+       -459.9,
+       144.8
+      ],
+      [
+       -451.1,
+       149.2
+      ],
+      [
+       -442.6,
+       153.9
+      ],
+      [
+       -434.1,
+       158.8
+      ],
+      [
+       -425.9,
+       164.0
+      ],
+      [
+       -417.7,
+       169.6
+      ],
+      [
+       -409.7,
+       175.3
+      ],
+      [
+       -401.8,
+       181.3
+      ],
+      [
+       -394.0,
+       187.5
+      ],
+      [
+       -386.4,
+       194.0
+      ],
+      [
+       -378.8,
+       200.6
+      ],
+      [
+       -371.4,
+       207.4
+      ],
+      [
+       -364.0,
+       214.4
+      ],
+      [
+       -356.7,
+       221.6
+      ],
+      [
+       -349.5,
+       228.8
+      ],
+      [
+       -342.4,
+       236.3
+      ],
+      [
+       -335.4,
+       243.8
+      ],
+      [
+       -328.4,
+       251.5
+      ],
+      [
+       -321.4,
+       259.2
+      ],
+      [
+       -314.5,
+       267.0
+      ],
+      [
+       -307.7,
+       274.9
+      ],
+      [
+       -300.9,
+       282.8
+      ],
+      [
+       -294.1,
+       290.8
+      ],
+      [
+       -287.4,
+       298.8
+      ],
+      [
+       -280.6,
+       306.8
+      ],
+      [
+       -273.9,
+       314.8
+      ],
+      [
+       -267.2,
+       322.8
+      ],
+      [
+       -260.5,
+       330.7
+      ],
+      [
+       -253.7,
+       338.6
+      ],
+      [
+       -247.0,
+       346.5
+      ],
+      [
+       -240.3,
+       354.3
+      ],
+      [
+       -233.5,
+       362.0
+      ],
+      [
+       -226.7,
+       369.6
+      ],
+      [
+       -219.8,
+       377.1
+      ],
+      [
+       -212.9,
+       384.4
+      ],
+      [
+       -206.0,
+       391.6
+      ],
+      [
+       -206.0,
+       300.9
+      ],
+      [
+       -212.7,
+       293.7
+      ],
+      [
+       -219.4,
+       286.6
+      ],
+      [
+       -226.1,
+       279.4
+      ],
+      [
+       -232.8,
+       272.2
+      ],
+      [
+       -239.6,
+       265.0
+      ],
+      [
+       -246.4,
+       257.9
+      ],
+      [
+       -253.2,
+       250.8
+      ],
+      [
+       -260.1,
+       243.7
+      ],
+      [
+       -267.0,
+       236.6
+      ],
+      [
+       -274.0,
+       229.5
+      ],
+      [
+       -280.9,
+       222.5
+      ],
+      [
+       -288.0,
+       215.6
+      ],
+      [
+       -295.0,
+       208.6
+      ],
+      [
+       -302.1,
+       201.7
+      ],
+      [
+       -309.3,
+       194.9
+      ],
+      [
+       -316.5,
+       188.1
+      ],
+      [
+       -323.7,
+       181.3
+      ],
+      [
+       -331.0,
+       174.6
+      ],
+      [
+       -338.3,
+       168.0
+      ],
+      [
+       -345.7,
+       161.4
+      ],
+      [
+       -353.1,
+       154.9
+      ],
+      [
+       -360.6,
+       148.5
+      ],
+      [
+       -368.2,
+       142.2
+      ],
+      [
+       -375.7,
+       135.9
+      ],
+      [
+       -383.4,
+       129.7
+      ],
+      [
+       -391.1,
+       123.6
+      ],
+      [
+       -398.9,
+       117.6
+      ],
+      [
+       -406.7,
+       111.7
+      ],
+      [
+       -414.6,
+       105.8
+      ],
+      [
+       -422.6,
+       100.1
+      ],
+      [
+       -430.6,
+       94.5
+      ],
+      [
+       -438.7,
+       89.0
+      ],
+      [
+       -446.9,
+       83.6
+      ],
+      [
+       -455.1,
+       78.3
+      ],
+      [
+       -463.4,
+       73.1
+      ],
+      [
+       -471.8,
+       68.1
+      ],
+      [
+       -480.2,
+       63.1
+      ],
+      [
+       -488.7,
+       58.4
+      ],
+      [
+       -497.3,
+       53.7
+      ],
+      [
+       -506.0,
+       49.2
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE024.dec_flat.conr": {
+   "comment": "uniE024.dec_flat (silme) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1326,
+   "pieces": [
+    {
+     "glyph": "uniE024.dec_flat",
+     "outside": [
+      [
+       822,
+       -2000,
+       3000,
+       850
+      ],
+      [
+       822,
+       250,
+       3000,
+       850
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.silme_dec_flat": {
+   "comment": "roomen-style sarince continuing the bowl of uniE024.dec_flat (silme), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 955,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -56,
+      623
+     ]
+    },
+    {
+     "poly": [
+      [
+       -506.0,
+       128.5
+      ],
+      [
+       -496.4,
+       131.2
+      ],
+      [
+       -487.1,
+       134.2
+      ],
+      [
+       -477.8,
+       137.6
+      ],
+      [
+       -468.8,
+       141.4
+      ],
+      [
+       -459.9,
+       145.5
+      ],
+      [
+       -451.2,
+       149.8
+      ],
+      [
+       -442.7,
+       154.5
+      ],
+      [
+       -434.3,
+       159.5
+      ],
+      [
+       -426.0,
+       164.7
+      ],
+      [
+       -417.8,
+       170.3
+      ],
+      [
+       -409.8,
+       176.0
+      ],
+      [
+       -401.9,
+       182.0
+      ],
+      [
+       -394.2,
+       188.2
+      ],
+      [
+       -386.5,
+       194.6
+      ],
+      [
+       -379.0,
+       201.3
+      ],
+      [
+       -371.5,
+       208.1
+      ],
+      [
+       -364.1,
+       215.0
+      ],
+      [
+       -356.8,
+       222.2
+      ],
+      [
+       -349.6,
+       229.4
+      ],
+      [
+       -342.5,
+       236.8
+      ],
+      [
+       -335.4,
+       244.3
+      ],
+      [
+       -328.4,
+       251.9
+      ],
+      [
+       -321.5,
+       259.7
+      ],
+      [
+       -314.6,
+       267.4
+      ],
+      [
+       -307.8,
+       275.3
+      ],
+      [
+       -300.9,
+       283.2
+      ],
+      [
+       -294.1,
+       291.1
+      ],
+      [
+       -287.4,
+       299.1
+      ],
+      [
+       -280.6,
+       307.0
+      ],
+      [
+       -273.9,
+       315.0
+      ],
+      [
+       -267.2,
+       323.0
+      ],
+      [
+       -260.5,
+       330.9
+      ],
+      [
+       -253.7,
+       338.8
+      ],
+      [
+       -247.0,
+       346.6
+      ],
+      [
+       -240.3,
+       354.3
+      ],
+      [
+       -233.5,
+       362.0
+      ],
+      [
+       -226.7,
+       369.6
+      ],
+      [
+       -219.8,
+       377.1
+      ],
+      [
+       -212.9,
+       384.4
+      ],
+      [
+       -206.0,
+       391.6
+      ],
+      [
+       -206.0,
+       300.9
+      ],
+      [
+       -212.7,
+       293.7
+      ],
+      [
+       -219.4,
+       286.5
+      ],
+      [
+       -226.1,
+       279.4
+      ],
+      [
+       -232.9,
+       272.2
+      ],
+      [
+       -239.7,
+       265.0
+      ],
+      [
+       -246.5,
+       257.9
+      ],
+      [
+       -253.3,
+       250.8
+      ],
+      [
+       -260.2,
+       243.7
+      ],
+      [
+       -267.1,
+       236.6
+      ],
+      [
+       -274.1,
+       229.5
+      ],
+      [
+       -281.1,
+       222.5
+      ],
+      [
+       -288.1,
+       215.5
+      ],
+      [
+       -295.2,
+       208.6
+      ],
+      [
+       -302.3,
+       201.7
+      ],
+      [
+       -309.5,
+       194.9
+      ],
+      [
+       -316.7,
+       188.1
+      ],
+      [
+       -323.9,
+       181.3
+      ],
+      [
+       -331.2,
+       174.6
+      ],
+      [
+       -338.5,
+       168.0
+      ],
+      [
+       -345.9,
+       161.4
+      ],
+      [
+       -353.4,
+       154.9
+      ],
+      [
+       -360.9,
+       148.5
+      ],
+      [
+       -368.4,
+       142.1
+      ],
+      [
+       -376.0,
+       135.8
+      ],
+      [
+       -383.7,
+       129.6
+      ],
+      [
+       -391.4,
+       123.5
+      ],
+      [
+       -399.1,
+       117.5
+      ],
+      [
+       -407.0,
+       111.5
+      ],
+      [
+       -414.8,
+       105.6
+      ],
+      [
+       -422.8,
+       99.9
+      ],
+      [
+       -430.8,
+       94.2
+      ],
+      [
+       -438.9,
+       88.7
+      ],
+      [
+       -447.0,
+       83.2
+      ],
+      [
+       -455.2,
+       77.8
+      ],
+      [
+       -463.5,
+       72.6
+      ],
+      [
+       -471.9,
+       67.5
+      ],
+      [
+       -480.3,
+       62.5
+      ],
+      [
+       -488.8,
+       57.6
+      ],
+      [
+       -497.4,
+       52.8
+      ],
+      [
+       -506.0,
+       48.2
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE024.dec_open.conr": {
+   "comment": "uniE024.dec_open (silme) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1326,
+   "pieces": [
+    {
+     "glyph": "uniE024.dec_open",
+     "outside": [
+      [
+       822,
+       -2000,
+       3000,
+       850
+      ],
+      [
+       822,
+       250,
+       3000,
+       850
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.silme_dec_open": {
+   "comment": "roomen-style sarince continuing the bowl of uniE024.dec_open (silme), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 955,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -56,
+      622
+     ]
+    },
+    {
+     "poly": [
+      [
+       -506.0,
+       129.1
+      ],
+      [
+       -496.5,
+       131.8
+      ],
+      [
+       -487.1,
+       134.9
+      ],
+      [
+       -477.9,
+       138.3
+      ],
+      [
+       -468.9,
+       142.0
+      ],
+      [
+       -460.1,
+       146.1
+      ],
+      [
+       -451.4,
+       150.5
+      ],
+      [
+       -442.8,
+       155.1
+      ],
+      [
+       -434.4,
+       160.1
+      ],
+      [
+       -426.1,
+       165.3
+      ],
+      [
+       -418.0,
+       170.8
+      ],
+      [
+       -410.0,
+       176.5
+      ],
+      [
+       -402.1,
+       182.4
+      ],
+      [
+       -394.3,
+       188.6
+      ],
+      [
+       -386.6,
+       195.0
+      ],
+      [
+       -379.1,
+       201.5
+      ],
+      [
+       -371.6,
+       208.3
+      ],
+      [
+       -364.2,
+       215.2
+      ],
+      [
+       -356.9,
+       222.3
+      ],
+      [
+       -349.7,
+       229.5
+      ],
+      [
+       -342.6,
+       236.8
+      ],
+      [
+       -335.5,
+       244.3
+      ],
+      [
+       -328.5,
+       251.8
+      ],
+      [
+       -321.5,
+       259.5
+      ],
+      [
+       -314.6,
+       267.2
+      ],
+      [
+       -307.8,
+       275.0
+      ],
+      [
+       -300.9,
+       282.8
+      ],
+      [
+       -294.1,
+       290.7
+      ],
+      [
+       -287.4,
+       298.6
+      ],
+      [
+       -280.6,
+       306.5
+      ],
+      [
+       -273.9,
+       314.4
+      ],
+      [
+       -267.1,
+       322.3
+      ],
+      [
+       -260.4,
+       330.2
+      ],
+      [
+       -253.7,
+       338.0
+      ],
+      [
+       -247.0,
+       345.8
+      ],
+      [
+       -240.2,
+       353.5
+      ],
+      [
+       -233.4,
+       361.1
+      ],
+      [
+       -226.6,
+       368.7
+      ],
+      [
+       -219.8,
+       376.1
+      ],
+      [
+       -212.9,
+       383.4
+      ],
+      [
+       -206.0,
+       390.6
+      ],
+      [
+       -206.0,
+       299.9
+      ],
+      [
+       -212.7,
+       292.7
+      ],
+      [
+       -219.4,
+       285.5
+      ],
+      [
+       -226.1,
+       278.3
+      ],
+      [
+       -232.8,
+       271.1
+      ],
+      [
+       -239.6,
+       264.0
+      ],
+      [
+       -246.4,
+       256.8
+      ],
+      [
+       -253.2,
+       249.6
+      ],
+      [
+       -260.1,
+       242.5
+      ],
+      [
+       -267.0,
+       235.4
+      ],
+      [
+       -273.9,
+       228.3
+      ],
+      [
+       -280.8,
+       221.2
+      ],
+      [
+       -287.8,
+       214.2
+      ],
+      [
+       -294.9,
+       207.2
+      ],
+      [
+       -302.0,
+       200.3
+      ],
+      [
+       -309.1,
+       193.4
+      ],
+      [
+       -316.3,
+       186.5
+      ],
+      [
+       -323.5,
+       179.7
+      ],
+      [
+       -330.8,
+       173.0
+      ],
+      [
+       -338.1,
+       166.3
+      ],
+      [
+       -345.4,
+       159.7
+      ],
+      [
+       -352.9,
+       153.2
+      ],
+      [
+       -360.3,
+       146.7
+      ],
+      [
+       -367.9,
+       140.4
+      ],
+      [
+       -375.4,
+       134.1
+      ],
+      [
+       -383.1,
+       127.8
+      ],
+      [
+       -390.8,
+       121.7
+      ],
+      [
+       -398.6,
+       115.7
+      ],
+      [
+       -406.4,
+       109.8
+      ],
+      [
+       -414.3,
+       103.9
+      ],
+      [
+       -422.3,
+       98.2
+      ],
+      [
+       -430.3,
+       92.6
+      ],
+      [
+       -438.4,
+       87.1
+      ],
+      [
+       -446.6,
+       81.7
+      ],
+      [
+       -454.8,
+       76.5
+      ],
+      [
+       -463.2,
+       71.4
+      ],
+      [
+       -471.6,
+       66.4
+      ],
+      [
+       -480.1,
+       61.5
+      ],
+      [
+       -488.6,
+       56.8
+      ],
+      [
+       -497.3,
+       52.2
+      ],
+      [
+       -506.0,
+       47.8
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE026.conr": {
+   "comment": "uniE026 (aare) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1177,
+   "pieces": [
+    {
+     "glyph": "uniE026",
+     "outside": [
+      [
+       717,
+       -2000,
+       3000,
+       200
+      ],
+      [
+       717,
+       -150,
+       3000,
+       200
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.aare": {
+   "comment": "roomen-style sarince continuing the bowl of uniE026 (aare), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 999,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -12,
+      146
+     ]
+    },
+    {
+     "poly": [
+      [
+       -462.0,
+       -319.1
+      ],
+      [
+       -452.7,
+       -317.4
+      ],
+      [
+       -443.5,
+       -315.4
+      ],
+      [
+       -434.5,
+       -313.0
+      ],
+      [
+       -425.6,
+       -310.2
+      ],
+      [
+       -416.8,
+       -307.1
+      ],
+      [
+       -408.1,
+       -303.7
+      ],
+      [
+       -399.6,
+       -299.9
+      ],
+      [
+       -391.2,
+       -295.9
+      ],
+      [
+       -382.9,
+       -291.6
+      ],
+      [
+       -374.7,
+       -287.0
+      ],
+      [
+       -366.7,
+       -282.1
+      ],
+      [
+       -358.7,
+       -277.0
+      ],
+      [
+       -350.8,
+       -271.7
+      ],
+      [
+       -343.1,
+       -266.1
+      ],
+      [
+       -335.4,
+       -260.3
+      ],
+      [
+       -327.8,
+       -254.4
+      ],
+      [
+       -320.3,
+       -248.2
+      ],
+      [
+       -312.9,
+       -241.9
+      ],
+      [
+       -305.5,
+       -235.4
+      ],
+      [
+       -298.2,
+       -228.8
+      ],
+      [
+       -291.0,
+       -222.1
+      ],
+      [
+       -283.9,
+       -215.2
+      ],
+      [
+       -276.8,
+       -208.2
+      ],
+      [
+       -269.8,
+       -201.1
+      ],
+      [
+       -262.8,
+       -194.0
+      ],
+      [
+       -255.9,
+       -186.7
+      ],
+      [
+       -249.0,
+       -179.5
+      ],
+      [
+       -242.1,
+       -172.1
+      ],
+      [
+       -235.3,
+       -164.8
+      ],
+      [
+       -228.6,
+       -157.4
+      ],
+      [
+       -221.9,
+       -150.0
+      ],
+      [
+       -215.1,
+       -142.6
+      ],
+      [
+       -208.5,
+       -135.3
+      ],
+      [
+       -201.8,
+       -127.9
+      ],
+      [
+       -195.2,
+       -120.7
+      ],
+      [
+       -188.5,
+       -113.4
+      ],
+      [
+       -181.9,
+       -106.3
+      ],
+      [
+       -175.3,
+       -99.2
+      ],
+      [
+       -168.6,
+       -92.2
+      ],
+      [
+       -162.0,
+       -85.4
+      ],
+      [
+       -162.0,
+       -176.1
+      ],
+      [
+       -168.5,
+       -183.1
+      ],
+      [
+       -175.1,
+       -190.1
+      ],
+      [
+       -181.7,
+       -197.2
+      ],
+      [
+       -188.3,
+       -204.2
+      ],
+      [
+       -195.0,
+       -211.2
+      ],
+      [
+       -201.7,
+       -218.2
+      ],
+      [
+       -208.4,
+       -225.2
+      ],
+      [
+       -215.2,
+       -232.2
+      ],
+      [
+       -222.0,
+       -239.1
+      ],
+      [
+       -228.9,
+       -246.0
+      ],
+      [
+       -235.8,
+       -252.8
+      ],
+      [
+       -242.8,
+       -259.7
+      ],
+      [
+       -249.8,
+       -266.4
+      ],
+      [
+       -256.8,
+       -273.1
+      ],
+      [
+       -263.9,
+       -279.8
+      ],
+      [
+       -271.1,
+       -286.4
+      ],
+      [
+       -278.3,
+       -292.9
+      ],
+      [
+       -285.6,
+       -299.4
+      ],
+      [
+       -292.9,
+       -305.8
+      ],
+      [
+       -300.3,
+       -312.1
+      ],
+      [
+       -307.7,
+       -318.3
+      ],
+      [
+       -315.2,
+       -324.4
+      ],
+      [
+       -322.8,
+       -330.5
+      ],
+      [
+       -330.4,
+       -336.4
+      ],
+      [
+       -338.1,
+       -342.3
+      ],
+      [
+       -345.9,
+       -348.0
+      ],
+      [
+       -353.7,
+       -353.6
+      ],
+      [
+       -361.6,
+       -359.1
+      ],
+      [
+       -369.5,
+       -364.5
+      ],
+      [
+       -377.5,
+       -369.8
+      ],
+      [
+       -385.6,
+       -374.9
+      ],
+      [
+       -393.8,
+       -379.9
+      ],
+      [
+       -402.1,
+       -384.7
+      ],
+      [
+       -410.4,
+       -389.4
+      ],
+      [
+       -418.8,
+       -394.0
+      ],
+      [
+       -427.3,
+       -398.4
+      ],
+      [
+       -435.8,
+       -402.7
+      ],
+      [
+       -444.5,
+       -406.8
+      ],
+      [
+       -453.2,
+       -410.7
+      ],
+      [
+       -462.0,
+       -414.4
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE026.flat.conr": {
+   "comment": "uniE026.flat (aare) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1177,
+   "pieces": [
+    {
+     "glyph": "uniE026.flat",
+     "outside": [
+      [
+       712,
+       -2000,
+       3000,
+       200
+      ],
+      [
+       712,
+       -150,
+       3000,
+       200
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.aare_flat": {
+   "comment": "roomen-style sarince continuing the bowl of uniE026.flat (aare), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 994,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -17,
+      142
+     ]
+    },
+    {
+     "poly": [
+      [
+       -467.0,
+       -319.8
+      ],
+      [
+       -457.7,
+       -318.2
+      ],
+      [
+       -448.6,
+       -316.2
+      ],
+      [
+       -439.6,
+       -313.9
+      ],
+      [
+       -430.7,
+       -311.2
+      ],
+      [
+       -421.9,
+       -308.2
+      ],
+      [
+       -413.3,
+       -304.9
+      ],
+      [
+       -404.8,
+       -301.2
+      ],
+      [
+       -396.4,
+       -297.3
+      ],
+      [
+       -388.1,
+       -293.1
+      ],
+      [
+       -379.9,
+       -288.6
+      ],
+      [
+       -371.8,
+       -283.8
+      ],
+      [
+       -363.8,
+       -278.8
+      ],
+      [
+       -356.0,
+       -273.6
+      ],
+      [
+       -348.2,
+       -268.1
+      ],
+      [
+       -340.5,
+       -262.5
+      ],
+      [
+       -332.9,
+       -256.6
+      ],
+      [
+       -325.3,
+       -250.6
+      ],
+      [
+       -317.9,
+       -244.3
+      ],
+      [
+       -310.5,
+       -238.0
+      ],
+      [
+       -303.2,
+       -231.4
+      ],
+      [
+       -296.0,
+       -224.8
+      ],
+      [
+       -288.8,
+       -218.0
+      ],
+      [
+       -281.7,
+       -211.1
+      ],
+      [
+       -274.7,
+       -204.1
+      ],
+      [
+       -267.7,
+       -197.0
+      ],
+      [
+       -260.8,
+       -189.9
+      ],
+      [
+       -253.9,
+       -182.7
+      ],
+      [
+       -247.0,
+       -175.4
+      ],
+      [
+       -240.2,
+       -168.1
+      ],
+      [
+       -233.5,
+       -160.8
+      ],
+      [
+       -226.7,
+       -153.5
+      ],
+      [
+       -220.0,
+       -146.2
+      ],
+      [
+       -213.3,
+       -138.9
+      ],
+      [
+       -206.7,
+       -131.7
+      ],
+      [
+       -200.0,
+       -124.4
+      ],
+      [
+       -193.4,
+       -117.3
+      ],
+      [
+       -186.8,
+       -110.2
+      ],
+      [
+       -180.2,
+       -103.1
+      ],
+      [
+       -173.6,
+       -96.2
+      ],
+      [
+       -167.0,
+       -89.4
+      ],
+      [
+       -167.0,
+       -180.1
+      ],
+      [
+       -173.5,
+       -187.1
+      ],
+      [
+       -180.1,
+       -194.2
+      ],
+      [
+       -186.7,
+       -201.2
+      ],
+      [
+       -193.3,
+       -208.2
+      ],
+      [
+       -200.0,
+       -215.3
+      ],
+      [
+       -206.6,
+       -222.3
+      ],
+      [
+       -213.4,
+       -229.3
+      ],
+      [
+       -220.2,
+       -236.3
+      ],
+      [
+       -227.0,
+       -243.2
+      ],
+      [
+       -233.8,
+       -250.2
+      ],
+      [
+       -240.7,
+       -257.0
+      ],
+      [
+       -247.7,
+       -263.9
+      ],
+      [
+       -254.7,
+       -270.7
+      ],
+      [
+       -261.7,
+       -277.4
+      ],
+      [
+       -268.8,
+       -284.1
+      ],
+      [
+       -276.0,
+       -290.8
+      ],
+      [
+       -283.2,
+       -297.3
+      ],
+      [
+       -290.4,
+       -303.8
+      ],
+      [
+       -297.7,
+       -310.2
+      ],
+      [
+       -305.1,
+       -316.6
+      ],
+      [
+       -312.5,
+       -322.8
+      ],
+      [
+       -320.0,
+       -329.0
+      ],
+      [
+       -327.6,
+       -335.0
+      ],
+      [
+       -335.2,
+       -341.0
+      ],
+      [
+       -342.9,
+       -346.8
+      ],
+      [
+       -350.6,
+       -352.6
+      ],
+      [
+       -358.5,
+       -358.2
+      ],
+      [
+       -366.3,
+       -363.7
+      ],
+      [
+       -374.3,
+       -369.1
+      ],
+      [
+       -382.3,
+       -374.3
+      ],
+      [
+       -390.4,
+       -379.4
+      ],
+      [
+       -398.6,
+       -384.4
+      ],
+      [
+       -406.9,
+       -389.2
+      ],
+      [
+       -415.2,
+       -393.9
+      ],
+      [
+       -423.6,
+       -398.4
+      ],
+      [
+       -432.1,
+       -402.8
+      ],
+      [
+       -440.7,
+       -407.0
+      ],
+      [
+       -449.4,
+       -411.0
+      ],
+      [
+       -458.2,
+       -414.8
+      ],
+      [
+       -467.0,
+       -418.5
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE026.open.conr": {
+   "comment": "uniE026.open (aare) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1177,
+   "pieces": [
+    {
+     "glyph": "uniE026.open",
+     "outside": [
+      [
+       712,
+       -2000,
+       3000,
+       200
+      ],
+      [
+       712,
+       -150,
+       3000,
+       200
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.aare_open": {
+   "comment": "roomen-style sarince continuing the bowl of uniE026.open (aare), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 994,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -17,
+      141
+     ]
+    },
+    {
+     "poly": [
+      [
+       -467.0,
+       -319.8
+      ],
+      [
+       -457.7,
+       -318.2
+      ],
+      [
+       -448.6,
+       -316.2
+      ],
+      [
+       -439.6,
+       -313.9
+      ],
+      [
+       -430.7,
+       -311.2
+      ],
+      [
+       -422.0,
+       -308.3
+      ],
+      [
+       -413.3,
+       -304.9
+      ],
+      [
+       -404.8,
+       -301.3
+      ],
+      [
+       -396.4,
+       -297.4
+      ],
+      [
+       -388.1,
+       -293.2
+      ],
+      [
+       -380.0,
+       -288.7
+      ],
+      [
+       -371.9,
+       -284.0
+      ],
+      [
+       -363.9,
+       -279.0
+      ],
+      [
+       -356.0,
+       -273.8
+      ],
+      [
+       -348.2,
+       -268.4
+      ],
+      [
+       -340.5,
+       -262.8
+      ],
+      [
+       -332.9,
+       -256.9
+      ],
+      [
+       -325.4,
+       -250.9
+      ],
+      [
+       -317.9,
+       -244.7
+      ],
+      [
+       -310.6,
+       -238.4
+      ],
+      [
+       -303.3,
+       -231.9
+      ],
+      [
+       -296.0,
+       -225.3
+      ],
+      [
+       -288.8,
+       -218.5
+      ],
+      [
+       -281.7,
+       -211.7
+      ],
+      [
+       -274.7,
+       -204.7
+      ],
+      [
+       -267.7,
+       -197.7
+      ],
+      [
+       -260.8,
+       -190.5
+      ],
+      [
+       -253.9,
+       -183.4
+      ],
+      [
+       -247.0,
+       -176.2
+      ],
+      [
+       -240.2,
+       -168.9
+      ],
+      [
+       -233.4,
+       -161.6
+      ],
+      [
+       -226.7,
+       -154.3
+      ],
+      [
+       -220.0,
+       -147.1
+      ],
+      [
+       -213.3,
+       -139.8
+      ],
+      [
+       -206.6,
+       -132.5
+      ],
+      [
+       -200.0,
+       -125.3
+      ],
+      [
+       -193.4,
+       -118.2
+      ],
+      [
+       -186.8,
+       -111.1
+      ],
+      [
+       -180.2,
+       -104.1
+      ],
+      [
+       -173.6,
+       -97.2
+      ],
+      [
+       -167.0,
+       -90.4
+      ],
+      [
+       -167.0,
+       -181.1
+      ],
+      [
+       -173.5,
+       -188.1
+      ],
+      [
+       -180.0,
+       -195.0
+      ],
+      [
+       -186.6,
+       -202.0
+      ],
+      [
+       -193.2,
+       -209.0
+      ],
+      [
+       -199.8,
+       -215.9
+      ],
+      [
+       -206.5,
+       -222.8
+      ],
+      [
+       -213.2,
+       -229.8
+      ],
+      [
+       -220.0,
+       -236.6
+      ],
+      [
+       -226.8,
+       -243.5
+      ],
+      [
+       -233.7,
+       -250.3
+      ],
+      [
+       -240.6,
+       -257.0
+      ],
+      [
+       -247.6,
+       -263.8
+      ],
+      [
+       -254.6,
+       -270.4
+      ],
+      [
+       -261.6,
+       -277.1
+      ],
+      [
+       -268.8,
+       -283.6
+      ],
+      [
+       -275.9,
+       -290.1
+      ],
+      [
+       -283.2,
+       -296.5
+      ],
+      [
+       -290.4,
+       -302.9
+      ],
+      [
+       -297.8,
+       -309.1
+      ],
+      [
+       -305.2,
+       -315.3
+      ],
+      [
+       -312.6,
+       -321.4
+      ],
+      [
+       -320.1,
+       -327.5
+      ],
+      [
+       -327.7,
+       -333.4
+      ],
+      [
+       -335.4,
+       -339.2
+      ],
+      [
+       -343.1,
+       -344.9
+      ],
+      [
+       -350.8,
+       -350.5
+      ],
+      [
+       -358.7,
+       -356.0
+      ],
+      [
+       -366.6,
+       -361.4
+      ],
+      [
+       -374.5,
+       -366.7
+      ],
+      [
+       -382.6,
+       -371.8
+      ],
+      [
+       -390.7,
+       -376.8
+      ],
+      [
+       -398.9,
+       -381.7
+      ],
+      [
+       -407.1,
+       -386.4
+      ],
+      [
+       -415.4,
+       -391.0
+      ],
+      [
+       -423.8,
+       -395.4
+      ],
+      [
+       -432.3,
+       -399.7
+      ],
+      [
+       -440.9,
+       -403.8
+      ],
+      [
+       -449.5,
+       -407.8
+      ],
+      [
+       -458.2,
+       -411.6
+      ],
+      [
+       -467.0,
+       -415.2
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE026.dec.conr": {
+   "comment": "uniE026.dec (aare) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1338,
+   "pieces": [
+    {
+     "glyph": "uniE026.dec",
+     "outside": [
+      [
+       862,
+       -2000,
+       3000,
+       200
+      ],
+      [
+       862,
+       -150,
+       3000,
+       200
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.aare_dec": {
+   "comment": "roomen-style sarince continuing the bowl of uniE026.dec (aare), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 983,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -28,
+      101
+     ]
+    },
+    {
+     "poly": [
+      [
+       -478.0,
+       -368.1
+      ],
+      [
+       -468.7,
+       -365.7
+      ],
+      [
+       -459.6,
+       -363.1
+      ],
+      [
+       -450.6,
+       -360.2
+      ],
+      [
+       -441.8,
+       -356.9
+      ],
+      [
+       -433.1,
+       -353.4
+      ],
+      [
+       -424.5,
+       -349.6
+      ],
+      [
+       -416.0,
+       -345.5
+      ],
+      [
+       -407.6,
+       -341.1
+      ],
+      [
+       -399.3,
+       -336.5
+      ],
+      [
+       -391.2,
+       -331.7
+      ],
+      [
+       -383.1,
+       -326.6
+      ],
+      [
+       -375.2,
+       -321.4
+      ],
+      [
+       -367.3,
+       -315.9
+      ],
+      [
+       -359.6,
+       -310.2
+      ],
+      [
+       -351.9,
+       -304.4
+      ],
+      [
+       -344.3,
+       -298.3
+      ],
+      [
+       -336.8,
+       -292.2
+      ],
+      [
+       -329.4,
+       -285.8
+      ],
+      [
+       -322.0,
+       -279.3
+      ],
+      [
+       -314.8,
+       -272.7
+      ],
+      [
+       -307.5,
+       -266.0
+      ],
+      [
+       -300.4,
+       -259.2
+      ],
+      [
+       -293.3,
+       -252.3
+      ],
+      [
+       -286.2,
+       -245.3
+      ],
+      [
+       -279.3,
+       -238.2
+      ],
+      [
+       -272.3,
+       -231.0
+      ],
+      [
+       -265.4,
+       -223.8
+      ],
+      [
+       -258.6,
+       -216.6
+      ],
+      [
+       -251.7,
+       -209.3
+      ],
+      [
+       -244.9,
+       -202.0
+      ],
+      [
+       -238.2,
+       -194.7
+      ],
+      [
+       -231.4,
+       -187.4
+      ],
+      [
+       -224.7,
+       -180.1
+      ],
+      [
+       -218.0,
+       -172.9
+      ],
+      [
+       -211.3,
+       -165.6
+      ],
+      [
+       -204.7,
+       -158.5
+      ],
+      [
+       -198.0,
+       -151.3
+      ],
+      [
+       -191.3,
+       -144.3
+      ],
+      [
+       -184.7,
+       -137.3
+      ],
+      [
+       -178.0,
+       -130.4
+      ],
+      [
+       -178.0,
+       -221.1
+      ],
+      [
+       -184.5,
+       -228.1
+      ],
+      [
+       -191.1,
+       -235.1
+      ],
+      [
+       -197.7,
+       -242.1
+      ],
+      [
+       -204.3,
+       -249.1
+      ],
+      [
+       -211.0,
+       -256.1
+      ],
+      [
+       -217.7,
+       -263.0
+      ],
+      [
+       -224.4,
+       -270.0
+      ],
+      [
+       -231.2,
+       -276.9
+      ],
+      [
+       -238.1,
+       -283.8
+      ],
+      [
+       -245.0,
+       -290.6
+      ],
+      [
+       -251.9,
+       -297.4
+      ],
+      [
+       -258.9,
+       -304.1
+      ],
+      [
+       -265.9,
+       -310.8
+      ],
+      [
+       -273.0,
+       -317.5
+      ],
+      [
+       -280.1,
+       -324.1
+      ],
+      [
+       -287.3,
+       -330.6
+      ],
+      [
+       -294.5,
+       -337.1
+      ],
+      [
+       -301.8,
+       -343.5
+      ],
+      [
+       -309.1,
+       -349.8
+      ],
+      [
+       -316.5,
+       -356.1
+      ],
+      [
+       -324.0,
+       -362.2
+      ],
+      [
+       -331.5,
+       -368.3
+      ],
+      [
+       -339.1,
+       -374.3
+      ],
+      [
+       -346.7,
+       -380.2
+      ],
+      [
+       -354.4,
+       -386.0
+      ],
+      [
+       -362.2,
+       -391.7
+      ],
+      [
+       -370.0,
+       -397.3
+      ],
+      [
+       -377.9,
+       -402.8
+      ],
+      [
+       -385.8,
+       -408.2
+      ],
+      [
+       -393.9,
+       -413.4
+      ],
+      [
+       -401.9,
+       -418.5
+      ],
+      [
+       -410.1,
+       -423.5
+      ],
+      [
+       -418.3,
+       -428.4
+      ],
+      [
+       -426.6,
+       -433.1
+      ],
+      [
+       -435.0,
+       -437.7
+      ],
+      [
+       -443.5,
+       -442.2
+      ],
+      [
+       -452.0,
+       -446.5
+      ],
+      [
+       -460.6,
+       -450.7
+      ],
+      [
+       -469.2,
+       -454.7
+      ],
+      [
+       -478.0,
+       -458.5
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE026.dec_flat.conr": {
+   "comment": "uniE026.dec_flat (aare) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1338,
+   "pieces": [
+    {
+     "glyph": "uniE026.dec_flat",
+     "outside": [
+      [
+       862,
+       -2000,
+       3000,
+       200
+      ],
+      [
+       862,
+       -150,
+       3000,
+       200
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.aare_dec_flat": {
+   "comment": "roomen-style sarince continuing the bowl of uniE026.dec_flat (aare), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 983,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -28,
+      101
+     ]
+    },
+    {
+     "poly": [
+      [
+       -478.0,
+       -367.9
+      ],
+      [
+       -468.7,
+       -365.6
+      ],
+      [
+       -459.6,
+       -363.0
+      ],
+      [
+       -450.7,
+       -360.0
+      ],
+      [
+       -441.8,
+       -356.8
+      ],
+      [
+       -433.1,
+       -353.2
+      ],
+      [
+       -424.5,
+       -349.4
+      ],
+      [
+       -416.0,
+       -345.3
+      ],
+      [
+       -407.6,
+       -341.0
+      ],
+      [
+       -399.4,
+       -336.4
+      ],
+      [
+       -391.2,
+       -331.5
+      ],
+      [
+       -383.2,
+       -326.5
+      ],
+      [
+       -375.2,
+       -321.2
+      ],
+      [
+       -367.4,
+       -315.7
+      ],
+      [
+       -359.6,
+       -310.1
+      ],
+      [
+       -351.9,
+       -304.2
+      ],
+      [
+       -344.3,
+       -298.2
+      ],
+      [
+       -336.8,
+       -292.0
+      ],
+      [
+       -329.4,
+       -285.7
+      ],
+      [
+       -322.1,
+       -279.2
+      ],
+      [
+       -314.8,
+       -272.6
+      ],
+      [
+       -307.6,
+       -265.9
+      ],
+      [
+       -300.4,
+       -259.1
+      ],
+      [
+       -293.3,
+       -252.2
+      ],
+      [
+       -286.3,
+       -245.2
+      ],
+      [
+       -279.3,
+       -238.1
+      ],
+      [
+       -272.3,
+       -231.0
+      ],
+      [
+       -265.4,
+       -223.8
+      ],
+      [
+       -258.6,
+       -216.5
+      ],
+      [
+       -251.7,
+       -209.3
+      ],
+      [
+       -244.9,
+       -202.0
+      ],
+      [
+       -238.2,
+       -194.7
+      ],
+      [
+       -231.4,
+       -187.4
+      ],
+      [
+       -224.7,
+       -180.1
+      ],
+      [
+       -218.0,
+       -172.9
+      ],
+      [
+       -211.3,
+       -165.6
+      ],
+      [
+       -204.7,
+       -158.4
+      ],
+      [
+       -198.0,
+       -151.3
+      ],
+      [
+       -191.3,
+       -144.2
+      ],
+      [
+       -184.7,
+       -137.3
+      ],
+      [
+       -178.0,
+       -130.4
+      ],
+      [
+       -178.0,
+       -221.1
+      ],
+      [
+       -184.5,
+       -228.1
+      ],
+      [
+       -191.1,
+       -235.1
+      ],
+      [
+       -197.7,
+       -242.1
+      ],
+      [
+       -204.3,
+       -249.1
+      ],
+      [
+       -211.0,
+       -256.1
+      ],
+      [
+       -217.7,
+       -263.0
+      ],
+      [
+       -224.4,
+       -269.9
+      ],
+      [
+       -231.2,
+       -276.8
+      ],
+      [
+       -238.1,
+       -283.7
+      ],
+      [
+       -245.0,
+       -290.5
+      ],
+      [
+       -251.9,
+       -297.3
+      ],
+      [
+       -258.9,
+       -304.0
+      ],
+      [
+       -265.9,
+       -310.7
+      ],
+      [
+       -273.0,
+       -317.4
+      ],
+      [
+       -280.1,
+       -323.9
+      ],
+      [
+       -287.3,
+       -330.5
+      ],
+      [
+       -294.5,
+       -336.9
+      ],
+      [
+       -301.8,
+       -343.3
+      ],
+      [
+       -309.2,
+       -349.6
+      ],
+      [
+       -316.6,
+       -355.9
+      ],
+      [
+       -324.0,
+       -362.0
+      ],
+      [
+       -331.6,
+       -368.1
+      ],
+      [
+       -339.1,
+       -374.1
+      ],
+      [
+       -346.8,
+       -379.9
+      ],
+      [
+       -354.5,
+       -385.7
+      ],
+      [
+       -362.2,
+       -391.4
+      ],
+      [
+       -370.0,
+       -397.0
+      ],
+      [
+       -377.9,
+       -402.5
+      ],
+      [
+       -385.9,
+       -407.9
+      ],
+      [
+       -393.9,
+       -413.1
+      ],
+      [
+       -402.0,
+       -418.2
+      ],
+      [
+       -410.2,
+       -423.2
+      ],
+      [
+       -418.4,
+       -428.1
+      ],
+      [
+       -426.7,
+       -432.9
+      ],
+      [
+       -435.0,
+       -437.5
+      ],
+      [
+       -443.5,
+       -441.9
+      ],
+      [
+       -452.0,
+       -446.2
+      ],
+      [
+       -460.6,
+       -450.4
+      ],
+      [
+       -469.3,
+       -454.4
+      ],
+      [
+       -478.0,
+       -458.3
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE026.dec_open.conr": {
+   "comment": "uniE026.dec_open (aare) with the end of its bowl taken off where sarince's stroke takes over",
+   "advance": 1338,
+   "pieces": [
+    {
+     "glyph": "uniE026.dec_open",
+     "outside": [
+      [
+       862,
+       -2000,
+       3000,
+       200
+      ],
+      [
+       862,
+       -150,
+       3000,
+       200
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.aare_dec_open": {
+   "comment": "roomen-style sarince continuing the bowl of uniE026.dec_open (aare), as in Alcarin Tengwar; its stroke runs into the letter's bowl along a smooth curve (each edge a cubic from the letter's edge 150 units before the junction to the sarince's 150 units after, matching both directions)",
+   "advance": 983,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -152,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -28,
+      101
+     ]
+    },
+    {
+     "poly": [
+      [
+       -478.0,
+       -368.1
+      ],
+      [
+       -468.7,
+       -365.7
+      ],
+      [
+       -459.6,
+       -363.1
+      ],
+      [
+       -450.6,
+       -360.2
+      ],
+      [
+       -441.8,
+       -356.9
+      ],
+      [
+       -433.1,
+       -353.4
+      ],
+      [
+       -424.5,
+       -349.6
+      ],
+      [
+       -416.0,
+       -345.5
+      ],
+      [
+       -407.6,
+       -341.1
+      ],
+      [
+       -399.3,
+       -336.5
+      ],
+      [
+       -391.2,
+       -331.7
+      ],
+      [
+       -383.1,
+       -326.6
+      ],
+      [
+       -375.2,
+       -321.4
+      ],
+      [
+       -367.3,
+       -315.9
+      ],
+      [
+       -359.6,
+       -310.2
+      ],
+      [
+       -351.9,
+       -304.4
+      ],
+      [
+       -344.3,
+       -298.3
+      ],
+      [
+       -336.8,
+       -292.2
+      ],
+      [
+       -329.4,
+       -285.8
+      ],
+      [
+       -322.0,
+       -279.3
+      ],
+      [
+       -314.8,
+       -272.7
+      ],
+      [
+       -307.5,
+       -266.0
+      ],
+      [
+       -300.4,
+       -259.2
+      ],
+      [
+       -293.3,
+       -252.3
+      ],
+      [
+       -286.2,
+       -245.3
+      ],
+      [
+       -279.3,
+       -238.2
+      ],
+      [
+       -272.3,
+       -231.0
+      ],
+      [
+       -265.4,
+       -223.8
+      ],
+      [
+       -258.6,
+       -216.6
+      ],
+      [
+       -251.7,
+       -209.3
+      ],
+      [
+       -244.9,
+       -202.0
+      ],
+      [
+       -238.2,
+       -194.7
+      ],
+      [
+       -231.4,
+       -187.4
+      ],
+      [
+       -224.7,
+       -180.1
+      ],
+      [
+       -218.0,
+       -172.9
+      ],
+      [
+       -211.3,
+       -165.6
+      ],
+      [
+       -204.7,
+       -158.5
+      ],
+      [
+       -198.0,
+       -151.3
+      ],
+      [
+       -191.3,
+       -144.3
+      ],
+      [
+       -184.7,
+       -137.3
+      ],
+      [
+       -178.0,
+       -130.4
+      ],
+      [
+       -178.0,
+       -221.1
+      ],
+      [
+       -184.5,
+       -228.1
+      ],
+      [
+       -191.1,
+       -235.1
+      ],
+      [
+       -197.7,
+       -242.1
+      ],
+      [
+       -204.3,
+       -249.1
+      ],
+      [
+       -211.0,
+       -256.1
+      ],
+      [
+       -217.7,
+       -263.0
+      ],
+      [
+       -224.4,
+       -270.0
+      ],
+      [
+       -231.2,
+       -276.9
+      ],
+      [
+       -238.1,
+       -283.8
+      ],
+      [
+       -245.0,
+       -290.6
+      ],
+      [
+       -251.9,
+       -297.4
+      ],
+      [
+       -258.9,
+       -304.1
+      ],
+      [
+       -265.9,
+       -310.8
+      ],
+      [
+       -273.0,
+       -317.5
+      ],
+      [
+       -280.1,
+       -324.1
+      ],
+      [
+       -287.3,
+       -330.6
+      ],
+      [
+       -294.5,
+       -337.1
+      ],
+      [
+       -301.8,
+       -343.5
+      ],
+      [
+       -309.1,
+       -349.8
+      ],
+      [
+       -316.5,
+       -356.1
+      ],
+      [
+       -324.0,
+       -362.2
+      ],
+      [
+       -331.5,
+       -368.3
+      ],
+      [
+       -339.1,
+       -374.3
+      ],
+      [
+       -346.7,
+       -380.2
+      ],
+      [
+       -354.4,
+       -386.0
+      ],
+      [
+       -362.2,
+       -391.7
+      ],
+      [
+       -370.0,
+       -397.3
+      ],
+      [
+       -377.9,
+       -402.8
+      ],
+      [
+       -385.8,
+       -408.2
+      ],
+      [
+       -393.9,
+       -413.4
+      ],
+      [
+       -401.9,
+       -418.5
+      ],
+      [
+       -410.1,
+       -423.5
+      ],
+      [
+       -418.3,
+       -428.4
+      ],
+      [
+       -426.6,
+       -433.1
+      ],
+      [
+       -435.0,
+       -437.7
+      ],
+      [
+       -443.5,
+       -442.2
+      ],
+      [
+       -452.0,
+       -446.5
+      ],
+      [
+       -460.6,
+       -450.7
+      ],
+      [
+       -469.2,
+       -454.7
+      ],
+      [
+       -478.0,
+       -458.5
+      ]
+     ]
+    }
+   ]
+  },
+  "uniE058.silmenuq": {
+   "comment": "roomen-style sarince branching from the tail of uniE025 (silme nuquerna) at y=-300, as in Alcarin Tengwar",
+   "advance": 796,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -150,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -215,
+      -23
+     ]
+    }
+   ]
+  },
+  "uniE058.silmenuq_dec": {
+   "comment": "roomen-style sarince branching from the tail of uniE025.dec (silme nuquerna) at y=-300, as in Alcarin Tengwar",
+   "advance": 728,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -150,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -283,
+      -23
+     ]
+    }
+   ]
+  },
+  "uniE058.aarenuq": {
+   "comment": "roomen-style sarince branching from the tail of uniE027 (aare nuquerna) at y=-300, as in Alcarin Tengwar",
+   "advance": 914,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -150,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -97,
+      -23
+     ]
+    }
+   ]
+  },
+  "uniE058.aarenuq_dec": {
+   "comment": "roomen-style sarince branching from the tail of uniE027.dec (aare nuquerna) at y=-300, as in Alcarin Tengwar",
+   "advance": 907,
+   "pieces": [
+    {
+     "glyph": "uniE058.roomen",
+     "outside": [
+      [
+       -3000,
+       -3000,
+       -150,
+       3000
+      ]
+     ],
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      -104,
+      -23
+     ]
+    }
+   ]
   }
  },
  "gsub_class_alias": {
@@ -3415,6 +8826,118 @@
     "uniE032": "uniE032.conr"
    },
    "sarince": "uniE058.e032"
+  },
+  {
+   "comment": "sarince joins uniE024, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE024": "uniE024.conr"
+   },
+   "sarince": "uniE058.silme"
+  },
+  {
+   "comment": "sarince joins uniE024.flat, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE024.flat": "uniE024.flat.conr"
+   },
+   "sarince": "uniE058.silme_flat"
+  },
+  {
+   "comment": "sarince joins uniE024.open, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE024.open": "uniE024.open.conr"
+   },
+   "sarince": "uniE058.silme_open"
+  },
+  {
+   "comment": "sarince joins uniE024.dec, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE024.dec": "uniE024.dec.conr"
+   },
+   "sarince": "uniE058.silme_dec"
+  },
+  {
+   "comment": "sarince joins uniE024.dec_flat, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE024.dec_flat": "uniE024.dec_flat.conr"
+   },
+   "sarince": "uniE058.silme_dec_flat"
+  },
+  {
+   "comment": "sarince joins uniE024.dec_open, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE024.dec_open": "uniE024.dec_open.conr"
+   },
+   "sarince": "uniE058.silme_dec_open"
+  },
+  {
+   "comment": "sarince joins uniE026, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE026": "uniE026.conr"
+   },
+   "sarince": "uniE058.aare"
+  },
+  {
+   "comment": "sarince joins uniE026.flat, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE026.flat": "uniE026.flat.conr"
+   },
+   "sarince": "uniE058.aare_flat"
+  },
+  {
+   "comment": "sarince joins uniE026.open, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE026.open": "uniE026.open.conr"
+   },
+   "sarince": "uniE058.aare_open"
+  },
+  {
+   "comment": "sarince joins uniE026.dec, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE026.dec": "uniE026.dec.conr"
+   },
+   "sarince": "uniE058.aare_dec"
+  },
+  {
+   "comment": "sarince joins uniE026.dec_flat, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE026.dec_flat": "uniE026.dec_flat.conr"
+   },
+   "sarince": "uniE058.aare_dec_flat"
+  },
+  {
+   "comment": "sarince joins uniE026.dec_open, continuing its bowl (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE026.dec_open": "uniE026.dec_open.conr"
+   },
+   "sarince": "uniE058.aare_dec_open"
+  },
+  {
+   "comment": "sarince branching from the tail of uniE025 (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE025": "uniE025.conr"
+   },
+   "sarince": "uniE058.silmenuq"
+  },
+  {
+   "comment": "sarince branching from the tail of uniE025.dec (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE025.dec": "uniE025.dec.conr"
+   },
+   "sarince": "uniE058.silmenuq_dec"
+  },
+  {
+   "comment": "sarince branching from the tail of uniE027 (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE027": "uniE027.conr"
+   },
+   "sarince": "uniE058.aarenuq"
+  },
+  {
+   "comment": "sarince branching from the tail of uniE027.dec (as in Alcarin Tengwar)",
+   "letters": {
+    "uniE027.dec": "uniE027.dec.conr"
+   },
+   "sarince": "uniE058.aarenuq_dec"
   }
  ],
  "tehta_ligatures": [

@@ -5,7 +5,7 @@ languagesystem latn dflt;
 
 @C0 = [uniE024 uniE040 uniE041 uniE042 uniE043 uniE044 uniE045 uniE046 uniE047 uniE049 uniE04A uniE04B uniE04C uniE04D uniE050 uniE051 uniE052 uniE053 uniE054 uniE055 uniE056 uniE057 uniE059 uniE05A uniE02C.tehta];
 @C1 = [uniE040 uniE041 uniE042 uniE043 uniE044 uniE045 uniE046 uniE047 uniE049 uniE04A uniE04B uniE04C uniE04D uniE050 uniE051 uniE052 uniE053 uniE054 uniE055 uniE056 uniE057 uniE059 uniE05A uniE02C.tehta];
-@C2 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE037.var uniE039.var1 uniE039.var2 uniE039.var4];
+@C2 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE037.var uniE039.var1 uniE039.var2 uniE039.var4];
 @C3 = [uniE00A uniE00B uniE040 uniE041 uniE042 uniE043 uniE044 uniE045 uniE046 uniE047 uniE049 uniE04A uniE04B uniE04C uniE04D uniE050 uniE051 uniE052 uniE053 uniE054 uniE055 uniE056 uniE057 uniE059 uniE05A uniE02C.tehta];
 @C4 = [uniE00A uniE00B];
 @C5 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE037.var uniE039.var1 uniE039.var2 uniE039.var4];
@@ -79,10 +79,10 @@ languagesystem latn dflt;
 @C73 = [uniE020.dec uniE021.dec];
 @C74 = [uniE058.cross uniE058.cross_high];
 @C75 = [uniE04C.norm uniE04C.double_norm uniE04A.norm uniE04A.wide uniE04A.double_norm uniE04A.double_wide uniE042.norm uniE046.norm uniE052.norm uniE052.wide];
-@C76 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE02A.conr uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE031.desc uniE058.high uniE034.long uniE034.conr uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE008.conr uniE00C.conr uniE014.conr uniE014.conl uniE014.conb uniE010.conr uniE010.conl uniE010.conb uniE018.conr uniE01C.conr uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE009.conr uniE00D.conr uniE015.conr uniE015.conl uniE015.conb uniE011.conr uniE011.conl uniE011.conb uniE019.conr uniE01D.conr uniE002.conr uniE006.conr uniE00A.conr uniE00E.conr uniE016.conr uniE016.conrbot uniE012.conr uniE012.conrbot uniE003.conl uniE003.conr uniE003.conb uniE007.conl uniE007.conr uniE007.conb uniE00B.conr uniE00B.conl uniE00B.conb uniE00F.conr uniE00F.conl uniE00F.conb uniE017.conl uniE017.conr uniE017.conb uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01F.conl uniE000.lig uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE039.var4 uniE039.var4.conr];
+@C76 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE02A.conr uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE031.desc uniE058.high uniE034.long uniE034.conr uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE008.conr uniE00C.conr uniE014.conr uniE014.conl uniE014.conb uniE010.conr uniE010.conl uniE010.conb uniE018.conr uniE01C.conr uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE009.conr uniE00D.conr uniE015.conr uniE015.conl uniE015.conb uniE011.conr uniE011.conl uniE011.conb uniE019.conr uniE01D.conr uniE002.conr uniE006.conr uniE00A.conr uniE00E.conr uniE016.conr uniE016.conrbot uniE012.conr uniE012.conrbot uniE003.conl uniE003.conr uniE003.conb uniE007.conl uniE007.conr uniE007.conb uniE00B.conr uniE00B.conl uniE00B.conb uniE00F.conr uniE00F.conl uniE00F.conb uniE017.conl uniE017.conr uniE017.conb uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01F.conl uniE000.lig uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE039.var4 uniE039.var4.conr uniE024.conr uniE058.silme uniE024.flat.conr uniE058.silme_flat uniE024.open.conr uniE058.silme_open uniE058.silme_dec uniE058.silme_dec_flat uniE058.silme_dec_open uniE026.conr uniE058.aare uniE026.flat.conr uniE058.aare_flat uniE026.open.conr uniE058.aare_open uniE058.aare_dec uniE058.aare_dec_flat uniE058.aare_dec_open uniE058.silmenuq uniE058.silmenuq_dec uniE058.aarenuq uniE058.aarenuq_dec uniE025.conr uniE027.conr];
 @C77 = [uniE07D uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE050.e03c uniE051.e03c];
-@C78 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE07D uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE02A.conr uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE031.desc uniE058.high uniE034.long uniE034.conr uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE008.conr uniE00C.conr uniE014.conr uniE014.conl uniE014.conb uniE010.conr uniE010.conl uniE010.conb uniE018.conr uniE01C.conr uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE009.conr uniE00D.conr uniE015.conr uniE015.conl uniE015.conb uniE011.conr uniE011.conl uniE011.conb uniE019.conr uniE01D.conr uniE002.conr uniE006.conr uniE00A.conr uniE00E.conr uniE016.conr uniE016.conrbot uniE012.conr uniE012.conrbot uniE003.conl uniE003.conr uniE003.conb uniE007.conl uniE007.conr uniE007.conb uniE00B.conr uniE00B.conl uniE00B.conb uniE00F.conr uniE00F.conl uniE00F.conb uniE017.conl uniE017.conr uniE017.conb uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01F.conl uniE000.lig uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE050.e03c uniE051.e03c uniE039.var4 uniE039.var4.conr];
-@C79 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE07D uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE02A.conr uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE031.desc uniE058.high uniE034.long uniE034.conr uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uni200D.hidden uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE008.conr uniE00C.conr uniE014.conr uniE014.conl uniE014.conb uniE010.conr uniE010.conl uniE010.conb uniE018.conr uniE01C.conr uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE009.conr uniE00D.conr uniE015.conr uniE015.conl uniE015.conb uniE011.conr uniE011.conl uniE011.conb uniE019.conr uniE01D.conr uniE002.conr uniE006.conr uniE00A.conr uniE00E.conr uniE016.conr uniE016.conrbot uniE012.conr uniE012.conrbot uniE003.conl uniE003.conr uniE003.conb uniE007.conl uniE007.conr uniE007.conb uniE00B.conr uniE00B.conl uniE00B.conb uniE00F.conr uniE00F.conl uniE00F.conb uniE017.conl uniE017.conr uniE017.conb uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01F.conl uniE000.lig uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE050.e03c uniE051.e03c uniE039.var4 uniE039.var4.conr];
+@C78 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE07D uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE02A.conr uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE031.desc uniE058.high uniE034.long uniE034.conr uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE008.conr uniE00C.conr uniE014.conr uniE014.conl uniE014.conb uniE010.conr uniE010.conl uniE010.conb uniE018.conr uniE01C.conr uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE009.conr uniE00D.conr uniE015.conr uniE015.conl uniE015.conb uniE011.conr uniE011.conl uniE011.conb uniE019.conr uniE01D.conr uniE002.conr uniE006.conr uniE00A.conr uniE00E.conr uniE016.conr uniE016.conrbot uniE012.conr uniE012.conrbot uniE003.conl uniE003.conr uniE003.conb uniE007.conl uniE007.conr uniE007.conb uniE00B.conr uniE00B.conl uniE00B.conb uniE00F.conr uniE00F.conl uniE00F.conb uniE017.conl uniE017.conr uniE017.conb uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01F.conl uniE000.lig uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE050.e03c uniE051.e03c uniE039.var4 uniE039.var4.conr uniE024.conr uniE058.silme uniE024.flat.conr uniE058.silme_flat uniE024.open.conr uniE058.silme_open uniE058.silme_dec uniE058.silme_dec_flat uniE058.silme_dec_open uniE026.conr uniE058.aare uniE026.flat.conr uniE058.aare_flat uniE026.open.conr uniE058.aare_open uniE058.aare_dec uniE058.aare_dec_flat uniE058.aare_dec_open uniE058.silmenuq uniE058.silmenuq_dec uniE058.aarenuq uniE058.aarenuq_dec uniE025.conr uniE027.conr];
+@C79 = [uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE07D uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE02A.conr uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE031.desc uniE058.high uniE034.long uniE034.conr uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uni200D.hidden uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE008.conr uniE00C.conr uniE014.conr uniE014.conl uniE014.conb uniE010.conr uniE010.conl uniE010.conb uniE018.conr uniE01C.conr uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE009.conr uniE00D.conr uniE015.conr uniE015.conl uniE015.conb uniE011.conr uniE011.conl uniE011.conb uniE019.conr uniE01D.conr uniE002.conr uniE006.conr uniE00A.conr uniE00E.conr uniE016.conr uniE016.conrbot uniE012.conr uniE012.conrbot uniE003.conl uniE003.conr uniE003.conb uniE007.conl uniE007.conr uniE007.conb uniE00B.conr uniE00B.conl uniE00B.conb uniE00F.conr uniE00F.conl uniE00F.conb uniE017.conl uniE017.conr uniE017.conb uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01F.conl uniE000.lig uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE050.e03c uniE051.e03c uniE039.var4 uniE039.var4.conr uniE024.conr uniE058.silme uniE024.flat.conr uniE058.silme_flat uniE024.open.conr uniE058.silme_open uniE058.silme_dec uniE058.silme_dec_flat uniE058.silme_dec_open uniE026.conr uniE058.aare uniE026.flat.conr uniE058.aare_flat uniE026.open.conr uniE058.aare_open uniE058.aare_dec uniE058.aare_dec_flat uniE058.aare_dec_open uniE058.silmenuq uniE058.silmenuq_dec uniE058.aarenuq uniE058.aarenuq_dec uniE025.conr uniE027.conr];
 @UL_TEHTAR = [uniE07D uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE050.e03c uniE051.e03c];
 @UL_MARKVAR = [uniE07D];
 
@@ -2915,34 +2915,258 @@ lookup p2_sarince_join2 {
     sub uniE032' lookup SJ_50 uni200D.hidden' uniE058' lookup SJ_51;
 } p2_sarince_join2;
 
-lookup X_52 {
+lookup SJ_52 {
+    sub uniE024 by uniE024.conr;
+} SJ_52;
+
+lookup SJ_53 {
+    sub uniE058 by uniE058.silme;
+} SJ_53;
+
+lookup p2_sarince_join3 {
+    lookupflag IgnoreMarks;
+    sub uniE024' lookup SJ_52 uniE058' lookup SJ_53;
+    sub uniE024' lookup SJ_52 uni200D.hidden' uniE058' lookup SJ_53;
+} p2_sarince_join3;
+
+lookup SJ_54 {
+    sub uniE024.flat by uniE024.flat.conr;
+} SJ_54;
+
+lookup SJ_55 {
+    sub uniE058 by uniE058.silme_flat;
+} SJ_55;
+
+lookup p2_sarince_join4 {
+    lookupflag IgnoreMarks;
+    sub uniE024.flat' lookup SJ_54 uniE058' lookup SJ_55;
+    sub uniE024.flat' lookup SJ_54 uni200D.hidden' uniE058' lookup SJ_55;
+} p2_sarince_join4;
+
+lookup SJ_56 {
+    sub uniE024.open by uniE024.open.conr;
+} SJ_56;
+
+lookup SJ_57 {
+    sub uniE058 by uniE058.silme_open;
+} SJ_57;
+
+lookup p2_sarince_join5 {
+    lookupflag IgnoreMarks;
+    sub uniE024.open' lookup SJ_56 uniE058' lookup SJ_57;
+    sub uniE024.open' lookup SJ_56 uni200D.hidden' uniE058' lookup SJ_57;
+} p2_sarince_join5;
+
+lookup SJ_58 {
+    sub uniE024.dec by uniE024.dec.conr;
+} SJ_58;
+
+lookup SJ_59 {
+    sub uniE058 by uniE058.silme_dec;
+} SJ_59;
+
+lookup p2_sarince_join6 {
+    lookupflag IgnoreMarks;
+    sub uniE024.dec' lookup SJ_58 uniE058' lookup SJ_59;
+    sub uniE024.dec' lookup SJ_58 uni200D.hidden' uniE058' lookup SJ_59;
+} p2_sarince_join6;
+
+lookup SJ_60 {
+    sub uniE024.dec_flat by uniE024.dec_flat.conr;
+} SJ_60;
+
+lookup SJ_61 {
+    sub uniE058 by uniE058.silme_dec_flat;
+} SJ_61;
+
+lookup p2_sarince_join7 {
+    lookupflag IgnoreMarks;
+    sub uniE024.dec_flat' lookup SJ_60 uniE058' lookup SJ_61;
+    sub uniE024.dec_flat' lookup SJ_60 uni200D.hidden' uniE058' lookup SJ_61;
+} p2_sarince_join7;
+
+lookup SJ_62 {
+    sub uniE024.dec_open by uniE024.dec_open.conr;
+} SJ_62;
+
+lookup SJ_63 {
+    sub uniE058 by uniE058.silme_dec_open;
+} SJ_63;
+
+lookup p2_sarince_join8 {
+    lookupflag IgnoreMarks;
+    sub uniE024.dec_open' lookup SJ_62 uniE058' lookup SJ_63;
+    sub uniE024.dec_open' lookup SJ_62 uni200D.hidden' uniE058' lookup SJ_63;
+} p2_sarince_join8;
+
+lookup SJ_64 {
+    sub uniE026 by uniE026.conr;
+} SJ_64;
+
+lookup SJ_65 {
+    sub uniE058 by uniE058.aare;
+} SJ_65;
+
+lookup p2_sarince_join9 {
+    lookupflag IgnoreMarks;
+    sub uniE026' lookup SJ_64 uniE058' lookup SJ_65;
+    sub uniE026' lookup SJ_64 uni200D.hidden' uniE058' lookup SJ_65;
+} p2_sarince_join9;
+
+lookup SJ_66 {
+    sub uniE026.flat by uniE026.flat.conr;
+} SJ_66;
+
+lookup SJ_67 {
+    sub uniE058 by uniE058.aare_flat;
+} SJ_67;
+
+lookup p2_sarince_join10 {
+    lookupflag IgnoreMarks;
+    sub uniE026.flat' lookup SJ_66 uniE058' lookup SJ_67;
+    sub uniE026.flat' lookup SJ_66 uni200D.hidden' uniE058' lookup SJ_67;
+} p2_sarince_join10;
+
+lookup SJ_68 {
+    sub uniE026.open by uniE026.open.conr;
+} SJ_68;
+
+lookup SJ_69 {
+    sub uniE058 by uniE058.aare_open;
+} SJ_69;
+
+lookup p2_sarince_join11 {
+    lookupflag IgnoreMarks;
+    sub uniE026.open' lookup SJ_68 uniE058' lookup SJ_69;
+    sub uniE026.open' lookup SJ_68 uni200D.hidden' uniE058' lookup SJ_69;
+} p2_sarince_join11;
+
+lookup SJ_70 {
+    sub uniE026.dec by uniE026.dec.conr;
+} SJ_70;
+
+lookup SJ_71 {
+    sub uniE058 by uniE058.aare_dec;
+} SJ_71;
+
+lookup p2_sarince_join12 {
+    lookupflag IgnoreMarks;
+    sub uniE026.dec' lookup SJ_70 uniE058' lookup SJ_71;
+    sub uniE026.dec' lookup SJ_70 uni200D.hidden' uniE058' lookup SJ_71;
+} p2_sarince_join12;
+
+lookup SJ_72 {
+    sub uniE026.dec_flat by uniE026.dec_flat.conr;
+} SJ_72;
+
+lookup SJ_73 {
+    sub uniE058 by uniE058.aare_dec_flat;
+} SJ_73;
+
+lookup p2_sarince_join13 {
+    lookupflag IgnoreMarks;
+    sub uniE026.dec_flat' lookup SJ_72 uniE058' lookup SJ_73;
+    sub uniE026.dec_flat' lookup SJ_72 uni200D.hidden' uniE058' lookup SJ_73;
+} p2_sarince_join13;
+
+lookup SJ_74 {
+    sub uniE026.dec_open by uniE026.dec_open.conr;
+} SJ_74;
+
+lookup SJ_75 {
+    sub uniE058 by uniE058.aare_dec_open;
+} SJ_75;
+
+lookup p2_sarince_join14 {
+    lookupflag IgnoreMarks;
+    sub uniE026.dec_open' lookup SJ_74 uniE058' lookup SJ_75;
+    sub uniE026.dec_open' lookup SJ_74 uni200D.hidden' uniE058' lookup SJ_75;
+} p2_sarince_join14;
+
+lookup SJ_76 {
+    sub uniE025 by uniE025.conr;
+} SJ_76;
+
+lookup SJ_77 {
+    sub uniE058 by uniE058.silmenuq;
+} SJ_77;
+
+lookup p2_sarince_join15 {
+    lookupflag IgnoreMarks;
+    sub uniE025' lookup SJ_76 uniE058' lookup SJ_77;
+    sub uniE025' lookup SJ_76 uni200D.hidden' uniE058' lookup SJ_77;
+} p2_sarince_join15;
+
+lookup SJ_78 {
+    sub uniE025.dec by uniE025.dec.conr;
+} SJ_78;
+
+lookup SJ_79 {
+    sub uniE058 by uniE058.silmenuq_dec;
+} SJ_79;
+
+lookup p2_sarince_join16 {
+    lookupflag IgnoreMarks;
+    sub uniE025.dec' lookup SJ_78 uniE058' lookup SJ_79;
+    sub uniE025.dec' lookup SJ_78 uni200D.hidden' uniE058' lookup SJ_79;
+} p2_sarince_join16;
+
+lookup SJ_80 {
+    sub uniE027 by uniE027.conr;
+} SJ_80;
+
+lookup SJ_81 {
+    sub uniE058 by uniE058.aarenuq;
+} SJ_81;
+
+lookup p2_sarince_join17 {
+    lookupflag IgnoreMarks;
+    sub uniE027' lookup SJ_80 uniE058' lookup SJ_81;
+    sub uniE027' lookup SJ_80 uni200D.hidden' uniE058' lookup SJ_81;
+} p2_sarince_join17;
+
+lookup SJ_82 {
+    sub uniE027.dec by uniE027.dec.conr;
+} SJ_82;
+
+lookup SJ_83 {
+    sub uniE058 by uniE058.aarenuq_dec;
+} SJ_83;
+
+lookup p2_sarince_join18 {
+    lookupflag IgnoreMarks;
+    sub uniE027.dec' lookup SJ_82 uniE058' lookup SJ_83;
+    sub uniE027.dec' lookup SJ_82 uni200D.hidden' uniE058' lookup SJ_83;
+} p2_sarince_join18;
+
+lookup X_84 {
     sub uniE058 by uniE058.roomen;
-} X_52;
+} X_84;
 
 lookup p2_context0 {
     lookupflag IgnoreMarks;
-    sub @C72 uniE058' lookup X_52;
-    sub @C72 uni200D.hidden uniE058' lookup X_52;
+    sub @C72 uniE058' lookup X_84;
+    sub @C72 uni200D.hidden uniE058' lookup X_84;
 } p2_context0;
 
-lookup X_53 {
+lookup X_85 {
     sub uniE058 by uniE058.roomen_e03c;
-} X_53;
+} X_85;
 
 lookup p2_context1 {
     lookupflag IgnoreMarks;
-    sub uniE03C uniE058' lookup X_53;
-    sub uniE03C uni200D.hidden uniE058' lookup X_53;
+    sub uniE03C uniE058' lookup X_85;
+    sub uniE03C uni200D.hidden uniE058' lookup X_85;
 } p2_context1;
 
-lookup X_54 {
+lookup X_86 {
     sub uniE058 by uniE058.roomen_dec;
-} X_54;
+} X_86;
 
 lookup p2_context2 {
     lookupflag IgnoreMarks;
-    sub @C73 uniE058' lookup X_54;
-    sub @C73 uni200D.hidden uniE058' lookup X_54;
+    sub @C73 uniE058' lookup X_86;
+    sub @C73 uni200D.hidden uniE058' lookup X_86;
 } p2_context2;
 
 lookup p2_ss14 {
@@ -2953,9 +3177,41 @@ lookup p2_ss14 {
     sub uniE058.roomen_dec by uniE058.cross;
     sub uniE058.e032 by uniE058.cross;
     sub uniE032.conr by uniE032;
+    sub uniE058.silme by uniE058.cross;
+    sub uniE024.conr by uniE024;
+    sub uniE058.silme_flat by uniE058.cross;
+    sub uniE024.flat.conr by uniE024.flat;
+    sub uniE058.silme_open by uniE058.cross;
+    sub uniE024.open.conr by uniE024.open;
+    sub uniE058.silme_dec by uniE058.cross;
+    sub uniE024.dec.conr by uniE024.dec;
+    sub uniE058.silme_dec_flat by uniE058.cross;
+    sub uniE024.dec_flat.conr by uniE024.dec_flat;
+    sub uniE058.silme_dec_open by uniE058.cross;
+    sub uniE024.dec_open.conr by uniE024.dec_open;
+    sub uniE058.aare by uniE058.cross;
+    sub uniE026.conr by uniE026;
+    sub uniE058.aare_flat by uniE058.cross;
+    sub uniE026.flat.conr by uniE026.flat;
+    sub uniE058.aare_open by uniE058.cross;
+    sub uniE026.open.conr by uniE026.open;
+    sub uniE058.aare_dec by uniE058.cross;
+    sub uniE026.dec.conr by uniE026.dec;
+    sub uniE058.aare_dec_flat by uniE058.cross;
+    sub uniE026.dec_flat.conr by uniE026.dec_flat;
+    sub uniE058.aare_dec_open by uniE058.cross;
+    sub uniE026.dec_open.conr by uniE026.dec_open;
+    sub uniE058.silmenuq by uniE058.cross;
+    sub uniE058.silmenuq_dec by uniE058.cross;
+    sub uniE058.aarenuq by uniE058.cross;
+    sub uniE058.aarenuq_dec by uniE058.cross;
+    sub uniE025.conr by uniE025;
+    sub uniE025.dec.conr by uniE025.dec;
+    sub uniE027.conr by uniE027;
+    sub uniE027.dec.conr by uniE027.dec;
 } p2_ss14;
 
-lookup TA_55 {
+lookup TA_87 {
     sub uniE04C.norm by uniE04C.narrow;
     sub uniE04C.double_norm by uniE04C.double_narrow;
     sub uniE04A.norm by uniE04A.narrow;
@@ -2966,12 +3222,12 @@ lookup TA_55 {
     sub uniE046.norm by uniE046.narrow;
     sub uniE052.norm by uniE052.narrow;
     sub uniE052.wide by uniE052.narrow;
-} TA_55;
+} TA_87;
 
 lookup p2_ss14_tehtar {
-    sub @C74 @C55 @C55 @C75' lookup TA_55;
-    sub @C74 @C55 @C75' lookup TA_55;
-    sub @C74 @C75' lookup TA_55;
+    sub @C74 @C55 @C55 @C75' lookup TA_87;
+    sub @C74 @C55 @C75' lookup TA_87;
+    sub @C74 @C75' lookup TA_87;
 } p2_ss14_tehtar;
 
 lookup p2_ss03_copies {
@@ -3245,6 +3501,30 @@ lookup UL_END {
     sub uniE051.e03c by uniE051.e03c uline_end;
     sub uniE039.var4 by uniE039.var4 uline_end;
     sub uniE039.var4.conr by uniE039.var4.conr uline_end;
+    sub uniE024.conr by uniE024.conr uline_end;
+    sub uniE058.silme by uniE058.silme uline_end;
+    sub uniE024.flat.conr by uniE024.flat.conr uline_end;
+    sub uniE058.silme_flat by uniE058.silme_flat uline_end;
+    sub uniE024.open.conr by uniE024.open.conr uline_end;
+    sub uniE058.silme_open by uniE058.silme_open uline_end;
+    sub uniE058.silme_dec by uniE058.silme_dec uline_end;
+    sub uniE058.silme_dec_flat by uniE058.silme_dec_flat uline_end;
+    sub uniE058.silme_dec_open by uniE058.silme_dec_open uline_end;
+    sub uniE026.conr by uniE026.conr uline_end;
+    sub uniE058.aare by uniE058.aare uline_end;
+    sub uniE026.flat.conr by uniE026.flat.conr uline_end;
+    sub uniE058.aare_flat by uniE058.aare_flat uline_end;
+    sub uniE026.open.conr by uniE026.open.conr uline_end;
+    sub uniE058.aare_open by uniE058.aare_open uline_end;
+    sub uniE058.aare_dec by uniE058.aare_dec uline_end;
+    sub uniE058.aare_dec_flat by uniE058.aare_dec_flat uline_end;
+    sub uniE058.aare_dec_open by uniE058.aare_dec_open uline_end;
+    sub uniE058.silmenuq by uniE058.silmenuq uline_end;
+    sub uniE058.silmenuq_dec by uniE058.silmenuq_dec uline_end;
+    sub uniE058.aarenuq by uniE058.aarenuq uline_end;
+    sub uniE058.aarenuq_dec by uniE058.aarenuq_dec uline_end;
+    sub uniE025.conr by uniE025.conr uline_end;
+    sub uniE027.conr by uniE027.conr uline_end;
 } UL_END;
 
 lookup UL_CONT {
@@ -3451,6 +3731,30 @@ lookup UL_CONT {
     sub uniE058.e032 by uline_sarince_e032 uniE058.e032;
     sub uniE039.var4 by uline_whvar4 uniE039.var4;
     sub uniE039.var4.conr by uline_whvar4 uniE039.var4.conr;
+    sub uniE024.conr by uline_uniE024_conr uniE024.conr;
+    sub uniE058.silme by uline_sarince_silme uniE058.silme;
+    sub uniE024.flat.conr by uline_uniE024_flat_conr uniE024.flat.conr;
+    sub uniE058.silme_flat by uline_sarince_silme_flat uniE058.silme_flat;
+    sub uniE024.open.conr by uline_uniE024_open_conr uniE024.open.conr;
+    sub uniE058.silme_open by uline_sarince_silme_open uniE058.silme_open;
+    sub uniE058.silme_dec by uline_sarince_silme_dec uniE058.silme_dec;
+    sub uniE058.silme_dec_flat by uline_sarince_silme_dec_flat uniE058.silme_dec_flat;
+    sub uniE058.silme_dec_open by uline_sarince_silme_dec_open uniE058.silme_dec_open;
+    sub uniE026.conr by uline_uniE026_conr uniE026.conr;
+    sub uniE058.aare by uline_sarince_aare uniE058.aare;
+    sub uniE026.flat.conr by uline_uniE026_flat_conr uniE026.flat.conr;
+    sub uniE058.aare_flat by uline_sarince_aare_flat uniE058.aare_flat;
+    sub uniE026.open.conr by uline_uniE026_open_conr uniE026.open.conr;
+    sub uniE058.aare_open by uline_sarince_aare_open uniE058.aare_open;
+    sub uniE058.aare_dec by uline_sarince_aare_dec uniE058.aare_dec;
+    sub uniE058.aare_dec_flat by uline_sarince_aare_dec_flat uniE058.aare_dec_flat;
+    sub uniE058.aare_dec_open by uline_sarince_aare_dec_open uniE058.aare_dec_open;
+    sub uniE058.silmenuq by uline_sarince_silmenuq uniE058.silmenuq;
+    sub uniE058.silmenuq_dec by uline_sarince_silmenuq_dec uniE058.silmenuq_dec;
+    sub uniE058.aarenuq by uline_sarince_aarenuq uniE058.aarenuq;
+    sub uniE058.aarenuq_dec by uline_sarince_aarenuq_dec uniE058.aarenuq_dec;
+    sub uniE025.conr by uline_uniE025_conr uniE025.conr;
+    sub uniE027.conr by uline_uniE027_conr uniE027.conr;
 } UL_CONT;
 
 lookup UL_START {
@@ -3657,6 +3961,30 @@ lookup UL_START {
     sub uniE058.e032 by uline_start uline_sarince_e032 uniE058.e032;
     sub uniE039.var4 by uline_start uline_whvar4 uniE039.var4;
     sub uniE039.var4.conr by uline_start uline_whvar4 uniE039.var4.conr;
+    sub uniE024.conr by uline_start uline_uniE024_conr uniE024.conr;
+    sub uniE058.silme by uline_start uline_sarince_silme uniE058.silme;
+    sub uniE024.flat.conr by uline_start uline_uniE024_flat_conr uniE024.flat.conr;
+    sub uniE058.silme_flat by uline_start uline_sarince_silme_flat uniE058.silme_flat;
+    sub uniE024.open.conr by uline_start uline_uniE024_open_conr uniE024.open.conr;
+    sub uniE058.silme_open by uline_start uline_sarince_silme_open uniE058.silme_open;
+    sub uniE058.silme_dec by uline_start uline_sarince_silme_dec uniE058.silme_dec;
+    sub uniE058.silme_dec_flat by uline_start uline_sarince_silme_dec_flat uniE058.silme_dec_flat;
+    sub uniE058.silme_dec_open by uline_start uline_sarince_silme_dec_open uniE058.silme_dec_open;
+    sub uniE026.conr by uline_start uline_uniE026_conr uniE026.conr;
+    sub uniE058.aare by uline_start uline_sarince_aare uniE058.aare;
+    sub uniE026.flat.conr by uline_start uline_uniE026_flat_conr uniE026.flat.conr;
+    sub uniE058.aare_flat by uline_start uline_sarince_aare_flat uniE058.aare_flat;
+    sub uniE026.open.conr by uline_start uline_uniE026_open_conr uniE026.open.conr;
+    sub uniE058.aare_open by uline_start uline_sarince_aare_open uniE058.aare_open;
+    sub uniE058.aare_dec by uline_start uline_sarince_aare_dec uniE058.aare_dec;
+    sub uniE058.aare_dec_flat by uline_start uline_sarince_aare_dec_flat uniE058.aare_dec_flat;
+    sub uniE058.aare_dec_open by uline_start uline_sarince_aare_dec_open uniE058.aare_dec_open;
+    sub uniE058.silmenuq by uline_start uline_sarince_silmenuq uniE058.silmenuq;
+    sub uniE058.silmenuq_dec by uline_start uline_sarince_silmenuq_dec uniE058.silmenuq_dec;
+    sub uniE058.aarenuq by uline_start uline_sarince_aarenuq uniE058.aarenuq;
+    sub uniE058.aarenuq_dec by uline_start uline_sarince_aarenuq_dec uniE058.aarenuq_dec;
+    sub uniE025.conr by uline_start uline_uniE025_conr uniE025.conr;
+    sub uniE027.conr by uline_start uline_uniE027_conr uniE027.conr;
 } UL_START;
 
 lookup p2_uline_end {
@@ -3825,6 +4153,22 @@ feature rlig {
     lookup p2_sarince_join0;
     lookup p2_sarince_join1;
     lookup p2_sarince_join2;
+    lookup p2_sarince_join3;
+    lookup p2_sarince_join4;
+    lookup p2_sarince_join5;
+    lookup p2_sarince_join6;
+    lookup p2_sarince_join7;
+    lookup p2_sarince_join8;
+    lookup p2_sarince_join9;
+    lookup p2_sarince_join10;
+    lookup p2_sarince_join11;
+    lookup p2_sarince_join12;
+    lookup p2_sarince_join13;
+    lookup p2_sarince_join14;
+    lookup p2_sarince_join15;
+    lookup p2_sarince_join16;
+    lookup p2_sarince_join17;
+    lookup p2_sarince_join18;
     lookup p2_context0;
     lookup p2_context1;
     lookup p2_context2;
@@ -4252,21 +4596,21 @@ markClass uniE051.silme <anchor 0 0> @MC_DT_uniE051_silme;
 
 @PC0 = [uniE023 uniE023.conr uniE023.conl uniE023.conb uniE023.dec];
 @PC1 = [uniE04D.long uniE051.lambe];
-@PC2 = [uniE024.flat uniE024.lig_flat uniE026.flat];
+@PC2 = [uniE024.flat uniE024.lig_flat uniE026.flat uniE024.flat.conr uniE026.flat.conr];
 @PC3 = [utehtadot_norm uniE04C.norm uniE04C.double_norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE040.norm uniE056.norm uniE042.norm uniE044.norm uniE046.norm uniE046.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE050.silme.ss03 uniE042.narrow uniE046.narrow uniE04C.narrow uniE04C.double_narrow uniE050.e03c];
 @PC4 = [uniE03C uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open];
 @PC5 = [uniE057.norm uniE04B.norm uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE041.norm uniE043.norm uniE045.norm uniE047.norm uniE047.double_norm uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE051.silme.ss03 uniE043.narrow uniE047.narrow uniE051.e03c];
 @PC6 = [uniE022 uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot];
 @PC7 = [uniE024.lig uniE024.lig_flat uniE024.lig_open];
 @PC8 = [uniE020 uniE021 uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE020.dec uniE021.dec uniE020.dec_open uniE021.dec_open];
-@PC9 = [uniE024 uniE024.lig_harma uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE024.dec uniE024.dec_flat uniE024.dec_open];
+@PC9 = [uniE024 uniE024.lig_harma uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE024.dec uniE024.dec_flat uniE024.dec_open uniE024.conr uniE024.flat.conr uniE024.open.conr uniE024.dec.conr uniE024.dec_flat.conr uniE024.dec_open.conr];
 @PC10 = [uniE028 uniE02A uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec];
 @PC11 = [uniE028 uniE028.conr uniE028.dec];
 @PC12 = [uniE020 uniE020.conl uniE020.open uniE020.conl_open uniE020.dec uniE020.dec_open];
 @PC13 = [uniE02A uniE02A.conr uniE02A.dec];
-@PC14 = [uniE025 uniE027 uniE029 uniE02A uniE02B uniE032 uniE03D uniE02A.conr uniE02A.dec uniE02B.conr uniE032.desc uniE032.dec uniE025.dec uniE027.dec uniE029.conr uniE03D.conr uniE032.conr];
-@PC15 = [uniE000 uniE004 uniE008 uniE00C uniE010 uniE014 uniE018 uniE01C uniE020 uniE021 uniE024 uniE02B uniE03C uniE024.lig_harma uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE02B.conr uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE000.lig uniE020.dec uniE021.dec uniE024.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE000.lig.conr];
-@PC16 = [uniE026 uniE026.flat uniE026.open uniE026.dec uniE026.dec_flat uniE026.dec_open];
+@PC14 = [uniE025 uniE027 uniE029 uniE02A uniE02B uniE032 uniE03D uniE02A.conr uniE02A.dec uniE02B.conr uniE032.desc uniE032.dec uniE025.dec uniE027.dec uniE029.conr uniE03D.conr uniE032.conr uniE025.conr uniE025.dec.conr uniE027.conr uniE027.dec.conr];
+@PC15 = [uniE000 uniE004 uniE008 uniE00C uniE010 uniE014 uniE018 uniE01C uniE020 uniE021 uniE024 uniE02B uniE03C uniE024.lig_harma uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE02B.conr uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE000.lig uniE020.dec uniE021.dec uniE024.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE000.lig.conr uniE024.conr uniE024.flat.conr uniE024.open.conr uniE024.dec.conr uniE024.dec_flat.conr uniE024.dec_open.conr];
+@PC16 = [uniE026 uniE026.flat uniE026.open uniE026.dec uniE026.dec_flat uniE026.dec_open uniE026.conr uniE026.flat.conr uniE026.open.conr uniE026.dec.conr uniE026.dec_flat.conr uniE026.dec_open.conr];
 @PC17 = [quoteright quotedblright uniE06B];
 @PC18 = [uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE050.e03c uniE051.e03c];
 @PC19 = [uniE04C.norm uniE04C.narrow];
@@ -4274,23 +4618,23 @@ markClass uniE051.silme <anchor 0 0> @MC_DT_uniE051_silme;
 @PC21 = [uniE001 uniE009 uniE00F uniE015 uniE019 uniE01F uniE036 uniE036.conl uniE036.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE009.conr uniE009.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE019.conr uniE019.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE01F.conl uniE01F.dec uniE036.conr uniE01F.conr uniE036.conb uniE01F.conb];
 @PC22 = [uniE006 uniE00E uniE012 uniE01E uniE006.conr uniE006.dec uniE00E.conr uniE00E.dec uniE012.conr uniE012.dec uniE012.conrbot uniE01E.dec uniE01E.conr];
 @PC23 = [uniE02C uniE02E uniE032 uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE032.desc uniE032.dec uniE02C.dec uniE02E.dec uniE032.conr];
-@PC24 = [uniE028 uniE028.conr uniE028.dec uniE024.open uniE024.lig_open uniE026.open];
-@PC25 = [uniE023 uniE025 uniE027 uniE03A uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE03A.dec];
+@PC24 = [uniE028 uniE028.conr uniE028.dec uniE024.open uniE024.lig_open uniE026.open uniE024.open.conr uniE026.open.conr];
+@PC25 = [uniE023 uniE025 uniE027 uniE03A uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE03A.dec uniE025.conr uniE027.conr];
 @PC26 = [utehtadot_norm uniE04C.norm uniE04C.double_norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE040.norm uniE056.norm uniE042.norm uniE044.norm uniE046.norm uniE046.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE042.narrow uniE046.narrow uniE04C.narrow uniE04C.double_narrow uniE050.e03c];
 @PC27 = [uniE057.norm uniE04B.norm uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE041.norm uniE043.norm uniE045.norm uniE047.norm uniE047.double_norm uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE043.narrow uniE047.narrow uniE051.e03c];
 @PC28 = [utehtadot_norm uniE04C.norm uniE04C.double_norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE040.norm uniE056.norm uniE042.norm uniE044.norm uniE046.norm uniE046.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE050.silme.ss03 uniE042.narrow uniE046.narrow uniE04C.narrow uniE04C.double_narrow uniE050.e03c];
 @PC29 = [uniE057.norm uniE04B.norm uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE041.norm uniE043.norm uniE045.norm uniE047.norm uniE047.double_norm uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE049.norm uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE051.silme.ss03 uniE043.narrow uniE047.narrow uniE051.e03c];
 @PC30 = [uniE04D.long uniE02C.lig_lambe];
-@PC31 = [uni25CC uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE036.dec uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE058.high uniE034.long uniE034.conr uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE009.conr uniE009.dec uniE00D.conr uniE00D.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE002.conr uniE002.dec uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE00E.conr uniE00E.dec uniE016.conr uniE016.dec uniE016.conrbot uniE012.conr uniE012.dec uniE012.conrbot uniE01A.dec uniE01E.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE02C.dec uniE02D.dec uniE02E.dec uniE000.lig uniE03A.dec uniE03B.dec uniE020.dec uniE021.dec uniE024.dec uniE025.dec uniE026.dec uniE027.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE039.var4 uniE039.var4.conr];
+@PC31 = [uni25CC uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE058 uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE036.dec uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE058.high uniE034.long uniE034.conr uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE009.conr uniE009.dec uniE00D.conr uniE00D.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE002.conr uniE002.dec uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE00E.conr uniE00E.dec uniE016.conr uniE016.dec uniE016.conrbot uniE012.conr uniE012.dec uniE012.conrbot uniE01A.dec uniE01E.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE02C.dec uniE02D.dec uniE02E.dec uniE000.lig uniE03A.dec uniE03B.dec uniE020.dec uniE021.dec uniE024.dec uniE025.dec uniE026.dec uniE027.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open uniE058.roomen uniE058.cross uniE058.cross_high uniE058.roomen_e03c uniE058.roomen_dec uniE000.lig.conr uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uniE039.var4 uniE039.var4.conr uniE024.conr uniE058.silme uniE024.flat.conr uniE058.silme_flat uniE024.open.conr uniE058.silme_open uniE024.dec.conr uniE058.silme_dec uniE024.dec_flat.conr uniE058.silme_dec_flat uniE024.dec_open.conr uniE058.silme_dec_open uniE026.conr uniE058.aare uniE026.flat.conr uniE058.aare_flat uniE026.open.conr uniE058.aare_open uniE026.dec.conr uniE058.aare_dec uniE026.dec_flat.conr uniE058.aare_dec_flat uniE026.dec_open.conr uniE058.aare_dec_open uniE058.silmenuq uniE058.silmenuq_dec uniE058.aarenuq uniE058.aarenuq_dec uniE025.conr uniE025.dec.conr uniE027.conr uniE027.dec.conr];
 @PC32 = [uniE05A.norm uniE05A.conu uniE05A.cond];
-@PC33 = [uniE00A uniE00B uniE00E uniE00F uniE01A uniE01B uniE01E uniE01F uniE029 uniE024.flat uniE024.lig_flat uniE026.flat uniE00A.conr uniE00A.dec uniE00E.conr uniE00E.dec uniE01A.dec uniE01E.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE029.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb];
+@PC33 = [uniE00A uniE00B uniE00E uniE00F uniE01A uniE01B uniE01E uniE01F uniE029 uniE024.flat uniE024.lig_flat uniE026.flat uniE00A.conr uniE00A.dec uniE00E.conr uniE00E.dec uniE01A.dec uniE01E.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE029.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb uniE024.flat.conr uniE026.flat.conr];
 @PC34 = [uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE050.silme.ss03 uniE050.e03c];
-@PC35 = [uniE008 uniE009 uniE00C uniE00D uniE018 uniE019 uniE01C uniE01D uniE028 uniE03C uniE065 uniE066 uniE067 uniE028.conr uniE028.dec uniE024.open uniE024.lig_open uniE026.open uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE009.conr uniE009.dec uniE00D.conr uniE00D.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE000.lig uniE000.lig.conr];
+@PC35 = [uniE008 uniE009 uniE00C uniE00D uniE018 uniE019 uniE01C uniE01D uniE028 uniE03C uniE065 uniE066 uniE067 uniE028.conr uniE028.dec uniE024.open uniE024.lig_open uniE026.open uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE009.conr uniE009.dec uniE00D.conr uniE00D.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE000.lig uniE000.lig.conr uniE024.open.conr uniE026.open.conr];
 @PC36 = [A E I N O S U Y Z a e n o s u y z dotlessi uni0237 uni25CC dotlessi.conl uni0237.conl u.conl y.conl z.conl];
 @PC37 = [uni0300.normal uni0301.normal uni0302.normal uni0303.normal uni0304.normal uni0307.normal uni0308.normal uni0308.narrow uni030A.normal uni030C.normal uni0364.normal];
-@PC38 = [uniE002 uniE003 uniE006 uniE007 uniE01A uniE01B uniE01E uniE01F uniE025 uniE027 uniE002.conr uniE002.dec uniE006.conr uniE006.dec uniE01A.dec uniE01E.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb];
+@PC38 = [uniE002 uniE003 uniE006 uniE007 uniE01A uniE01B uniE01E uniE01F uniE025 uniE027 uniE002.conr uniE002.dec uniE006.conr uniE006.dec uniE01A.dec uniE01E.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb uniE025.conr uniE027.conr];
 @PC39 = [uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE051.silme.ss03 uniE051.e03c];
-@PC40 = [uniE000 uniE001 uniE004 uniE005 uniE018 uniE019 uniE01C uniE01D uniE020 uniE021 uniE03C uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE000.lig uniE020.dec uniE021.dec uniE024.dec uniE025.dec uniE026.dec uniE027.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open uniE000.lig.conr];
+@PC40 = [uniE000 uniE001 uniE004 uniE005 uniE018 uniE019 uniE01C uniE01D uniE020 uniE021 uniE03C uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE000.lig uniE020.dec uniE021.dec uniE024.dec uniE025.dec uniE026.dec uniE027.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open uniE000.lig.conr uniE024.dec.conr uniE024.dec_flat.conr uniE024.dec_open.conr uniE026.dec.conr uniE026.dec_flat.conr uniE026.dec_open.conr uniE025.dec.conr uniE027.dec.conr];
 @PC41 = [quoteleft quotedblleft uniE06A];
 @PC42 = [a agrave aacute acircumflex atilde adieresis aring];
 @PC43 = [v v.conl];
@@ -4303,7 +4647,7 @@ markClass uniE051.silme <anchor 0 0> @MC_DT_uniE051_silme;
 @PC50 = [f f.conl];
 @PC51 = [uni0300.normal uni0301.normal uni0302.normal uni0303.normal uni0304.normal uni0307.normal uni0308.normal uni030A.normal uni030C.normal uni0364.normal];
 @PC52 = [uniE00A uniE00A.conr uniE00A.dec];
-@PC53 = [uniE000 uniE004 uniE010 uniE014 uniE020 uniE021 uniE024 uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE000.lig uniE020.dec uniE021.dec uniE024.dec uniE020.dec_open uniE021.dec_open uniE000.lig.conr];
+@PC53 = [uniE000 uniE004 uniE010 uniE014 uniE020 uniE021 uniE024 uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE000.lig uniE020.dec uniE021.dec uniE024.dec uniE020.dec_open uniE021.dec_open uniE000.lig.conr uniE024.conr uniE024.dec.conr];
 @PC54 = [uniE02B uniE02B.conr];
 @PC55 = [uniE000 uniE008 uniE014 uniE018 uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE008.conr uniE008.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE018.conr uniE018.dec uniE000.lig uniE000.lig.conr];
 @PC56 = [uniE000 uniE014 uniE03B uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE000.lig uniE03B.dec uniE000.lig.conr];
@@ -4312,10 +4656,10 @@ markClass uniE051.silme <anchor 0 0> @MC_DT_uniE051_silme;
 @PC59 = [uniE00E uniE012 uniE01E uniE00E.conr uniE00E.dec uniE012.conr uniE012.dec uniE012.conrbot uniE01E.dec uniE01E.conr];
 @PC60 = [uniE032 uniE032.desc uniE032.dec uniE032.conr];
 @PC61 = [uniE00B uniE01B uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE01B.conl uniE01B.dec uniE01B.conr uniE01B.conb];
-@PC62 = [uniE024.open uniE024.dec_open];
-@PC63 = [uniE024.open uniE026.open uniE024.dec_open uniE026.dec_open];
-@PC64 = [uniE000 uniE001 uniE003 uniE004 uniE005 uniE007 uniE00B uniE00F uniE010 uniE011 uniE013 uniE014 uniE015 uniE017 uniE01B uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE026 uniE02A uniE03A uniE03B uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE000.lig uniE03A.dec uniE03B.dec uniE020.dec uniE021.dec uniE024.dec uniE026.dec uniE020.dec_open uniE021.dec_open uniE000.lig.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb];
-@PC65 = [uniE006 uniE00A uniE025 uniE027 uniE029 uniE02B uniE031 uniE032 uniE037 uniE03D uniE037.var uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE025.dec uniE027.dec uniE029.conr uniE031.conr uniE03D.conr uniE037.conr uniE037.var.conr uniE032.conr];
+@PC62 = [uniE024.open uniE024.dec_open uniE024.open.conr uniE024.dec_open.conr];
+@PC63 = [uniE024.open uniE026.open uniE024.dec_open uniE026.dec_open uniE024.open.conr uniE024.dec_open.conr uniE026.open.conr uniE026.dec_open.conr];
+@PC64 = [uniE000 uniE001 uniE003 uniE004 uniE005 uniE007 uniE00B uniE00F uniE010 uniE011 uniE013 uniE014 uniE015 uniE017 uniE01B uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE026 uniE02A uniE03A uniE03B uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE000.lig uniE03A.dec uniE03B.dec uniE020.dec uniE021.dec uniE024.dec uniE026.dec uniE020.dec_open uniE021.dec_open uniE000.lig.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb uniE024.conr uniE024.dec.conr uniE026.conr uniE026.dec.conr];
+@PC65 = [uniE006 uniE00A uniE025 uniE027 uniE029 uniE02B uniE031 uniE032 uniE037 uniE03D uniE037.var uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE025.dec uniE027.dec uniE029.conr uniE031.conr uniE03D.conr uniE037.conr uniE037.var.conr uniE032.conr uniE025.conr uniE025.dec.conr uniE027.conr uniE027.dec.conr];
 @PC66 = [uniE002 uniE00E uniE012 uniE016 uniE01A uniE01E uniE002.conr uniE002.dec uniE00E.conr uniE00E.dec uniE016.conr uniE016.dec uniE016.conrbot uniE012.conr uniE012.dec uniE012.conrbot uniE01A.dec uniE01E.dec uniE01A.conr uniE01E.conr];
 @PC67 = [uniE002 uniE006 uniE00A uniE00E uniE012 uniE016 uniE02B uniE02B.conr uniE002.conr uniE002.dec uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE00E.conr uniE00E.dec uniE016.conr uniE016.dec uniE016.conrbot uniE012.conr uniE012.dec uniE012.conrbot];
 @PC68 = [uniE003 uniE007 uniE00B uniE00F uniE013 uniE017 uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot];
@@ -4367,11 +4711,11 @@ lookup MB_3_8 {
     pos base [uniE01C uniE01C.conr] <anchor 1064 1011> mark @MC_MB_3_8;
     pos base [uniE01D uniE01D.conr] <anchor 1024 1011> mark @MC_MB_3_8;
     pos base [uniE01F uniE01F.conl uniE01F.conr uniE01F.conb] <anchor 992 1011> mark @MC_MB_3_8;
-    pos base [uniE020 uniE021 uniE025 uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open] <anchor 582 1011> mark @MC_MB_3_8;
+    pos base [uniE020 uniE021 uniE025 uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE025.conr] <anchor 582 1011> mark @MC_MB_3_8;
     pos base [uniE022 uniE023 uniE022.conr uniE022.conl uniE022.conb uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb] <anchor 809 1011> mark @MC_MB_3_8;
-    pos base uniE024 <anchor 853 883> mark @MC_MB_3_8;
-    pos base uniE026 <anchor 889 883> mark @MC_MB_3_8;
-    pos base uniE027 <anchor 623 1016> mark @MC_MB_3_8;
+    pos base [uniE024 uniE024.conr] <anchor 853 883> mark @MC_MB_3_8;
+    pos base [uniE026 uniE026.conr] <anchor 889 883> mark @MC_MB_3_8;
+    pos base [uniE027 uniE027.conr] <anchor 623 1016> mark @MC_MB_3_8;
     pos base [uniE028 uniE028.conr] <anchor 665 1139> mark @MC_MB_3_8;
     pos base [uniE029 uniE029.conr] <anchor 431 1011> mark @MC_MB_3_8;
     pos base [uniE02A uniE02A.conr] <anchor 550 1011> mark @MC_MB_3_8;
@@ -4399,13 +4743,13 @@ lookup MB_3_8 {
     pos base uniE028.dec <anchor 1003 1272> mark @MC_MB_3_8;
     pos base uniE02A.dec <anchor 667 1144> mark @MC_MB_3_8;
     pos base [uniE022.dec uniE023.dec] <anchor 967 1144> mark @MC_MB_3_8;
-    pos base uniE024.flat <anchor 639 1088> mark @MC_MB_3_8;
-    pos base uniE024.open <anchor 609 883> mark @MC_MB_3_8;
+    pos base [uniE024.flat uniE024.flat.conr] <anchor 639 1088> mark @MC_MB_3_8;
+    pos base [uniE024.open uniE024.open.conr] <anchor 609 883> mark @MC_MB_3_8;
     pos base uniE024.lig <anchor 886 883> mark @MC_MB_3_8;
     pos base uniE024.lig_flat <anchor 662 1088> mark @MC_MB_3_8;
     pos base uniE024.lig_open <anchor 630 883> mark @MC_MB_3_8;
-    pos base uniE026.flat <anchor 617 1114> mark @MC_MB_3_8;
-    pos base uniE026.open <anchor 664 883> mark @MC_MB_3_8;
+    pos base [uniE026.flat uniE026.flat.conr] <anchor 617 1114> mark @MC_MB_3_8;
+    pos base [uniE026.open uniE026.open.conr] <anchor 664 883> mark @MC_MB_3_8;
     pos base uniE032.dec <anchor 677 1144> mark @MC_MB_3_8;
     pos base uniE058.high <anchor 404 1011> mark @MC_MB_3_8;
     pos base [uniE000.dec uniE014.dec] <anchor 1011 1144> mark @MC_MB_3_8;
@@ -4433,19 +4777,31 @@ lookup MB_3_8 {
     pos base [uniE02C.dec uniE02E.dec] <anchor 394 1144> mark @MC_MB_3_8;
     pos base uniE02D.dec <anchor 394 1916> mark @MC_MB_3_8;
     pos base [uniE020.dec uniE021.dec uniE020.dec_open uniE021.dec_open] <anchor 704 1144> mark @MC_MB_3_8;
-    pos base uniE024.dec <anchor 987 1016> mark @MC_MB_3_8;
-    pos base uniE025.dec <anchor 663 1144> mark @MC_MB_3_8;
-    pos base uniE026.dec <anchor 993 1016> mark @MC_MB_3_8;
-    pos base uniE027.dec <anchor 711 1148> mark @MC_MB_3_8;
-    pos base uniE024.dec_flat <anchor 731 1220> mark @MC_MB_3_8;
-    pos base uniE024.dec_open <anchor 694 1016> mark @MC_MB_3_8;
-    pos base uniE026.dec_flat <anchor 705 1246> mark @MC_MB_3_8;
-    pos base uniE026.dec_open <anchor 715 1016> mark @MC_MB_3_8;
+    pos base [uniE024.dec uniE024.dec.conr] <anchor 987 1016> mark @MC_MB_3_8;
+    pos base [uniE025.dec uniE025.dec.conr] <anchor 663 1144> mark @MC_MB_3_8;
+    pos base [uniE026.dec uniE026.dec.conr] <anchor 993 1016> mark @MC_MB_3_8;
+    pos base [uniE027.dec uniE027.dec.conr] <anchor 711 1148> mark @MC_MB_3_8;
+    pos base [uniE024.dec_flat uniE024.dec_flat.conr] <anchor 731 1220> mark @MC_MB_3_8;
+    pos base [uniE024.dec_open uniE024.dec_open.conr] <anchor 694 1016> mark @MC_MB_3_8;
+    pos base [uniE026.dec_flat uniE026.dec_flat.conr] <anchor 705 1246> mark @MC_MB_3_8;
+    pos base [uniE026.dec_open uniE026.dec_open.conr] <anchor 715 1016> mark @MC_MB_3_8;
     pos base [uniE058.roomen uniE058.roomen_e03c uniE058.roomen_dec] <anchor 404 271> mark @MC_MB_3_8;
     pos base uniE058.cross <anchor 120 271> mark @MC_MB_3_8;
     pos base uniE058.cross_high <anchor 300 1011> mark @MC_MB_3_8;
     pos base uniE058.e032 <anchor -96 357> mark @MC_MB_3_8;
     pos base [uniE039.var4 uniE039.var4.conr] <anchor 650 1844> mark @MC_MB_3_8;
+    pos base [uniE058.silme uniE058.silme_open] <anchor 359 860> mark @MC_MB_3_8;
+    pos base uniE058.silme_flat <anchor 359 859> mark @MC_MB_3_8;
+    pos base [uniE058.silme_dec uniE058.silme_dec_flat] <anchor 348 894> mark @MC_MB_3_8;
+    pos base uniE058.silme_dec_open <anchor 348 893> mark @MC_MB_3_8;
+    pos base uniE058.aare <anchor 392 417> mark @MC_MB_3_8;
+    pos base uniE058.aare_flat <anchor 387 413> mark @MC_MB_3_8;
+    pos base uniE058.aare_open <anchor 387 412> mark @MC_MB_3_8;
+    pos base [uniE058.aare_dec uniE058.aare_dec_flat uniE058.aare_dec_open] <anchor 376 372> mark @MC_MB_3_8;
+    pos base uniE058.silmenuq <anchor 189 248> mark @MC_MB_3_8;
+    pos base uniE058.silmenuq_dec <anchor 121 248> mark @MC_MB_3_8;
+    pos base uniE058.aarenuq <anchor 307 248> mark @MC_MB_3_8;
+    pos base uniE058.aarenuq_dec <anchor 300 248> mark @MC_MB_3_8;
 } MB_3_8;
 lookup MB_13_13 {
     pos base uni25CC <anchor 563 442> mark @MC_MB_13_13;
@@ -4478,8 +4834,8 @@ lookup MB_13_13 {
     pos base [uniE020 uniE021 uniE020.open uniE021.open] <anchor 707 486> mark @MC_MB_13_13;
     pos base uniE022 <anchor 809 185> mark @MC_MB_13_13;
     pos base uniE023 <anchor 809 243> mark @MC_MB_13_13;
-    pos base [uniE024 uniE025 uniE026 uniE039.var1 uniE024.flat uniE024.open uniE026.flat uniE026.open uniE039.var1.conr] <anchor 582 442> mark @MC_MB_13_13;
-    pos base uniE027 <anchor 595 442> mark @MC_MB_13_13;
+    pos base [uniE024 uniE025 uniE026 uniE039.var1 uniE024.flat uniE024.open uniE026.flat uniE026.open uniE039.var1.conr uniE024.conr uniE024.flat.conr uniE024.open.conr uniE026.conr uniE026.flat.conr uniE026.open.conr uniE025.conr] <anchor 582 442> mark @MC_MB_13_13;
+    pos base [uniE027 uniE027.conr] <anchor 595 442> mark @MC_MB_13_13;
     pos base [uniE028 uniE02A uniE039.var2 uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec uniE039.var2.conr] <anchor 659 442> mark @MC_MB_13_13;
     pos base [uniE029 uniE039 uniE03D uniE029.conr uniE039.conr uniE03D.conr] <anchor 561 442> mark @MC_MB_13_13;
     pos base [uniE02B uniE02B.conr] <anchor 562 442> mark @MC_MB_13_13;
@@ -4523,12 +4879,24 @@ lookup MB_13_13 {
     pos base uniE01B.dec <anchor 644 442> mark @MC_MB_13_13;
     pos base [uniE000.lig uniE000.lig.conr] <anchor 205 442> mark @MC_MB_13_13;
     pos base [uniE020.dec uniE021.dec uniE020.dec_open uniE021.dec_open] <anchor 967 559> mark @MC_MB_13_13;
-    pos base [uniE024.dec uniE025.dec uniE026.dec uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open] <anchor 663 508> mark @MC_MB_13_13;
-    pos base uniE027.dec <anchor 676 508> mark @MC_MB_13_13;
+    pos base [uniE024.dec uniE025.dec uniE026.dec uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open uniE024.dec.conr uniE024.dec_flat.conr uniE024.dec_open.conr uniE026.dec.conr uniE026.dec_flat.conr uniE026.dec_open.conr uniE025.dec.conr] <anchor 663 508> mark @MC_MB_13_13;
+    pos base [uniE027.dec uniE027.dec.conr] <anchor 676 508> mark @MC_MB_13_13;
     pos base uniE058.cross <anchor 120 442> mark @MC_MB_13_13;
     pos base uniE058.cross_high <anchor 300 442> mark @MC_MB_13_13;
     pos base uniE058.e032 <anchor -78 528> mark @MC_MB_13_13;
     pos base [uniE039.var4 uniE039.var4.conr] <anchor 730 442> mark @MC_MB_13_13;
+    pos base [uniE058.silme uniE058.silme_open] <anchor 377 1031> mark @MC_MB_13_13;
+    pos base uniE058.silme_flat <anchor 377 1030> mark @MC_MB_13_13;
+    pos base [uniE058.silme_dec uniE058.silme_dec_flat] <anchor 366 1065> mark @MC_MB_13_13;
+    pos base uniE058.silme_dec_open <anchor 366 1064> mark @MC_MB_13_13;
+    pos base uniE058.aare <anchor 410 588> mark @MC_MB_13_13;
+    pos base uniE058.aare_flat <anchor 405 584> mark @MC_MB_13_13;
+    pos base uniE058.aare_open <anchor 405 583> mark @MC_MB_13_13;
+    pos base [uniE058.aare_dec uniE058.aare_dec_flat uniE058.aare_dec_open] <anchor 394 543> mark @MC_MB_13_13;
+    pos base uniE058.silmenuq <anchor 207 419> mark @MC_MB_13_13;
+    pos base uniE058.silmenuq_dec <anchor 139 419> mark @MC_MB_13_13;
+    pos base uniE058.aarenuq <anchor 325 419> mark @MC_MB_13_13;
+    pos base uniE058.aarenuq_dec <anchor 318 419> mark @MC_MB_13_13;
 } MB_13_13;
 lookup MM_8_3 {
     pos mark [uniE057.norm uniE04B.norm] <anchor 0 -768> mark @MC_MM_8_3;
@@ -4575,10 +4943,10 @@ lookup MB_8_3 {
     pos base [uniE020 uniE021 uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open] <anchor 461 -179> mark @MC_MB_8_3;
     pos base [uniE022 uniE022.conr uniE022.conl uniE022.conb] <anchor 773 -548> mark @MC_MB_8_3;
     pos base [uniE023 uniE023.conb] <anchor 658 -125> mark @MC_MB_8_3;
-    pos base [uniE024 uniE024.flat uniE024.open] <anchor 542 -128> mark @MC_MB_8_3;
-    pos base uniE025 <anchor 623 0> mark @MC_MB_8_3;
-    pos base [uniE026 uniE026.flat uniE026.open] <anchor 542 -571> mark @MC_MB_8_3;
-    pos base uniE027 <anchor 323 -438> mark @MC_MB_8_3;
+    pos base [uniE024 uniE024.flat uniE024.open uniE024.conr uniE024.flat.conr uniE024.open.conr] <anchor 542 -128> mark @MC_MB_8_3;
+    pos base [uniE025 uniE025.conr] <anchor 623 0> mark @MC_MB_8_3;
+    pos base [uniE026 uniE026.flat uniE026.open uniE026.conr uniE026.flat.conr uniE026.open.conr] <anchor 542 -571> mark @MC_MB_8_3;
+    pos base [uniE027 uniE027.conr] <anchor 323 -438> mark @MC_MB_8_3;
     pos base [uniE028 uniE02A uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec] <anchor 619 -77> mark @MC_MB_8_3;
     pos base [uniE029 uniE03D uniE029.conr uniE03D.conr] <anchor 584 -128> mark @MC_MB_8_3;
     pos base [uniE02B uniE02B.conr] <anchor 555 -128> mark @MC_MB_8_3;
@@ -4641,15 +5009,27 @@ lookup MB_8_3 {
     pos base uniE03A.dec <anchor 1260 -128> mark @MC_MB_8_3;
     pos base uniE03B.dec <anchor 1013 -128> mark @MC_MB_8_3;
     pos base [uniE020.dec uniE021.dec uniE020.dec_open uniE021.dec_open] <anchor 546 -179> mark @MC_MB_8_3;
-    pos base [uniE024.dec uniE024.dec_flat uniE024.dec_open] <anchor 615 -128> mark @MC_MB_8_3;
-    pos base uniE025.dec <anchor 711 0> mark @MC_MB_8_3;
-    pos base [uniE026.dec uniE026.dec_flat uniE026.dec_open] <anchor 615 -631> mark @MC_MB_8_3;
-    pos base uniE027.dec <anchor 369 -498> mark @MC_MB_8_3;
+    pos base [uniE024.dec uniE024.dec_flat uniE024.dec_open uniE024.dec.conr uniE024.dec_flat.conr uniE024.dec_open.conr] <anchor 615 -128> mark @MC_MB_8_3;
+    pos base [uniE025.dec uniE025.dec.conr] <anchor 711 0> mark @MC_MB_8_3;
+    pos base [uniE026.dec uniE026.dec_flat uniE026.dec_open uniE026.dec.conr uniE026.dec_flat.conr uniE026.dec_open.conr] <anchor 615 -631> mark @MC_MB_8_3;
+    pos base [uniE027.dec uniE027.dec.conr] <anchor 369 -498> mark @MC_MB_8_3;
     pos base uniE058.roomen <anchor 404 -773> mark @MC_MB_8_3;
     pos base uniE058.roomen_e03c <anchor 146 -780> mark @MC_MB_8_3;
     pos base uniE058.roomen_dec <anchor 279 -807> mark @MC_MB_8_3;
     pos base uniE058.e032 <anchor -96 -687> mark @MC_MB_8_3;
     pos base [uniE039.var4 uniE039.var4.conr] <anchor 730 -128> mark @MC_MB_8_3;
+    pos base [uniE058.silme uniE058.silme_open] <anchor 359 -184> mark @MC_MB_8_3;
+    pos base uniE058.silme_flat <anchor 359 -185> mark @MC_MB_8_3;
+    pos base [uniE058.silme_dec uniE058.silme_dec_flat] <anchor 348 -150> mark @MC_MB_8_3;
+    pos base uniE058.silme_dec_open <anchor 348 -151> mark @MC_MB_8_3;
+    pos base uniE058.aare <anchor 392 -627> mark @MC_MB_8_3;
+    pos base uniE058.aare_flat <anchor 387 -631> mark @MC_MB_8_3;
+    pos base uniE058.aare_open <anchor 387 -632> mark @MC_MB_8_3;
+    pos base [uniE058.aare_dec uniE058.aare_dec_flat uniE058.aare_dec_open] <anchor 376 -672> mark @MC_MB_8_3;
+    pos base uniE058.silmenuq <anchor 189 -796> mark @MC_MB_8_3;
+    pos base uniE058.silmenuq_dec <anchor 121 -796> mark @MC_MB_8_3;
+    pos base uniE058.aarenuq <anchor 307 -796> mark @MC_MB_8_3;
+    pos base uniE058.aarenuq_dec <anchor 300 -796> mark @MC_MB_8_3;
 } MB_8_3;
 lookup MB_3_38 {
     pos base [uniE00A uniE01A uniE00A.conr uniE01A.conr] <anchor 572 1011> mark @MC_MB_3_38;
@@ -4661,12 +5041,12 @@ lookup MB_3_38 {
     pos base [uniE028 uniE028.conr] <anchor 665 1139> mark @MC_MB_3_38;
     pos base [uniE029 uniE029.conr] <anchor 431 1011> mark @MC_MB_3_38;
     pos base uniE028.dec <anchor 1003 1272> mark @MC_MB_3_38;
-    pos base uniE024.flat <anchor 639 1088> mark @MC_MB_3_38;
-    pos base uniE024.open <anchor 609 883> mark @MC_MB_3_38;
+    pos base [uniE024.flat uniE024.flat.conr] <anchor 639 1088> mark @MC_MB_3_38;
+    pos base [uniE024.open uniE024.open.conr] <anchor 609 883> mark @MC_MB_3_38;
     pos base uniE024.lig_flat <anchor 662 1088> mark @MC_MB_3_38;
     pos base uniE024.lig_open <anchor 630 883> mark @MC_MB_3_38;
-    pos base uniE026.flat <anchor 617 1114> mark @MC_MB_3_38;
-    pos base uniE026.open <anchor 664 883> mark @MC_MB_3_38;
+    pos base [uniE026.flat uniE026.flat.conr] <anchor 617 1114> mark @MC_MB_3_38;
+    pos base [uniE026.open uniE026.open.conr] <anchor 664 883> mark @MC_MB_3_38;
     pos base [uniE00A.dec uniE01A.dec uniE01B.dec] <anchor 593 1144> mark @MC_MB_3_38;
     pos base [uniE00E.dec uniE01E.dec uniE01F.dec] <anchor 983 1144> mark @MC_MB_3_38;
     pos base uniE00B.dec <anchor 589 1144> mark @MC_MB_3_38;
@@ -4685,12 +5065,12 @@ lookup MB_3_43 {
     pos base uniE03C <anchor 731 1011> mark @MC_MB_3_43;
     pos base [uniE065 uniE066 uniE067] <anchor 0 0> mark @MC_MB_3_43;
     pos base uniE028.dec <anchor 1003 1272> mark @MC_MB_3_43;
-    pos base uniE024.flat <anchor 639 1088> mark @MC_MB_3_43;
-    pos base uniE024.open <anchor 609 883> mark @MC_MB_3_43;
+    pos base [uniE024.flat uniE024.flat.conr] <anchor 639 1088> mark @MC_MB_3_43;
+    pos base [uniE024.open uniE024.open.conr] <anchor 609 883> mark @MC_MB_3_43;
     pos base uniE024.lig_flat <anchor 662 1088> mark @MC_MB_3_43;
     pos base uniE024.lig_open <anchor 630 883> mark @MC_MB_3_43;
-    pos base uniE026.flat <anchor 617 1114> mark @MC_MB_3_43;
-    pos base uniE026.open <anchor 664 883> mark @MC_MB_3_43;
+    pos base [uniE026.flat uniE026.flat.conr] <anchor 617 1114> mark @MC_MB_3_43;
+    pos base [uniE026.open uniE026.open.conr] <anchor 664 883> mark @MC_MB_3_43;
     pos base [uniE008.dec uniE018.dec] <anchor 1088 1144> mark @MC_MB_3_43;
     pos base uniE00C.dec <anchor 1376 1144> mark @MC_MB_3_43;
     pos base uniE01C.dec <anchor 1375 1144> mark @MC_MB_3_43;
@@ -4710,8 +5090,8 @@ lookup MB_8_53 {
     pos base [uniE01D uniE01D.conr] <anchor 1024 -128> mark @MC_MB_8_53;
     pos base [uniE020 uniE021 uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open] <anchor 461 -179> mark @MC_MB_8_53;
     pos base [uniE023 uniE023.conb] <anchor 658 -125> mark @MC_MB_8_53;
-    pos base uniE025 <anchor 623 0> mark @MC_MB_8_53;
-    pos base uniE027 <anchor 323 -438> mark @MC_MB_8_53;
+    pos base [uniE025 uniE025.conr] <anchor 623 0> mark @MC_MB_8_53;
+    pos base [uniE027 uniE027.conr] <anchor 323 -438> mark @MC_MB_8_53;
     pos base uniE03A <anchor 1086 -128> mark @MC_MB_8_53;
     pos base uniE03C <anchor 325 -128> mark @MC_MB_8_53;
     pos base uniE023.conr <anchor 658 -123> mark @MC_MB_8_53;
@@ -4729,10 +5109,10 @@ lookup MB_8_53 {
     pos base [uniE000.lig uniE000.lig.conr] <anchor 282 -128> mark @MC_MB_8_53;
     pos base uniE03A.dec <anchor 1260 -128> mark @MC_MB_8_53;
     pos base [uniE020.dec uniE021.dec uniE020.dec_open uniE021.dec_open] <anchor 546 -179> mark @MC_MB_8_53;
-    pos base [uniE024.dec uniE024.dec_flat uniE024.dec_open] <anchor 615 -128> mark @MC_MB_8_53;
-    pos base uniE025.dec <anchor 711 0> mark @MC_MB_8_53;
-    pos base [uniE026.dec uniE026.dec_flat uniE026.dec_open] <anchor 615 -631> mark @MC_MB_8_53;
-    pos base uniE027.dec <anchor 369 -498> mark @MC_MB_8_53;
+    pos base [uniE024.dec uniE024.dec_flat uniE024.dec_open uniE024.dec.conr uniE024.dec_flat.conr uniE024.dec_open.conr] <anchor 615 -128> mark @MC_MB_8_53;
+    pos base [uniE025.dec uniE025.dec.conr] <anchor 711 0> mark @MC_MB_8_53;
+    pos base [uniE026.dec uniE026.dec_flat uniE026.dec_open uniE026.dec.conr uniE026.dec_flat.conr uniE026.dec_open.conr] <anchor 615 -631> mark @MC_MB_8_53;
+    pos base [uniE027.dec uniE027.dec.conr] <anchor 369 -498> mark @MC_MB_8_53;
 } MB_8_53;
 lookup MB_8_48 {
     pos base [uniE002 uniE01A uniE002.conr uniE01A.conr] <anchor 546 -128> mark @MC_MB_8_48;
@@ -4741,8 +5121,8 @@ lookup MB_8_48 {
     pos base [uniE007 uniE007.conl uniE007.conr uniE007.conb] <anchor 963 -128> mark @MC_MB_8_48;
     pos base [uniE01B uniE01B.conl uniE01B.conr uniE01B.conb] <anchor 593 -128> mark @MC_MB_8_48;
     pos base [uniE01F uniE01F.conl uniE01F.conr uniE01F.conb] <anchor 967 -128> mark @MC_MB_8_48;
-    pos base uniE025 <anchor 623 0> mark @MC_MB_8_48;
-    pos base uniE027 <anchor 323 -438> mark @MC_MB_8_48;
+    pos base [uniE025 uniE025.conr] <anchor 623 0> mark @MC_MB_8_48;
+    pos base [uniE027 uniE027.conr] <anchor 323 -438> mark @MC_MB_8_48;
     pos base uniE03C <anchor 325 -128> mark @MC_MB_8_48;
     pos base [uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open] <anchor 461 -179> mark @MC_MB_8_48;
     pos base [uniE002.dec uniE01A.dec] <anchor 568 -128> mark @MC_MB_8_48;
@@ -4808,7 +5188,7 @@ lookup V_m90_0_m90 {
     pos [uniE022 uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot] <-90 0 -90 0>;
 } V_m90_0_m90;
 lookup V_115_0_115 {
-    pos [uniE024 uniE024.lig_harma uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE024.dec uniE024.dec_flat uniE024.dec_open] <115 0 115 0>;
+    pos [uniE024 uniE024.lig_harma uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE024.dec uniE024.dec_flat uniE024.dec_open uniE024.conr uniE024.flat.conr uniE024.open.conr uniE024.dec.conr uniE024.dec_flat.conr uniE024.dec_open.conr] <115 0 115 0>;
 } V_115_0_115;
 lookup V_m150_0_m150 {
     pos [quoteright quotedblright uniE028 uniE02A uniE06B uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec] <-150 0 -150 0>;
@@ -4820,10 +5200,10 @@ lookup V_m160_0_m160 {
     pos [e egrave eacute ecircumflex edieresis uniE020 uniE020.conl uniE020.open uniE020.conl_open uniE020.dec uniE020.dec_open] <-160 0 -160 0>;
 } V_m160_0_m160;
 lookup V_m135_0_m135 {
-    pos [uniE025 uniE027 uniE029 uniE02A uniE02B uniE032 uniE03D uniE02A.conr uniE02A.dec uniE02B.conr uniE032.desc uniE032.dec uniE025.dec uniE027.dec uniE029.conr uniE03D.conr uniE032.conr] <-135 0 -135 0>;
+    pos [uniE025 uniE027 uniE029 uniE02A uniE02B uniE032 uniE03D uniE02A.conr uniE02A.dec uniE02B.conr uniE032.desc uniE032.dec uniE025.dec uniE027.dec uniE029.conr uniE03D.conr uniE032.conr uniE025.conr uniE025.dec.conr uniE027.conr uniE027.dec.conr] <-135 0 -135 0>;
 } V_m135_0_m135;
 lookup V_m80_0_m80 {
-    pos [uniE026 uniE026.flat uniE026.open uniE026.dec uniE026.dec_flat uniE026.dec_open] <-80 0 -80 0>;
+    pos [uniE026 uniE026.flat uniE026.open uniE026.dec uniE026.dec_flat uniE026.dec_open uniE026.conr uniE026.flat.conr uniE026.open.conr uniE026.dec.conr uniE026.dec_flat.conr uniE026.dec_open.conr] <-80 0 -80 0>;
 } V_m80_0_m80;
 lookup V_m125_0_0 {
     pos [uniE04C.norm uniE04A.narrow uniE04C.narrow] <-125 0 0 0>;
@@ -4868,10 +5248,10 @@ lookup V_m100_0_0 {
     pos [uniE044.norm] <-100 0 0 0>;
 } V_m100_0_0;
 lookup V_m100_0_m100 {
-    pos [a c d e g o q s agrave aacute acircumflex atilde adieresis aring uniE000 uniE001 uniE003 uniE004 uniE005 uniE007 uniE00B uniE00F uniE010 uniE011 uniE013 uniE014 uniE015 uniE017 uniE01B uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE026 uniE02A uniE03A uniE03B uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE000.lig uniE03A.dec uniE03B.dec uniE020.dec uniE021.dec uniE024.dec uniE026.dec uniE020.dec_open uniE021.dec_open uniE000.lig.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb] <-100 0 -100 0>;
+    pos [a c d e g o q s agrave aacute acircumflex atilde adieresis aring uniE000 uniE001 uniE003 uniE004 uniE005 uniE007 uniE00B uniE00F uniE010 uniE011 uniE013 uniE014 uniE015 uniE017 uniE01B uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE026 uniE02A uniE03A uniE03B uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE000.lig uniE03A.dec uniE03B.dec uniE020.dec uniE021.dec uniE024.dec uniE026.dec uniE020.dec_open uniE021.dec_open uniE000.lig.conr uniE01B.conr uniE01F.conr uniE01B.conb uniE01F.conb uniE024.conr uniE024.dec.conr uniE026.conr uniE026.dec.conr] <-100 0 -100 0>;
 } V_m100_0_m100;
 lookup V_m200_0_m200 {
-    pos [a c d e g o q s uniE006 uniE00A uniE025 uniE027 uniE029 uniE02B uniE031 uniE032 uniE037 uniE03D uniE037.var uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE025.dec uniE027.dec uniE029.conr uniE031.conr uniE03D.conr uniE037.conr uniE037.var.conr uniE032.conr] <-200 0 -200 0>;
+    pos [a c d e g o q s uniE006 uniE00A uniE025 uniE027 uniE029 uniE02B uniE031 uniE032 uniE037 uniE03D uniE037.var uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE025.dec uniE027.dec uniE029.conr uniE031.conr uniE03D.conr uniE037.conr uniE037.var.conr uniE032.conr uniE025.conr uniE025.dec.conr uniE027.conr uniE027.dec.conr] <-200 0 -200 0>;
 } V_m200_0_m200;
 lookup V_m300_0_m300 {
     pos [uniE002 uniE00E uniE012 uniE016 uniE01A uniE01E uniE002.conr uniE002.dec uniE00E.conr uniE00E.dec uniE016.conr uniE016.dec uniE016.conrbot uniE012.conr uniE012.dec uniE012.conrbot uniE01A.dec uniE01E.dec uniE01A.conr uniE01E.conr] <-300 0 -300 0>;
@@ -5488,7 +5868,7 @@ feature kern {
     lookup p5_kern;
 } kern;
 
-@GDEF_BASE = [.notdef .null nonmarkingreturn space exclam quotedbl numbersign dollar percent ampersand quotesingle parenleft parenright asterisk plus comma hyphen period slash zero one two three four five six seven eight nine colon semicolon less equal greater question at A B C D E F G H I J K L M N O P Q R S T U V W X Y Z bracketleft backslash bracketright asciicircum underscore grave a b c d e f g h i j k l m n o p q r s t u v w x y z braceleft bar braceright asciitilde uni00A0 exclamdown cent sterling currency yen brokenbar section dieresis copyright ordfeminine guillemotleft logicalnot uni00AD registered macron degree plusminus uni00B2 uni00B3 acute uni00B5 paragraph periodcentered cedilla uni00B9 ordmasculine guillemotright onequarter onehalf threequarters questiondown Agrave Aacute Acircumflex Atilde Adieresis Aring AE Ccedilla Egrave Eacute Ecircumflex Edieresis Igrave Iacute Icircumflex Idieresis Eth Ntilde Ograve Oacute Ocircumflex Otilde Odieresis multiply Oslash Ugrave Uacute Ucircumflex Udieresis Yacute Thorn germandbls agrave aacute acircumflex atilde adieresis aring ae ccedilla egrave eacute ecircumflex edieresis igrave iacute icircumflex idieresis eth ntilde ograve oacute ocircumflex otilde odieresis divide oslash ugrave uacute ucircumflex udieresis yacute thorn ydieresis dotlessi eng OE oe Scaron scaron Ydieresis Zcaron zcaron longs florin uni0237 circumflex caron dotaccent ring tilde uni0300 uni0301 uni0302 uni0303 uni0304 uni0307 uni0308 uni030A uni030C uni0327 uni0364 uni10FB uni2009 uni200A uni200B uni200C uni200D uni2010 uni2011 figuredash endash emdash quoteleft quoteright quotesinglbase quotedblleft quotedblright quotedblbase dagger daggerdbl bullet ellipsis perthousand guilsinglleft guilsinglright fraction uni204A uni2058 uni205D uni2070 uni2074 Euro trademark uni25CC uni2E2C uni2E2D uni2E31 uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE040 uniE041 uniE042 uniE043 uniE044 uniE045 uniE046 uniE047 uniE049 uniE04A uniE04B uniE04C uniE04D uniE050 uniE051 uniE052 uniE053 uniE054 uniE055 uniE056 uniE057 uniE058 uniE059 uniE05A uniE060 uniE061 uniE062 uniE063 uniE064 uniE065 uniE066 uniE067 uniE068 uniE069 uniE06A uniE06B uniE06C uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE07C uniE07D uniF8FF f.conl f.dotlig f.conl_dotlig uni0303.narrow uni0304.narrow uni0327.normal b.conl h.conl dotlessi.conl uni0237.conl k.conl l.conl m.conl n.conl p.conl r.conl r.round t.conl t.conr t.conb u.conl v.conl w.conl y.conl z.conl interpunctdot interpunctcomma interpunctinvcomma i.conl igrave.conl iacute.conl icircumflex.conl idieresis.conl j.conl ugrave.conl uacute.conl ucircumflex.conl udieresis.conl yacute.conl ydieresis.conl uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE036.dec uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE058.high uniE034.long uniE034.conr uni200C.hidden uni200D.hidden uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE009.conr uniE009.dec uniE00D.conr uniE00D.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE002.conr uniE002.dec uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE00E.conr uniE00E.dec uniE016.conr uniE016.dec uniE016.conrbot uniE012.conr uniE012.dec uniE012.conrbot uniE01A.dec uniE01E.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE02C.dec uniE02D.dec uniE02E.dec uniE000.lig uniE03A.dec uniE03B.dec uniE02C.tehta uline_start uline_end ulinesp uline0 uline1 uline2 uline3 uline4 uline5 uline6 uline7 uline22 uline23 uline32 uline33 uline34 uline35 uline36 uline37 uline38 uline39 uline40 uline41 uline42 uline43 uline45 uline46 uline47 uline48 uline49 uline50 uline51 uline52 uline53 uline54 uline55 uline56 uline57 uline58 uline59 uline60 uline61 uline62 uline63 uline64 uline65 uline100 uline101 uline102 uline103 uline104 uline105 uline106 uline107 uline108 uline109 uline110 uline111 uline112 uline113 uline114 uline115 uline116 uline117 uline118 uline119 uline120 uline121 uline122 uline123 uline124 uline125 uline126 uline127 uline128 uline129 uline130 uline131 uline132 uline133 uline134 uline135 uline136 uline137 uline138 uline139 uline140 uniE020.dec uniE021.dec uniE024.dec uniE025.dec uniE026.dec uniE027.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open uniE058.roomen uniE058.cross uniE058.cross_high uline_sarince_roomen uline_sarince_cross uline_sarince_cross_high uline_e037_var uniE058.roomen_e03c uniE058.roomen_dec uline_sarince_roomen_e03c uline_sarince_roomen_dec uniE000.lig.conr uline_tinco_lig uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uline_sarince_e032 uline_digit0 uline_digit0_ring uline_digit1 uline_digit1_ring uline_digit2 uline_digit2_ring uline_digit3 uline_digit3_ring uline_digit4 uline_digit4_ring uline_digit5 uline_digit5_ring uline_digit6 uline_digit6_ring uline_digit7 uline_digit7_ring uline_digit8 uline_digit8_ring uline_digit9 uline_digit9_ring uline_digit10 uline_digit10_ring uline_digit11 uline_digit11_ring uniE039.var4 uniE039.var4.conr uline_whvar4];
+@GDEF_BASE = [.notdef .null nonmarkingreturn space exclam quotedbl numbersign dollar percent ampersand quotesingle parenleft parenright asterisk plus comma hyphen period slash zero one two three four five six seven eight nine colon semicolon less equal greater question at A B C D E F G H I J K L M N O P Q R S T U V W X Y Z bracketleft backslash bracketright asciicircum underscore grave a b c d e f g h i j k l m n o p q r s t u v w x y z braceleft bar braceright asciitilde uni00A0 exclamdown cent sterling currency yen brokenbar section dieresis copyright ordfeminine guillemotleft logicalnot uni00AD registered macron degree plusminus uni00B2 uni00B3 acute uni00B5 paragraph periodcentered cedilla uni00B9 ordmasculine guillemotright onequarter onehalf threequarters questiondown Agrave Aacute Acircumflex Atilde Adieresis Aring AE Ccedilla Egrave Eacute Ecircumflex Edieresis Igrave Iacute Icircumflex Idieresis Eth Ntilde Ograve Oacute Ocircumflex Otilde Odieresis multiply Oslash Ugrave Uacute Ucircumflex Udieresis Yacute Thorn germandbls agrave aacute acircumflex atilde adieresis aring ae ccedilla egrave eacute ecircumflex edieresis igrave iacute icircumflex idieresis eth ntilde ograve oacute ocircumflex otilde odieresis divide oslash ugrave uacute ucircumflex udieresis yacute thorn ydieresis dotlessi eng OE oe Scaron scaron Ydieresis Zcaron zcaron longs florin uni0237 circumflex caron dotaccent ring tilde uni0300 uni0301 uni0302 uni0303 uni0304 uni0307 uni0308 uni030A uni030C uni0327 uni0364 uni10FB uni2009 uni200A uni200B uni200C uni200D uni2010 uni2011 figuredash endash emdash quoteleft quoteright quotesinglbase quotedblleft quotedblright quotedblbase dagger daggerdbl bullet ellipsis perthousand guilsinglleft guilsinglright fraction uni204A uni2058 uni205D uni2070 uni2074 Euro trademark uni25CC uni2E2C uni2E2D uni2E31 uniE000 uniE001 uniE002 uniE003 uniE004 uniE005 uniE006 uniE007 uniE008 uniE009 uniE00A uniE00B uniE00C uniE00D uniE00E uniE00F uniE010 uniE011 uniE012 uniE013 uniE014 uniE015 uniE016 uniE017 uniE018 uniE019 uniE01A uniE01B uniE01C uniE01D uniE01E uniE01F uniE020 uniE021 uniE022 uniE023 uniE024 uniE025 uniE026 uniE027 uniE028 uniE029 uniE02A uniE02B uniE02C uniE02D uniE02E uniE030 uniE031 uniE032 uniE034 uniE036 uniE037 uniE039 uniE03A uniE03B uniE03C uniE03D uniE040 uniE041 uniE042 uniE043 uniE044 uniE045 uniE046 uniE047 uniE049 uniE04A uniE04B uniE04C uniE04D uniE050 uniE051 uniE052 uniE053 uniE054 uniE055 uniE056 uniE057 uniE058 uniE059 uniE05A uniE060 uniE061 uniE062 uniE063 uniE064 uniE065 uniE066 uniE067 uniE068 uniE069 uniE06A uniE06B uniE06C uniE070 uniE071 uniE072 uniE073 uniE074 uniE075 uniE076 uniE077 uniE078 uniE079 uniE07A uniE07B uniE07C uniE07D uniF8FF f.conl f.dotlig f.conl_dotlig uni0303.narrow uni0304.narrow uni0327.normal b.conl h.conl dotlessi.conl uni0237.conl k.conl l.conl m.conl n.conl p.conl r.conl r.round t.conl t.conr t.conb u.conl v.conl w.conl y.conl z.conl interpunctdot interpunctcomma interpunctinvcomma i.conl igrave.conl iacute.conl icircumflex.conl idieresis.conl j.conl ugrave.conl uacute.conl ucircumflex.conl udieresis.conl yacute.conl ydieresis.conl uniE02C.conl uniE02E.conl uniE02E.conr uniE02E.conb uniE036.conl uniE036.dec uniE024.lig_harma uniE037.var uniE039.var1 uniE039.var2 uniE028.conr uniE028.dec uniE02A.conr uniE02A.dec uniE020.conl uniE021.conl uniE020.open uniE020.conl_open uniE021.open uniE021.conl_open uniE022.conr uniE022.conl uniE022.conb uniE022.dec uniE022.conrbot uniE022.conbbot uniE023.conr uniE023.conl uniE023.conb uniE023.dec uniE024.flat uniE024.open uniE024.lig uniE024.lig_flat uniE024.lig_open uniE026.flat uniE026.open uniE02B.conr uniE032.desc uniE032.dec uniE031.desc uniE058.high uniE034.long uniE034.conr uni200C.hidden uni200D.hidden uniE000.conr uniE000.conl uniE000.conb uniE000.dec uniE004.conr uniE004.conl uniE004.conb uniE004.dec uniE008.conr uniE008.dec uniE00C.conr uniE00C.dec uniE014.conr uniE014.conl uniE014.conb uniE014.dec uniE010.conr uniE010.conl uniE010.conb uniE010.dec uniE018.conr uniE018.dec uniE01C.conr uniE01C.dec uniE001.conr uniE001.conl uniE001.conb uniE001.dec uniE005.conr uniE005.conl uniE005.conb uniE005.dec uniE009.conr uniE009.dec uniE00D.conr uniE00D.dec uniE015.conr uniE015.conl uniE015.conb uniE015.dec uniE011.conr uniE011.conl uniE011.conb uniE011.dec uniE019.conr uniE019.dec uniE01D.conr uniE01D.dec uniE002.conr uniE002.dec uniE006.conr uniE006.dec uniE00A.conr uniE00A.dec uniE00E.conr uniE00E.dec uniE016.conr uniE016.dec uniE016.conrbot uniE012.conr uniE012.dec uniE012.conrbot uniE01A.dec uniE01E.dec uniE003.conl uniE003.conr uniE003.conb uniE003.dec uniE007.conl uniE007.conr uniE007.conb uniE007.dec uniE00B.conr uniE00B.conl uniE00B.conb uniE00B.dec uniE00F.conr uniE00F.conl uniE00F.conb uniE00F.dec uniE017.conl uniE017.conr uniE017.conb uniE017.dec uniE017.conrbot uniE017.conbbot uniE013.conl uniE013.conr uniE013.conb uniE013.dec uniE013.conrbot uniE013.conbbot uniE01B.conl uniE01B.dec uniE01F.conl uniE01F.dec uniE02C.dec uniE02D.dec uniE02E.dec uniE000.lig uniE03A.dec uniE03B.dec uniE02C.tehta uline_start uline_end ulinesp uline0 uline1 uline2 uline3 uline4 uline5 uline6 uline7 uline22 uline23 uline32 uline33 uline34 uline35 uline36 uline37 uline38 uline39 uline40 uline41 uline42 uline43 uline45 uline46 uline47 uline48 uline49 uline50 uline51 uline52 uline53 uline54 uline55 uline56 uline57 uline58 uline59 uline60 uline61 uline62 uline63 uline64 uline65 uline100 uline101 uline102 uline103 uline104 uline105 uline106 uline107 uline108 uline109 uline110 uline111 uline112 uline113 uline114 uline115 uline116 uline117 uline118 uline119 uline120 uline121 uline122 uline123 uline124 uline125 uline126 uline127 uline128 uline129 uline130 uline131 uline132 uline133 uline134 uline135 uline136 uline137 uline138 uline139 uline140 uniE020.dec uniE021.dec uniE024.dec uniE025.dec uniE026.dec uniE027.dec uniE020.dec_open uniE021.dec_open uniE024.dec_flat uniE024.dec_open uniE026.dec_flat uniE026.dec_open uniE058.roomen uniE058.cross uniE058.cross_high uline_sarince_roomen uline_sarince_cross uline_sarince_cross_high uline_e037_var uniE058.roomen_e03c uniE058.roomen_dec uline_sarince_roomen_e03c uline_sarince_roomen_dec uniE000.lig.conr uline_tinco_lig uniE029.conr uniE039.conr uniE039.var1.conr uniE039.var2.conr uniE031.conr uniE03D.conr uniE036.conr uniE02D.conr uniE037.conr uniE037.var.conr uniE01A.conr uniE01E.conr uniE01B.conr uniE01F.conr uniE036.conb uniE01B.conb uniE01F.conb uniE032.conr uniE058.e032 uline_sarince_e032 uline_digit0 uline_digit0_ring uline_digit1 uline_digit1_ring uline_digit2 uline_digit2_ring uline_digit3 uline_digit3_ring uline_digit4 uline_digit4_ring uline_digit5 uline_digit5_ring uline_digit6 uline_digit6_ring uline_digit7 uline_digit7_ring uline_digit8 uline_digit8_ring uline_digit9 uline_digit9_ring uline_digit10 uline_digit10_ring uline_digit11 uline_digit11_ring uniE039.var4 uniE039.var4.conr uline_whvar4 uniE024.conr uniE058.silme uline_sarince_silme uline_uniE024_conr uniE024.flat.conr uniE058.silme_flat uline_sarince_silme_flat uline_uniE024_flat_conr uniE024.open.conr uniE058.silme_open uline_sarince_silme_open uline_uniE024_open_conr uniE024.dec.conr uniE058.silme_dec uline_sarince_silme_dec uline_uniE024_dec_conr uniE024.dec_flat.conr uniE058.silme_dec_flat uline_sarince_silme_dec_flat uline_uniE024_dec_flat_conr uniE024.dec_open.conr uniE058.silme_dec_open uline_sarince_silme_dec_open uline_uniE024_dec_open_conr uniE026.conr uniE058.aare uline_sarince_aare uline_uniE026_conr uniE026.flat.conr uniE058.aare_flat uline_sarince_aare_flat uline_uniE026_flat_conr uniE026.open.conr uniE058.aare_open uline_sarince_aare_open uline_uniE026_open_conr uniE026.dec.conr uniE058.aare_dec uline_sarince_aare_dec uline_uniE026_dec_conr uniE026.dec_flat.conr uniE058.aare_dec_flat uline_sarince_aare_dec_flat uline_uniE026_dec_flat_conr uniE026.dec_open.conr uniE058.aare_dec_open uline_sarince_aare_dec_open uline_uniE026_dec_open_conr uniE058.silmenuq uline_sarince_silmenuq uniE058.silmenuq_dec uline_sarince_silmenuq_dec uniE058.aarenuq uline_sarince_aarenuq uniE058.aarenuq_dec uline_sarince_aarenuq_dec uniE025.conr uline_uniE025_conr uniE025.dec.conr uline_uniE025_dec_conr uniE027.conr uline_uniE027_conr uniE027.dec.conr uline_uniE027_dec_conr];
 @GDEF_MARK = [uni0300.normal uni0301.normal uni0302.normal uni0303.normal uni0304.normal uni0307.normal uni0308.normal uni0308.narrow uni030A.normal uni030C.normal uni0364.normal uniE057.norm utehtadot_norm uniE04C.norm uniE04C.double_norm uniE04B.norm otehtadot_norm uniE04A.norm uniE04A.wide uniE04A.narrow uniE04A.double_norm uniE04A.double_wide uniE04A.double_narrow uniE04D.norm uniE04D.narrow uniE04D.wide uniE04D.long uniE040.norm uniE041.norm uniE056.norm uniE042.norm uniE043.norm uniE044.norm uniE045.norm uniE05A.norm uniE05A.conu uniE05A.cond uniE046.norm uniE046.double_norm uniE047.norm uniE047.double_norm uniE054.norm uniE050.norm uniE050.lambe uniE050.wide uniE050.silme uniE051.roomen uniE051.lambe uniE051.norm uniE051.wide uniE051.silme uniE049.norm uniE053.norm uniE053.wide uniE055.norm uniE052.narrow uniE052.norm uniE052.wide uniE02C.lig uniE02C.lig_lambe uniE059.norm uniE050.silme.ss03 uniE051.silme.ss03 uniE042.narrow uniE043.narrow uniE046.narrow uniE047.narrow uniE04C.narrow uniE04C.double_narrow uniE050.e03c uniE051.e03c];
 table GDEF {
     GlyphClassDef @GDEF_BASE, , @GDEF_MARK, ;
